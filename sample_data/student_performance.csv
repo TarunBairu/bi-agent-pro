@@ -1,0 +1,351 @@
+StudentID,Gender,Major,StudyHoursWeekly,AttendanceRate,AssignmentsCompleted,MidtermScore,FinalExamScore,GPA,Passed
+STU-1000,Male,Economics,21.7,72.3,11,59,52.0,2.6,No
+STU-1001,Female,Economics,14.1,87.9,14,64,58.0,2.44,No
+STU-1002,Female,Economics,14.9,76.7,15,62,66.0,2.64,Yes
+STU-1003,Female,Business Analytics,27.5,78.6,10,71,69.0,3.17,Yes
+STU-1004,Female,Business Analytics,24.7,76.8,9,64,57.0,2.59,No
+STU-1005,Male,Mathematics,19.8,74.3,10,65,,2.65,Yes
+STU-1006,Male,Business Analytics,17.5,100.0,8,63,64.0,3.04,Yes
+STU-1007,Male,Computer Science,7.8,98.3,8,60,65.0,2.75,Yes
+STU-1008,Male,Engineering,13.6,100.0,7,67,72.0,2.9,Yes
+STU-1009,Non-Binary,Mathematics,31.5,72.8,7,75,83.0,3.36,Yes
+STU-1010,Female,Mathematics,12.3,85.7,12,50,49.0,2.42,No
+STU-1011,Male,Engineering,21.1,72.1,8,65,62.0,2.73,Yes
+STU-1012,Female,Computer Science,26.0,78.0,7,81,75.0,,Yes
+STU-1013,Female,Computer Science,12.5,75.8,8,43,52.0,1.93,No
+STU-1014,Female,Mathematics,21.1,97.4,11,67,75.0,2.93,Yes
+STU-1014,Female,Mathematics,21.1,97.4,11,67,75.0,2.93,Yes
+STU-1016,Female,Business Analytics,20.1,95.7,5,72,75.0,3.03,Yes
+STU-1017,Male,Engineering,37.2,91.0,7,79,87.0,4.0,Yes
+STU-1018,Female,Engineering,10.0,100.0,12,56,57.0,2.35,No
+STU-1019,Female,Business Analytics,26.4,70.2,7,43,46.0,2.27,No
+STU-1020,Male,Computer Science,19.0,97.6,8,57,66.0,2.81,Yes
+STU-1021,Male,Computer Science,24.6,96.5,11,73,77.0,3.41,Yes
+STU-1022,Female,Business Analytics,22.6,75.3,10,74,65.0,2.9,Yes
+STU-1023,Male,Economics,15.6,95.1,5,65,68.0,2.81,Yes
+STU-1024,Male,Engineering,21.4,88.4,11,83,76.0,2.82,Yes
+STU-1025,Female,Engineering,8.9,82.7,9,58,50.0,1.86,No
+STU-1026,Male,Economics,23.6,76.8,6,62,72.0,2.96,Yes
+STU-1027,Male,Mathematics,21.8,77.8,6,43,52.0,2.55,No
+STU-1028,Male,Economics,23.8,100.0,9,71,75.0,3.74,Yes
+STU-1029,Female,Engineering,26.3,85.0,15,88,86.0,3.24,Yes
+STU-1030,Male,Economics,22.2,92.8,6,69,65.0,2.86,Yes
+STU-1031,Male,Mathematics,20.9,77.1,13,65,57.0,2.55,No
+STU-1032,Female,Engineering,14.7,77.2,8,50,50.0,2.37,No
+STU-1033,Male,Business Analytics,15.7,95.8,15,41,51.0,2.66,No
+STU-1034,Female,Mathematics,27.1,71.5,7,74,78.0,3.21,Yes
+STU-1035,Female,Mathematics,28.6,80.8,10,89,80.0,3.19,Yes
+STU-1036,Female,Economics,18.6,85.3,14,53,59.0,2.53,No
+STU-1037,Female,Business Analytics,20.3,86.1,10,74,75.0,3.28,Yes
+STU-1038,Female,Computer Science,14.6,83.2,7,55,56.0,2.49,No
+STU-1039,Female,Business Analytics,27.0,89.0,9,73,71.0,3.38,Yes
+STU-1040,Male,Engineering,24.0,91.9,15,69,64.0,2.93,Yes
+STU-1041,Male,Engineering,31.6,92.3,7,97,88.0,3.56,Yes
+STU-1042,Female,Mathematics,14.7,75.1,10,53,58.0,2.44,No
+STU-1043,Female,Mathematics,17.7,82.2,12,51,54.0,2.15,No
+STU-1044,Male,Mathematics,21.4,96.9,10,100,92.0,3.53,Yes
+STU-1045,Female,Business Analytics,23.9,93.9,13,82,77.0,3.43,Yes
+STU-1046,Female,Economics,18.7,71.3,8,68,66.0,2.41,Yes
+STU-1047,Male,Computer Science,14.8,88.5,12,64,59.0,2.29,No
+STU-1048,Male,Engineering,25.3,65.2,5,60,62.0,2.83,Yes
+STU-1049,Male,Mathematics,24.3,85.5,12,73,71.0,3.02,Yes
+STU-1050,Female,Engineering,14.5,100.0,14,68,72.0,2.81,Yes
+STU-1051,Female,Computer Science,28.1,75.5,15,85,82.0,3.09,Yes
+STU-1052,Female,Business Analytics,27.0,76.7,14,88,79.0,3.13,Yes
+STU-1053,Male,Engineering,20.8,92.6,7,68,73.0,3.29,Yes
+STU-1054,Female,Business Analytics,20.5,69.6,6,64,73.0,2.71,Yes
+STU-1055,Male,Engineering,23.3,78.7,8,64,68.0,2.58,Yes
+STU-1056,Male,Mathematics,14.8,91.0,5,78,69.0,2.95,Yes
+STU-1057,Female,Computer Science,20.2,78.7,7,77,74.0,3.1,Yes
+STU-1058,Female,Engineering,7.1,82.6,14,66,64.0,2.88,Yes
+STU-1059,Male,Business Analytics,25.3,92.4,7,64,71.0,2.87,Yes
+STU-1060,Male,Computer Science,10.6,89.2,6,52,52.0,2.43,No
+STU-1061,Female,Business Analytics,29.0,87.7,7,61,68.0,2.75,Yes
+STU-1062,Non-Binary,Business Analytics,18.0,81.6,6,50,54.0,2.76,No
+STU-1063,Female,Business Analytics,18.7,88.7,11,52,56.0,2.63,No
+STU-1064,Male,Business Analytics,16.2,83.8,5,67,73.0,3.05,Yes
+STU-1065,Female,Business Analytics,18.3,89.6,13,56,60.0,2.56,Yes
+STU-1066,Female,Economics,28.5,80.0,5,57,65.0,2.7,Yes
+STU-1067,Male,Economics,5.1,83.2,13,43,38.0,1.88,No
+STU-1068,Male,Mathematics,27.7,75.1,8,61,67.0,2.52,Yes
+STU-1069,Male,Economics,22.0,84.6,8,63,70.0,3.06,Yes
+STU-1070,Male,Business Analytics,12.8,76.9,10,31,40.0,1.77,No
+STU-1071,Female,Economics,13.5,73.9,11,56,52.0,2.29,No
+STU-1072,Female,Computer Science,30.1,87.6,5,65,71.0,2.8,Yes
+STU-1073,Male,Mathematics,14.3,87.1,5,50,58.0,2.44,No
+STU-1074,Female,Business Analytics,13.1,92.8,7,65,67.0,2.96,Yes
+STU-1075,Female,Engineering,26.8,80.7,6,77,72.0,3.14,Yes
+STU-1076,Male,Economics,22.0,89.1,7,55,61.0,2.72,Yes
+STU-1077,Female,Business Analytics,14.4,90.5,14,46,46.0,2.57,No
+STU-1078,Female,Computer Science,21.3,89.4,8,62,69.0,2.91,Yes
+STU-1079,Female,Computer Science,13.8,76.7,6,61,58.0,2.46,No
+STU-1080,Female,Engineering,26.6,86.5,8,66,59.0,2.79,No
+STU-1081,Male,Computer Science,26.4,88.6,11,77,72.0,3.3,Yes
+STU-1082,Male,Business Analytics,23.2,85.1,6,62,53.0,2.26,No
+STU-1083,Female,Computer Science,22.2,64.1,13,54,59.0,2.41,No
+STU-1084,Female,Economics,30.6,86.6,9,71,74.0,3.21,Yes
+STU-1085,Female,Economics,20.0,100.0,9,64,70.0,3.16,Yes
+STU-1086,Male,Economics,12.9,81.4,7,52,54.0,2.37,No
+STU-1087,Male,Mathematics,22.7,77.7,8,62,54.0,2.45,No
+STU-1088,Male,Computer Science,32.5,88.7,6,79,72.0,3.21,Yes
+STU-1089,Male,Engineering,13.9,88.1,14,64,65.0,2.57,Yes
+STU-1090,Male,Computer Science,17.8,96.9,6,66,72.0,2.83,Yes
+STU-1091,Female,Mathematics,22.5,72.4,7,61,66.0,2.57,Yes
+STU-1092,Female,Computer Science,19.7,92.3,8,58,67.0,2.75,Yes
+STU-1093,Male,Business Analytics,14.1,90.9,14,78,71.0,2.74,Yes
+STU-1094,Female,Economics,26.7,83.6,12,57,66.0,2.96,Yes
+STU-1095,Male,Computer Science,33.9,88.4,7,87,78.0,3.5,Yes
+STU-1096,Male,Mathematics,21.2,95.3,11,84,87.0,3.53,Yes
+STU-1097,Female,Mathematics,14.6,93.7,7,68,61.0,2.28,Yes
+STU-1098,Female,Mathematics,10.7,73.6,9,49,41.0,1.68,No
+STU-1099,Male,Business Analytics,21.5,93.2,12,68,74.0,3.17,Yes
+STU-1100,Female,Engineering,26.6,84.4,10,69,65.0,2.93,Yes
+STU-1101,Female,Computer Science,22.9,85.7,15,57,67.0,2.85,Yes
+STU-1102,Female,Engineering,20.0,85.7,11,44,54.0,2.59,No
+STU-1103,Female,Computer Science,16.5,83.5,5,54,59.0,2.51,No
+STU-1104,Female,Business Analytics,13.4,96.9,12,82,75.0,3.03,Yes
+STU-1105,Female,Economics,25.0,84.2,14,79,73.0,3.21,Yes
+STU-1106,Female,Business Analytics,25.5,73.8,11,66,65.0,3.1,Yes
+STU-1107,Female,Mathematics,10.7,81.1,11,50,45.0,1.9,No
+STU-1108,Female,Computer Science,29.5,86.8,14,64,66.0,2.99,Yes
+STU-1109,Male,Business Analytics,23.4,97.3,13,59,57.0,2.42,No
+STU-1110,Male,Mathematics,28.4,91.0,10,76,71.0,3.08,Yes
+STU-1111,Female,Mathematics,11.9,76.5,7,61,54.0,2.48,No
+STU-1112,Female,Engineering,11.8,100.0,5,65,58.0,2.72,No
+STU-1113,Male,Computer Science,19.1,87.6,6,62,68.0,2.71,Yes
+STU-1114,Female,Engineering,23.0,97.8,7,85,80.0,3.11,Yes
+STU-1115,Male,Economics,30.8,83.5,14,68,70.0,3.12,Yes
+STU-1116,Male,Business Analytics,24.2,90.3,10,81,73.0,3.12,Yes
+STU-1117,Male,Engineering,18.5,93.4,7,75,72.0,3.02,Yes
+STU-1118,Female,Engineering,13.8,97.2,13,45,55.0,2.25,No
+STU-1119,Male,Business Analytics,27.4,95.6,15,69,74.0,3.38,Yes
+STU-1120,Male,Computer Science,14.2,93.7,15,61,64.0,2.85,Yes
+STU-1121,Male,Mathematics,29.8,81.8,11,74,73.0,3.11,Yes
+STU-1122,Non-Binary,Engineering,18.3,79.3,13,67,67.0,2.78,Yes
+STU-1123,Male,Mathematics,29.5,88.3,5,76,85.0,4.0,Yes
+STU-1124,Female,Engineering,24.1,94.3,7,84,84.0,3.09,Yes
+STU-1125,Male,Business Analytics,19.2,82.8,12,70,72.0,2.8,Yes
+STU-1126,Female,Engineering,16.9,95.7,8,48,53.0,2.59,No
+STU-1127,Female,Computer Science,18.0,99.5,6,69,74.0,2.94,Yes
+STU-1128,Female,Engineering,22.6,75.8,7,74,73.0,2.88,Yes
+STU-1129,Female,Computer Science,20.5,76.6,7,54,62.0,2.72,Yes
+STU-1130,Female,Engineering,16.4,83.6,13,56,52.0,2.32,No
+STU-1131,Male,Economics,19.0,88.1,9,76,67.0,2.82,Yes
+STU-1132,Female,Business Analytics,20.5,79.8,8,62,57.0,3.09,No
+STU-1133,Male,Economics,7.2,98.5,14,55,59.0,2.45,No
+STU-1134,Male,Business Analytics,22.7,89.2,11,82,75.0,3.22,Yes
+STU-1135,Female,Mathematics,14.1,85.4,6,62,58.0,2.43,No
+STU-1136,Male,Computer Science,13.1,70.6,14,68,61.0,2.4,Yes
+STU-1137,Male,Economics,9.9,71.8,14,39,45.0,2.14,No
+STU-1138,Male,Business Analytics,9.2,87.8,11,51,48.0,2.04,No
+STU-1139,Female,Computer Science,11.9,63.7,13,52,46.0,2.13,No
+STU-1140,Male,Engineering,15.7,95.1,8,56,48.0,2.47,No
+STU-1141,Female,Engineering,31.7,83.4,6,75,72.0,3.18,Yes
+STU-1142,Female,Engineering,16.8,100.0,10,74,68.0,2.89,Yes
+STU-1143,Female,Mathematics,21.1,100.0,12,64,70.0,3.13,Yes
+STU-1144,Non-Binary,Engineering,22.4,83.2,15,79,74.0,2.57,Yes
+STU-1145,Male,Engineering,20.8,83.9,5,83,78.0,3.06,Yes
+STU-1146,Male,Economics,19.5,95.0,7,81,75.0,3.04,Yes
+STU-1147,Female,Mathematics,12.8,100.0,8,66,61.0,2.47,Yes
+STU-1148,Male,Economics,28.7,68.6,13,48,57.0,2.58,No
+STU-1149,Male,Engineering,30.8,67.1,10,59,67.0,3.01,Yes
+STU-1150,Female,Engineering,9.9,78.8,10,43,41.0,2.07,No
+STU-1151,Female,Engineering,13.9,90.8,14,64,61.0,2.58,Yes
+STU-1152,Female,Mathematics,18.3,90.0,14,65,59.0,2.67,No
+STU-1153,Female,Economics,14.2,95.7,14,59,54.0,2.14,No
+STU-1154,Female,Mathematics,23.0,73.0,8,71,64.0,2.65,Yes
+STU-1155,Male,Engineering,15.6,61.8,14,44,46.0,2.13,No
+STU-1156,Male,Engineering,33.0,93.6,7,90,90.0,3.71,Yes
+STU-1157,Non-Binary,Computer Science,27.1,76.7,11,54,61.0,2.83,Yes
+STU-1158,Female,Mathematics,21.3,64.8,9,61,67.0,2.96,Yes
+STU-1159,Female,Business Analytics,26.2,86.5,15,65,64.0,2.63,Yes
+STU-1160,Female,Business Analytics,26.6,92.9,7,86,86.0,3.55,Yes
+STU-1161,Male,Business Analytics,16.6,83.8,15,56,59.0,2.53,No
+STU-1162,Male,Business Analytics,15.1,80.4,10,64,65.0,2.68,Yes
+STU-1163,Female,Mathematics,20.5,83.4,15,69,68.0,2.79,Yes
+STU-1164,Male,Economics,25.2,81.3,15,69,73.0,3.26,Yes
+STU-1165,Male,Business Analytics,20.8,71.5,15,64,60.0,2.52,Yes
+STU-1166,Male,Economics,10.5,77.9,6,49,47.0,1.92,No
+STU-1167,Female,Economics,15.2,90.2,12,67,69.0,2.97,Yes
+STU-1168,Female,Business Analytics,19.6,88.2,5,64,67.0,2.77,Yes
+STU-1169,Female,Computer Science,19.5,86.7,15,51,60.0,2.83,Yes
+STU-1170,Male,Engineering,31.8,75.0,5,79,83.0,3.53,Yes
+STU-1171,Male,Economics,11.7,83.2,5,58,55.0,2.07,No
+STU-1172,Male,Engineering,23.0,63.2,12,56,61.0,2.75,Yes
+STU-1173,Female,Mathematics,28.9,86.8,10,62,72.0,3.1,Yes
+STU-1174,Male,Engineering,33.6,99.3,6,85,85.0,3.64,Yes
+STU-1175,Female,Mathematics,17.6,70.3,8,60,61.0,2.45,Yes
+STU-1176,Male,Business Analytics,22.9,79.1,10,56,54.0,2.46,No
+STU-1177,Female,Economics,23.4,88.3,15,53,60.0,2.8,Yes
+STU-1178,Male,Business Analytics,21.2,97.5,13,76,82.0,3.36,Yes
+STU-1179,Female,Economics,19.4,80.5,11,67,71.0,2.9,Yes
+STU-1180,Male,Economics,22.6,78.1,14,74,67.0,2.79,Yes
+STU-1181,Male,Computer Science,5.0,65.3,11,35,40.0,1.79,No
+STU-1182,Male,Business Analytics,24.1,86.0,14,78,69.0,2.92,Yes
+STU-1183,Male,Economics,20.8,100.0,15,80,83.0,3.38,Yes
+STU-1184,Female,Business Analytics,18.7,87.8,13,77,72.0,2.7,Yes
+STU-1185,Male,Computer Science,32.3,84.8,8,85,82.0,3.44,Yes
+STU-1186,Male,Mathematics,16.0,88.2,12,67,68.0,2.91,Yes
+STU-1187,Male,Mathematics,17.6,84.9,7,58,54.0,2.46,No
+STU-1188,Male,Business Analytics,31.9,76.9,15,99,94.0,3.64,Yes
+STU-1189,Female,Mathematics,15.0,93.2,15,38,41.0,2.27,No
+STU-1190,Male,Business Analytics,16.7,87.3,6,79,78.0,3.05,Yes
+STU-1191,Female,Engineering,19.1,85.2,10,59,69.0,2.64,Yes
+STU-1192,Female,Mathematics,25.0,75.2,15,55,65.0,2.82,Yes
+STU-1193,Female,Computer Science,21.2,98.0,12,57,63.0,2.56,Yes
+STU-1194,Male,Computer Science,12.2,91.6,12,49,57.0,2.37,No
+STU-1195,Non-Binary,Engineering,16.8,79.5,10,59,50.0,2.27,No
+STU-1196,Female,Business Analytics,16.4,95.0,10,56,56.0,2.59,No
+STU-1197,Female,Mathematics,19.5,80.0,7,74,68.0,2.64,Yes
+STU-1198,Female,Economics,22.6,77.2,12,63,72.0,3.02,Yes
+STU-1199,Female,Economics,22.5,77.4,5,51,61.0,2.84,Yes
+STU-1200,Male,Computer Science,9.3,67.3,5,66,60.0,2.05,Yes
+STU-1201,Female,Engineering,26.4,89.7,14,64,70.0,2.89,Yes
+STU-1202,Female,Computer Science,21.5,66.7,8,61,57.0,2.36,No
+STU-1203,Male,Business Analytics,28.3,72.7,13,85,79.0,3.46,Yes
+STU-1204,Female,Computer Science,22.7,64.2,5,63,63.0,2.41,Yes
+STU-1205,Male,Economics,26.6,84.1,11,79,76.0,3.51,Yes
+STU-1206,Male,Economics,22.8,83.5,12,55,63.0,2.83,Yes
+STU-1207,Female,Mathematics,28.1,81.7,11,69,76.0,3.13,Yes
+STU-1208,Male,Computer Science,23.1,74.6,14,68,72.0,3.04,Yes
+STU-1209,Female,Mathematics,19.4,73.3,11,65,69.0,2.89,Yes
+STU-1210,Female,Economics,33.6,89.6,13,72,71.0,3.5,Yes
+STU-1211,Male,Engineering,25.3,79.5,6,82,78.0,2.86,Yes
+STU-1212,Female,Economics,23.4,88.2,9,68,70.0,2.98,Yes
+STU-1213,Male,Mathematics,12.3,76.1,13,52,50.0,2.34,No
+STU-1214,Female,Business Analytics,12.3,86.8,15,60,66.0,2.64,Yes
+STU-1215,Male,Mathematics,21.8,98.0,13,88,80.0,3.06,Yes
+STU-1216,Female,Mathematics,20.9,90.9,11,65,71.0,3.06,Yes
+STU-1217,Female,Computer Science,16.3,80.9,8,51,61.0,2.94,Yes
+STU-1218,Male,Economics,20.8,87.6,14,75,69.0,2.95,Yes
+STU-1219,Female,Engineering,29.5,82.6,6,77,68.0,3.29,Yes
+STU-1220,Female,Engineering,24.2,85.1,13,55,62.0,2.61,Yes
+STU-1221,Male,Economics,13.2,81.7,11,50,44.0,1.73,No
+STU-1222,Female,Computer Science,19.3,83.4,11,72,65.0,2.81,Yes
+STU-1223,Female,Business Analytics,15.2,87.1,15,66,57.0,2.54,No
+STU-1224,Female,Computer Science,17.7,75.1,14,60,51.0,2.38,No
+STU-1225,Female,Mathematics,17.5,74.8,14,61,60.0,2.56,Yes
+STU-1226,Female,Computer Science,17.1,71.1,14,63,58.0,2.41,No
+STU-1227,Female,Mathematics,12.5,69.0,8,63,55.0,2.44,No
+STU-1228,Non-Binary,Computer Science,19.2,72.8,15,60,59.0,2.58,No
+STU-1229,Female,Business Analytics,16.6,86.6,5,60,57.0,2.44,No
+STU-1230,Female,Mathematics,5.0,76.1,10,57,48.0,2.14,No
+STU-1231,Male,Economics,32.3,90.1,5,79,80.0,3.41,Yes
+STU-1232,Female,Mathematics,26.5,85.3,15,91,85.0,3.24,Yes
+STU-1233,Female,Business Analytics,17.7,65.3,15,48,53.0,2.25,No
+STU-1234,Female,Economics,20.1,91.5,9,71,65.0,2.72,Yes
+STU-1235,Male,Economics,13.0,93.1,9,65,68.0,2.57,Yes
+STU-1236,Female,Mathematics,30.2,75.1,10,76,71.0,3.14,Yes
+STU-1237,Female,Business Analytics,31.4,89.2,8,100,95.0,3.53,Yes
+STU-1238,Male,Engineering,20.9,76.4,14,57,61.0,2.63,Yes
+STU-1239,Male,Computer Science,26.1,86.0,5,57,64.0,2.64,Yes
+STU-1240,Male,Business Analytics,21.1,72.4,5,61,65.0,2.53,Yes
+STU-1241,Male,Business Analytics,12.0,67.1,12,54,54.0,2.3,No
+STU-1242,Male,Economics,17.5,81.2,13,62,60.0,2.52,Yes
+STU-1243,Female,Business Analytics,20.8,83.8,9,59,63.0,2.73,Yes
+STU-1244,Male,Mathematics,17.3,81.0,6,64,68.0,2.83,Yes
+STU-1245,Non-Binary,Mathematics,18.7,73.2,6,51,55.0,2.35,No
+STU-1246,Female,Engineering,19.5,81.0,9,59,53.0,2.3,No
+STU-1247,Female,Economics,19.5,87.7,7,72,76.0,2.75,Yes
+STU-1248,Female,Mathematics,20.3,84.6,12,63,68.0,2.66,Yes
+STU-1249,Male,Computer Science,13.6,86.8,11,60,52.0,2.24,No
+STU-1250,Male,Mathematics,15.7,78.3,8,56,61.0,2.42,Yes
+STU-1251,Female,Engineering,12.3,96.7,11,63,65.0,2.69,Yes
+STU-1252,Female,Business Analytics,25.9,73.2,14,69,69.0,2.89,Yes
+STU-1253,Male,Engineering,7.4,89.9,9,60,51.0,2.29,No
+STU-1254,Male,Mathematics,26.9,96.8,5,85,82.0,3.75,Yes
+STU-1255,Female,Engineering,28.3,89.8,14,76,70.0,3.18,Yes
+STU-1256,Female,Engineering,18.2,83.0,8,52,59.0,2.72,No
+STU-1257,Female,Engineering,5.0,79.7,10,36,42.0,1.82,No
+STU-1258,Female,Computer Science,17.8,95.4,12,61,68.0,2.61,Yes
+STU-1259,Female,Economics,19.6,70.8,12,45,53.0,2.4,No
+STU-1260,Female,Computer Science,13.9,75.3,15,53,51.0,2.21,No
+STU-1261,Male,Business Analytics,16.9,81.0,15,67,64.0,2.65,Yes
+STU-1262,Female,Mathematics,29.2,97.4,15,94,88.0,4.0,Yes
+STU-1263,Male,Engineering,24.0,88.8,13,69,60.0,2.85,Yes
+STU-1264,Male,Business Analytics,14.5,75.3,15,49,54.0,2.25,No
+STU-1265,Female,Economics,10.4,81.9,15,48,46.0,2.23,No
+STU-1266,Female,Computer Science,18.0,78.9,12,68,64.0,2.68,Yes
+STU-1267,Female,Mathematics,18.7,77.9,12,66,61.0,2.67,Yes
+STU-1268,Female,Computer Science,23.0,94.8,8,91,90.0,3.39,Yes
+STU-1269,Male,Economics,16.8,71.3,14,53,46.0,1.8,No
+STU-1270,Male,Computer Science,23.1,100.0,6,55,57.0,2.56,No
+STU-1271,Female,Computer Science,31.6,93.3,11,85,87.0,3.36,Yes
+STU-1272,Male,Mathematics,24.9,95.9,10,81,89.0,3.46,Yes
+STU-1273,Male,Mathematics,19.7,80.4,8,50,51.0,2.3,No
+STU-1274,Male,Computer Science,18.9,83.5,12,32,41.0,1.95,No
+STU-1275,Male,Business Analytics,17.9,70.7,15,56,60.0,2.6,Yes
+STU-1276,Male,Business Analytics,27.1,79.8,12,59,69.0,3.11,Yes
+STU-1277,Female,Engineering,16.2,89.9,8,48,55.0,2.39,No
+STU-1278,Male,Computer Science,20.3,98.0,12,74,71.0,2.74,Yes
+STU-1279,Female,Mathematics,20.3,73.9,12,55,53.0,2.38,No
+STU-1280,Female,Business Analytics,17.0,81.3,10,67,64.0,2.6,Yes
+STU-1281,Female,Mathematics,11.8,83.5,7,57,65.0,2.18,Yes
+STU-1282,Male,Business Analytics,21.9,71.0,15,63,71.0,2.79,Yes
+STU-1283,Male,Mathematics,19.6,90.9,14,49,46.0,2.13,No
+STU-1284,Male,Business Analytics,23.0,77.8,14,62,54.0,2.6,No
+STU-1285,Male,Engineering,16.8,83.0,14,51,52.0,2.3,No
+STU-1286,Female,Economics,27.3,80.5,15,72,74.0,3.01,Yes
+STU-1287,Male,Computer Science,14.7,77.1,5,44,46.0,2.26,No
+STU-1288,Male,Engineering,30.3,84.9,8,75,77.0,3.49,Yes
+STU-1289,Male,Business Analytics,9.5,82.8,14,39,39.0,1.75,No
+STU-1290,Male,Computer Science,22.6,81.3,7,56,62.0,2.86,Yes
+STU-1291,Female,Engineering,22.9,77.7,5,70,73.0,2.95,Yes
+STU-1292,Male,Computer Science,15.2,88.2,14,64,71.0,3.05,Yes
+STU-1293,Female,Engineering,22.5,100.0,13,80,78.0,3.01,Yes
+STU-1294,Female,Engineering,27.7,86.4,14,67,77.0,3.26,Yes
+STU-1295,Female,Computer Science,6.7,95.0,7,33,39.0,1.81,No
+STU-1296,Male,Economics,23.0,71.1,13,52,54.0,2.12,No
+STU-1297,Male,Business Analytics,5.0,86.6,13,52,46.0,2.26,No
+STU-1298,Male,Business Analytics,14.2,74.0,13,67,64.0,2.32,Yes
+STU-1299,Female,Engineering,29.8,70.2,12,79,86.0,3.34,Yes
+STU-1300,Male,Business Analytics,16.5,77.6,9,53,46.0,2.15,No
+STU-1301,Female,Business Analytics,13.0,96.9,5,63,67.0,2.73,Yes
+STU-1302,Male,Economics,18.8,94.5,14,86,88.0,3.33,Yes
+STU-1303,Female,Computer Science,32.4,87.4,6,84,88.0,3.54,Yes
+STU-1304,Male,Computer Science,9.0,69.7,9,52,47.0,2.06,No
+STU-1305,Male,Economics,13.7,83.0,11,67,62.0,2.43,Yes
+STU-1306,Male,Mathematics,29.0,88.0,14,58,66.0,2.88,Yes
+STU-1307,Female,Computer Science,31.1,86.8,13,83,84.0,3.7,Yes
+STU-1308,Male,Computer Science,19.4,66.6,15,66,57.0,2.31,No
+STU-1309,Female,Business Analytics,12.6,76.1,9,54,64.0,2.4,Yes
+STU-1310,Female,Business Analytics,32.6,84.4,6,73,73.0,3.0,Yes
+STU-1311,Female,Business Analytics,29.6,90.4,6,66,75.0,3.04,Yes
+STU-1312,Non-Binary,Business Analytics,24.1,63.0,9,66,65.0,3.01,Yes
+STU-1313,Female,Engineering,15.1,83.4,6,66,58.0,2.42,No
+STU-1314,Male,Economics,19.7,86.4,8,87,80.0,3.15,Yes
+STU-1315,Male,Business Analytics,19.0,93.5,6,57,59.0,2.83,No
+STU-1316,Male,Engineering,22.0,91.9,10,68,65.0,2.52,Yes
+STU-1317,Female,Computer Science,28.7,90.8,7,88,80.0,3.52,Yes
+STU-1318,Female,Business Analytics,25.3,77.0,12,66,58.0,2.77,No
+STU-1319,Female,Business Analytics,13.5,65.9,13,53,60.0,2.34,Yes
+STU-1320,Male,Computer Science,28.3,81.1,7,67,69.0,3.14,Yes
+STU-1321,Male,Engineering,21.9,95.0,10,46,55.0,2.63,No
+STU-1322,Male,Business Analytics,24.1,98.9,9,73,75.0,3.23,Yes
+STU-1323,Male,Business Analytics,28.8,92.1,11,88,95.0,3.87,Yes
+STU-1324,Female,Economics,13.3,89.3,5,71,66.0,2.63,Yes
+STU-1325,Female,Mathematics,19.8,88.8,13,58,66.0,2.81,Yes
+STU-1326,Female,Computer Science,16.8,79.4,10,69,72.0,2.8,Yes
+STU-1327,Male,Business Analytics,10.6,83.7,13,64,56.0,2.34,No
+STU-1328,Female,Economics,22.1,100.0,10,82,76.0,3.16,Yes
+STU-1329,Male,Mathematics,35.1,75.6,13,79,78.0,3.11,Yes
+STU-1330,Male,Economics,9.0,100.0,15,57,56.0,2.51,No
+STU-1331,Female,Economics,19.8,81.8,15,74,65.0,2.98,Yes
+STU-1332,Male,Computer Science,23.8,98.3,8,81,80.0,2.96,Yes
+STU-1333,Male,Business Analytics,20.7,70.9,10,74,75.0,2.96,Yes
+STU-1334,Male,Mathematics,19.3,90.9,5,67,65.0,2.81,Yes
+STU-1335,Male,Economics,12.2,77.6,9,36,45.0,2.05,No
+STU-1336,Female,Computer Science,21.4,70.8,8,62,58.0,2.88,No
+STU-1337,Female,Computer Science,15.5,87.2,12,62,60.0,2.51,Yes
+STU-1338,Female,Economics,6.9,95.1,7,56,55.0,2.46,No
+STU-1339,Female,Mathematics,27.2,76.6,9,79,73.0,2.93,Yes
+STU-1340,Female,Computer Science,25.8,70.0,15,68,67.0,2.82,Yes
+STU-1341,Female,Economics,20.3,84.1,11,71,68.0,2.9,Yes
+STU-1342,Male,Computer Science,21.4,84.1,10,65,64.0,2.9,Yes
+STU-1343,Male,Computer Science,26.4,90.5,8,70,62.0,2.68,Yes
+STU-1344,Female,Computer Science,21.3,94.5,6,59,65.0,2.7,Yes
+STU-1345,Male,Computer Science,25.4,84.4,12,75,70.0,3.27,Yes
+STU-1346,Female,Computer Science,18.2,100.0,10,65,73.0,2.88,Yes
+STU-1347,Male,Economics,27.9,87.2,6,74,70.0,3.07,Yes
+STU-1348,Male,Computer Science,21.9,81.5,15,62,62.0,2.48,Yes
+STU-1349,Female,Mathematics,21.2,68.9,13,61,57.0,2.32,No

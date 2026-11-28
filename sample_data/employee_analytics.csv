@@ -1,0 +1,401 @@
+EmployeeID,Department,Role,Education,YearsExperience,Salary,PerformanceRating,JobSatisfaction,MonthlyHours,HireDate,Attrition
+EMP-5000,Marketing,Marketing Mgr,Master,1.0,53818.67,3,2.0,147,2021-10-03,No
+EMP-5001,Marketing,Content Strategist,Master,1.1,64258.13,2,4.58,177,2023-05-17,No
+EMP-5002,Engineering,Senior Dev,Master,13.8,128649.94,3,2.97,138,2024-07-21,No
+EMP-5003,HR,Recruiter,Bachelor,4.5,75085.95,4,2.06,152,2024-02-24,No
+EMP-5004,HR,HR Coordinator,Master,7.1,87842.11,3,1.6,156,2021-09-19,No
+EMP-5005,Product,Product Manager,Bachelor,1.6,60033.55,4,2.21,172,2020-05-26,No
+EMP-5006,Product,UX Designer,Master,1.5,64839.84,3,4.6,200,2020-09-26,No
+EMP-5007,Marketing,SEO Specialist,Master,2.1,69787.41,3,1.05,164,2024-04-07,No
+EMP-5008,Finance,Accountant,Master,7.6,,5,4.5,156,2023-04-30,No
+EMP-5009,Finance,Accountant,Bachelor,5.2,72315.38,3,3.47,160,2022-11-04,No
+EMP-5010,Marketing,Content Strategist,Master,11.3,114099.19,2,2.43,183,2023-05-18,Yes
+EMP-5011,Engineering,Senior Dev,Bachelor,1.0,53220.99,5,3.45,166,2023-07-23,No
+EMP-5012,Sales,Sales Rep,Bachelor,2.1,69142.29,3,3.88,156,2024-01-26,No
+EMP-5013,Finance,Finance Mgr,Bachelor,1.3,62148.59,3,4.63,175,2020-11-12,No
+EMP-5014,Product,Product Lead,Associate,3.1,68349.92,2,2.11,167,2022-04-18,Yes
+EMP-5015,Product,UX Designer,Bachelor,1.7,61136.64,4,4.47,156,2022-06-23,No
+EMP-5016,Marketing,Marketing Mgr,Bachelor,1.6,64940.09,3,4.73,179,2022-02-12,No
+EMP-5017,Finance,Financial Analyst,Bachelor,2.5,67834.44,3,2.12,176,2021-04-26,No
+EMP-5018,Product,Product Lead,Bachelor,3.9,72207.1,3,3.32,147,2021-08-26,No
+EMP-5019,Marketing,Content Strategist,Bachelor,4.8,79322.88,2,4.02,191,2023-04-24,No
+EMP-5020,,Finance Mgr,Bachelor,9.7,101115.21,4,1.39,164,2021-01-10,No
+EMP-5021,HR,Recruiter,Bachelor,2.6,73241.71,2,2.26,159,2021-12-08,Yes
+EMP-5022,Marketing,Marketing Mgr,Bachelor,1.8,56533.99,3,4.66,165,2020-09-13,No
+EMP-5023,Marketing,Marketing Mgr,Bachelor,2.2,59808.39,3,2.06,150,2023-09-24,No
+EMP-5024,Sales,Sales Lead,Bachelor,3.9,66969.14,5,1.73,148,2020-10-13,No
+EMP-5025,Sales,Sales Rep,Master,9.2,93908.87,4,4.13,130,2022-03-05,No
+EMP-5026,Engineering,Software Engineer,Bachelor,12.1,121603.82,5,1.98,152,2023-09-27,No
+EMP-5027,Finance,Financial Analyst,Bachelor,4.2,75382.15,3,3.25,145,2024-06-26,No
+EMP-5028,Engineering,QA Engineer,Master,2.7,66141.52,3,4.48,144,2024-04-08,No
+EMP-5029,HR,Recruiter,Bachelor,5.8,87541.87,2,2.92,197,2020-07-25,No
+EMP-5030,HR,HR Coordinator,Bachelor,3.3,74658.15,5,3.51,130,2024-05-10,No
+EMP-5031,Finance,Financial Analyst,Master,7.2,87326.69,4,2.64,147,2024-10-15,No
+EMP-5032,Product,Product Manager,Bachelor,1.9,60673.55,3,2.42,162,2020-08-13,No
+EMP-5033,Sales,Account Exec,Master,9.3,97881.84,2,4.03,158,2020-08-26,No
+EMP-5034,Engineering,Senior Dev,Master,1.4,65495.06,3,4.3,161,2020-09-24,No
+EMP-5035,Product,Product Manager,Bachelor,1.3,61401.65,3,4.58,172,2024-08-09,No
+EMP-5036,Finance,Accountant,Bachelor,5.1,73455.55,3,2.1,179,2023-04-16,No
+EMP-5037,Sales,Sales Lead,Bachelor,6.9,84840.19,1,3.67,146,2024-09-23,No
+EMP-5038,Product,UX Designer,Master,3.3,76393.74,3,3.13,197,2024-06-17,No
+EMP-5039,Product,UX Designer,PhD,5.3,76105.05,2,3.3,156,2023-03-29,No
+EMP-5040,Finance,Finance Mgr,Bachelor,3.9,70564.63,3,1.2,176,2024-08-21,No
+EMP-5041,HR,Recruiter,Bachelor,5.7,81979.84,3,2.07,134,2024-02-18,No
+EMP-5042,Marketing,Marketing Mgr,Bachelor,4.3,77046.39,1,1.65,140,2024-08-16,Yes
+EMP-5043,Sales,Sales Lead,Bachelor,5.9,82487.7,3,4.4,170,2021-11-10,No
+EMP-5044,Finance,Financial Analyst,Bachelor,4.5,71236.16,5,3.7,144,2023-04-08,No
+EMP-5045,Engineering,QA Engineer,Bachelor,1.7,59281.51,3,3.73,165,2022-09-05,No
+EMP-5046,Product,UX Designer,Master,8.4,97376.5,3,2.13,186,2021-11-18,No
+EMP-5047,Product,Product Manager,Bachelor,1.3,54197.48,4,3.74,142,2022-04-20,No
+EMP-5048,HR,HRBP,Master,3.5,70766.37,3,3.05,118,2024-05-11,No
+EMP-5049,Sales,Sales Lead,Bachelor,2.8,67302.02,3,3.75,158,2023-04-09,No
+EMP-5050,Finance,Financial Analyst,Master,1.4,62991.79,2,3.76,132,2022-12-10,No
+EMP-5051,Engineering,DevOps,Bachelor,2.5,67956.02,3,2.14,124,2020-10-17,No
+EMP-5052,Sales,Sales Lead,Bachelor,7.8,98204.25,3,4.44,162,2020-08-28,No
+EMP-5053,Marketing,Content Strategist,Master,2.7,69659.22,3,2.02,163,2020-10-03,No
+EMP-5054,Finance,Accountant,Associate,3.3,66178.1,3,4.49,132,2023-03-16,No
+EMP-5055,Product,UX Designer,Master,4.8,70561.87,5,3.23,150,2022-09-24,No
+EMP-5056,Marketing,SEO Specialist,Bachelor,5.8,79531.23,3,2.23,161,2022-05-14,No
+EMP-5057,Sales,Account Exec,Bachelor,4.1,66440.12,2,1.22,153,2023-12-27,Yes
+EMP-5058,Finance,Financial Analyst,Master,5.5,79913.45,5,3.4,157,2021-04-14,No
+EMP-5059,Product,UX Designer,Master,2.0,64453.79,3,4.47,161,2024-07-18,No
+EMP-5060,HR,Recruiter,Master,15.2,128183.58,4,1.9,137,2021-05-26,No
+EMP-5061,Engineering,DevOps,Bachelor,8.3,103092.25,1,1.45,176,2023-01-15,Yes
+EMP-5062,HR,Recruiter,Associate,2.1,67724.64,2,2.48,217,2024-02-04,Yes
+EMP-5063,Finance,Finance Mgr,Bachelor,6.1,80830.62,4,2.71,165,2024-07-05,No
+EMP-5064,Marketing,Content Strategist,Master,2.0,62902.97,4,3.81,147,2022-03-20,No
+EMP-5065,Engineering,Software Engineer,Bachelor,9.3,104936.74,3,3.99,183,2024-10-22,No
+EMP-5066,HR,HR Coordinator,Bachelor,2.2,68884.66,4,4.78,194,2020-09-20,No
+EMP-5067,Finance,Financial Analyst,Bachelor,5.5,81738.63,3,3.29,140,2024-02-04,No
+EMP-5068,Finance,Finance Mgr,Master,6.1,84224.58,4,4.68,157,2022-09-06,No
+EMP-5069,Engineering,Senior Dev,Associate,2.4,63661.45,3,4.73,152,2021-03-02,No
+EMP-5070,HR,HR Coordinator,Bachelor,5.5,79515.12,1,1.48,199,2022-10-28,Yes
+EMP-5071,Finance,Finance Mgr,PhD,4.7,76105.28,5,1.19,167,2024-06-03,No
+EMP-5072,Sales,Sales Rep,Master,19.5,149541.1,1,4.99,178,2023-09-23,No
+EMP-5073,Engineering,QA Engineer,Master,2.5,68053.81,2,3.5,135,2022-11-27,No
+EMP-5074,Product,Product Lead,Master,2.4,70803.14,4,2.89,162,2021-08-10,No
+EMP-5075,Marketing,Content Strategist,Bachelor,1.8,64505.84,2,3.92,152,2020-02-02,No
+EMP-5076,Sales,Sales Rep,Master,3.3,75677.66,4,2.95,127,2020-03-07,No
+EMP-5077,Marketing,Marketing Mgr,Bachelor,11.2,104807.92,2,3.23,179,2023-03-07,No
+EMP-5078,Engineering,Senior Dev,Master,2.8,62753.41,4,3.56,159,2020-09-14,No
+EMP-5079,Sales,Sales Rep,Bachelor,9.8,104499.22,4,4.23,139,2020-09-16,No
+EMP-5080,Finance,Financial Analyst,Bachelor,5.1,72095.42,3,4.11,115,2020-03-29,No
+EMP-5081,Finance,Accountant,PhD,8.2,93867.45,4,1.7,160,2020-02-16,No
+EMP-5082,Marketing,SEO Specialist,Master,3.9,73948.16,4,4.86,160,2020-06-11,No
+EMP-5083,Marketing,Content Strategist,Master,3.8,68844.28,2,3.48,174,2024-01-12,No
+EMP-5084,HR,HR Coordinator,Bachelor,1.6,66557.05,3,1.51,184,2021-12-20,No
+EMP-5085,HR,HR Coordinator,Master,23.8,180021.85,3,2.42,157,2024-01-15,No
+EMP-5086,Marketing,Marketing Mgr,Master,1.0,57392.79,1,1.37,146,2022-04-01,Yes
+EMP-5087,Finance,Finance Mgr,Bachelor,2.0,69234.62,3,4.94,122,2023-08-22,No
+EMP-5088,Engineering,DevOps,Bachelor,1.5,61305.49,5,1.22,193,2023-12-29,No
+EMP-5089,Product,Product Lead,Bachelor,1.0,62352.1,2,3.54,147,2024-02-01,No
+EMP-5090,Marketing,SEO Specialist,Bachelor,1.7,63952.96,2,4.22,148,2023-04-27,No
+EMP-5091,Engineering,DevOps,Master,1.7,64161.76,2,2.7,158,2023-12-11,No
+EMP-5092,Product,UX Designer,Master,14.0,126840.05,3,1.06,162,2022-03-21,No
+EMP-5093,Engineering,QA Engineer,Bachelor,4.9,74718.11,3,1.41,144,2020-10-29,No
+EMP-5094,Product,Product Manager,Bachelor,8.8,95238.22,5,1.92,174,2021-11-05,No
+EMP-5095,Sales,Account Exec,Bachelor,5.0,75324.44,3,2.15,186,2024-03-22,No
+EMP-5096,Marketing,SEO Specialist,Associate,11.3,104125.86,3,3.2,152,2024-03-18,No
+EMP-5097,Engineering,QA Engineer,Bachelor,1.6,66157.34,3,1.75,131,2021-04-25,No
+EMP-5098,Finance,Financial Analyst,Bachelor,5.4,77855.28,3,4.96,160,2020-06-03,No
+EMP-5099,Engineering,QA Engineer,Bachelor,1.2,950000.0,3,1.92,126,2022-12-18,No
+EMP-5100,Engineering,QA Engineer,PhD,10.5,108102.09,3,2.52,191,2023-06-22,No
+EMP-5101,HR,HRBP,Bachelor,1.8,60912.9,3,2.62,147,2021-08-18,No
+EMP-5102,HR,Recruiter,Bachelor,9.4,96254.29,3,3.42,141,2024-10-07,No
+EMP-5103,Marketing,SEO Specialist,Master,6.2,79216.16,3,4.37,190,2023-07-03,No
+EMP-5104,Sales,Sales Lead,Bachelor,10.8,102935.43,3,2.0,160,2021-11-07,No
+EMP-5105,Finance,Financial Analyst,Master,9.5,100540.84,3,1.06,185,2024-09-15,No
+EMP-5106,Product,UX Designer,PhD,3.2,76406.63,3,3.4,174,2023-08-12,No
+EMP-5107,Sales,Sales Lead,Bachelor,4.1,76126.67,3,3.59,176,2020-08-31,No
+EMP-5108,Sales,Sales Lead,Bachelor,1.4,59968.76,3,2.98,145,2023-03-15,No
+EMP-5109,Product,Product Manager,PhD,3.8,76784.64,3,2.96,188,2023-07-31,No
+EMP-5110,Product,Product Manager,Bachelor,3.0,66831.59,3,2.3,174,2020-05-06,No
+EMP-5111,Marketing,Content Strategist,Master,1.6,65261.03,3,2.97,175,2020-08-22,No
+EMP-5112,Marketing,Marketing Mgr,Bachelor,3.3,72355.89,3,4.08,133,2020-12-14,No
+EMP-5113,Engineering,QA Engineer,Master,6.0,78876.76,2,4.76,108,2020-02-05,No
+EMP-5114,Sales,Sales Lead,Bachelor,5.0,72425.6,2,3.91,158,2021-06-14,No
+EMP-5115,Finance,Financial Analyst,Bachelor,2.8,66690.39,3,3.56,149,2023-02-02,No
+EMP-5116,Engineering,Software Engineer,Bachelor,10.4,113612.25,5,4.16,135,2021-10-20,No
+EMP-5117,Product,Product Lead,Bachelor,8.0,100306.48,4,5.0,186,2021-11-13,No
+EMP-5118,HR,HR Coordinator,Associate,2.2,71168.58,4,1.51,172,2023-08-09,No
+EMP-5119,Marketing,Content Strategist,Bachelor,1.7,67427.74,3,1.61,163,2024-03-04,No
+EMP-5120,Finance,Finance Mgr,Master,7.5,93232.36,4,2.79,156,2020-09-25,No
+EMP-5121,Marketing,Content Strategist,Master,7.3,95539.33,3,1.91,120,2021-12-16,No
+EMP-5122,Sales,Sales Rep,Master,14.0,127210.95,3,2.17,180,2024-01-29,No
+EMP-5123,Finance,Financial Analyst,Bachelor,11.2,111767.08,3,4.03,178,2022-10-01,No
+EMP-5124,Marketing,SEO Specialist,Master,8.3,94882.56,3,1.88,182,2022-06-20,No
+EMP-5125,Sales,Sales Rep,Bachelor,1.9,58627.81,3,3.36,174,2023-10-16,No
+EMP-5126,Product,UX Designer,Master,8.0,90014.49,3,4.22,186,2024-02-22,No
+EMP-5127,Engineering,QA Engineer,Associate,8.6,101378.06,3,4.25,132,2022-07-11,No
+EMP-5128,Engineering,Software Engineer,Bachelor,2.2,57054.67,4,2.8,165,2022-11-24,No
+EMP-5129,HR,HRBP,Master,3.3,63851.95,4,4.65,148,2023-09-04,No
+EMP-5130,Engineering,QA Engineer,Bachelor,2.6,62037.26,3,3.21,132,2024-07-19,No
+EMP-5131,Finance,Financial Analyst,Master,1.7,53987.7,3,4.28,174,2023-09-25,No
+EMP-5132,Sales,Sales Lead,Bachelor,3.1,72110.85,3,4.33,172,2022-04-26,No
+EMP-5133,Sales,Sales Rep,Master,13.1,118541.98,4,3.96,131,2022-08-26,No
+EMP-5134,Marketing,Content Strategist,Associate,3.1,73875.65,3,1.96,134,2023-05-29,No
+EMP-5135,Marketing,Content Strategist,Master,10.8,107298.38,4,1.45,147,2022-03-30,No
+EMP-5136,Sales,Account Exec,Master,3.0,74915.95,5,4.85,133,2022-05-07,No
+EMP-5137,Product,UX Designer,Master,2.5,72606.14,3,2.63,153,2020-01-19,No
+EMP-5138,Engineering,DevOps,Bachelor,8.0,95524.3,4,4.96,159,2023-12-08,No
+EMP-5139,Sales,Sales Rep,Bachelor,9.1,95824.14,4,3.43,157,2024-03-20,No
+EMP-5140,HR,Recruiter,Bachelor,1.3,57703.71,5,3.16,146,2024-11-04,No
+EMP-5141,Sales,Account Exec,Bachelor,4.2,77470.21,2,2.22,152,2023-04-25,Yes
+EMP-5142,Engineering,QA Engineer,Bachelor,4.1,78677.03,2,4.77,148,2022-11-23,No
+EMP-5143,Marketing,SEO Specialist,Associate,7.1,96361.77,2,2.68,170,2023-08-13,No
+EMP-5144,Product,Product Lead,Bachelor,1.1,62805.57,2,4.95,190,2020-10-08,No
+EMP-5145,HR,HR Coordinator,Bachelor,2.4,61020.12,4,1.16,184,2024-09-06,No
+EMP-5146,Engineering,QA Engineer,Bachelor,1.3,66697.04,3,1.6,114,2023-09-01,No
+EMP-5147,Sales,Sales Rep,Bachelor,1.5,56261.01,3,4.03,166,2021-12-17,No
+EMP-5148,Marketing,SEO Specialist,Bachelor,1.0,64163.47,2,2.62,152,2024-03-16,No
+EMP-5149,Sales,Sales Lead,Master,1.7,56450.16,4,1.06,189,2023-06-29,No
+EMP-5150,HR,Recruiter,Bachelor,4.3,72060.52,3,3.93,155,2022-02-13,No
+EMP-5151,Engineering,Senior Dev,Bachelor,4.2,72233.15,2,3.36,165,2021-01-24,No
+EMP-5152,Finance,Finance Mgr,Bachelor,7.4,92336.39,2,3.19,179,2021-01-22,No
+EMP-5153,Marketing,Content Strategist,Master,2.6,68425.8,4,2.81,173,2021-02-02,No
+EMP-5154,Finance,Financial Analyst,Bachelor,4.6,82618.09,4,4.69,134,2023-03-23,No
+EMP-5155,Engineering,DevOps,Master,1.6,58234.82,3,2.99,195,2024-05-13,No
+EMP-5156,HR,HRBP,Bachelor,1.1,60576.78,3,3.45,139,2023-09-19,No
+EMP-5157,Finance,Accountant,Bachelor,9.7,105178.43,2,1.13,185,2022-02-23,Yes
+EMP-5158,Engineering,Senior Dev,Associate,2.6,73160.3,4,2.32,182,2021-12-16,No
+EMP-5159,Sales,Sales Rep,Bachelor,10.1,104227.41,3,4.14,165,2024-06-11,No
+EMP-5160,Finance,Accountant,Bachelor,4.8,79626.35,1,4.31,146,2024-07-21,No
+EMP-5161,Finance,Financial Analyst,Master,1.9,57559.43,3,2.67,176,2021-12-07,No
+EMP-5162,Marketing,SEO Specialist,PhD,5.1,84423.8,5,4.72,145,2021-07-23,No
+EMP-5163,Marketing,Marketing Mgr,Master,1.8,59476.41,3,3.85,156,2023-10-28,No
+EMP-5164,HR,HR Coordinator,Bachelor,9.0,98768.74,4,3.48,153,2024-09-09,No
+EMP-5165,HR,HRBP,Bachelor,2.6,67639.39,3,1.65,186,2024-09-04,No
+EMP-5166,Sales,Sales Rep,Bachelor,9.5,95076.33,4,4.49,157,2023-07-19,No
+EMP-5167,Engineering,Senior Dev,Bachelor,4.2,69799.71,3,2.13,142,2020-06-29,No
+EMP-5168,Marketing,Content Strategist,Bachelor,33.6,232369.54,3,1.04,189,2020-12-13,No
+EMP-5169,HR,HR Coordinator,Master,4.9,72176.5,2,2.75,178,2022-03-08,No
+EMP-5170,Sales,Sales Lead,Bachelor,3.5,67606.43,3,3.0,150,2024-05-31,No
+EMP-5171,Marketing,Marketing Mgr,Bachelor,8.7,94109.09,3,4.9,140,2023-04-30,No
+EMP-5172,HR,HRBP,PhD,13.5,126700.58,5,3.99,122,2020-08-08,No
+EMP-5173,Finance,Financial Analyst,Bachelor,2.5,70749.81,4,2.43,180,2021-10-30,No
+EMP-5174,Finance,Financial Analyst,Master,1.3,51783.77,3,2.38,153,2022-05-24,No
+EMP-5175,Marketing,Content Strategist,Bachelor,3.6,73175.97,5,2.68,174,2023-04-24,No
+EMP-5176,Marketing,Marketing Mgr,Bachelor,18.0,143229.49,2,1.8,146,2022-07-24,Yes
+EMP-5177,HR,Recruiter,Bachelor,1.9,59887.22,4,3.68,162,2020-07-25,No
+EMP-5178,Finance,Financial Analyst,Bachelor,5.2,78283.26,2,3.76,182,2024-08-04,No
+EMP-5179,Sales,Sales Lead,Bachelor,10.1,107063.28,4,4.67,164,2021-03-15,No
+EMP-5180,Engineering,Senior Dev,Master,2.9,74432.22,3,4.85,154,2021-05-17,No
+EMP-5181,Finance,Accountant,Bachelor,1.4,56912.71,3,4.86,169,2020-11-06,No
+EMP-5182,Sales,Sales Rep,Bachelor,10.5,110418.87,3,3.09,149,2021-06-24,No
+EMP-5183,Finance,Financial Analyst,Bachelor,3.2,66387.53,1,1.55,168,2021-12-12,Yes
+EMP-5184,Product,UX Designer,Bachelor,1.8,66514.55,2,2.87,134,2020-09-15,No
+EMP-5185,Product,UX Designer,Associate,5.4,83442.8,4,1.47,164,2024-05-14,No
+EMP-5186,Finance,Financial Analyst,Bachelor,1.8,64135.2,4,3.75,137,2020-02-26,No
+EMP-5187,Marketing,Marketing Mgr,Bachelor,8.5,95984.85,3,1.63,143,2021-10-07,No
+EMP-5188,Sales,Sales Rep,Master,4.0,71675.13,3,4.87,155,2021-07-08,No
+EMP-5189,Engineering,Senior Dev,Master,2.6,60563.76,4,2.88,143,2020-03-16,No
+EMP-5190,HR,HR Coordinator,Bachelor,1.5,65689.99,3,2.34,170,2022-07-07,No
+EMP-5191,HR,HRBP,Master,13.8,122122.04,2,1.67,170,2020-10-24,Yes
+EMP-5192,Sales,Sales Lead,PhD,2.4,61334.88,3,2.68,146,2023-07-07,No
+EMP-5193,Marketing,Marketing Mgr,Bachelor,2.3,62857.56,3,2.15,178,2021-05-28,No
+EMP-5194,Sales,Sales Rep,PhD,2.2,61372.03,3,2.18,149,2020-05-10,No
+EMP-5195,Engineering,Software Engineer,Bachelor,3.5,76303.63,4,3.05,151,2024-09-06,No
+EMP-5196,HR,HRBP,Bachelor,6.3,86780.8,3,1.03,135,2024-02-27,No
+EMP-5197,Sales,Sales Lead,Bachelor,7.9,99270.95,3,3.52,125,2020-04-14,No
+EMP-5198,Sales,Sales Rep,Master,3.2,75305.24,5,1.42,184,2021-07-17,No
+EMP-5199,Finance,Financial Analyst,PhD,8.9,95531.92,3,3.7,160,2023-07-25,No
+EMP-5200,Product,Product Manager,Bachelor,2.4,69614.67,4,2.83,190,2022-02-01,No
+EMP-5201,Finance,Financial Analyst,Master,4.2,74285.98,3,4.71,191,2022-10-21,No
+EMP-5202,HR,HR Coordinator,PhD,1.9,61071.37,3,3.34,143,2024-01-11,No
+EMP-5203,Sales,Account Exec,Master,9.5,100905.86,3,1.14,117,2020-08-30,No
+EMP-5204,Sales,Sales Lead,Bachelor,5.9,78342.23,3,4.24,130,2023-03-04,No
+EMP-5205,Sales,Sales Lead,Associate,6.0,84205.88,2,1.04,159,2020-11-28,Yes
+EMP-5206,Engineering,Senior Dev,Master,5.6,80368.88,3,2.24,170,2024-09-01,No
+EMP-5207,HR,Recruiter,Associate,1.0,57984.06,3,4.85,208,2024-11-06,No
+EMP-5208,HR,HRBP,Master,3.5,68447.75,3,4.14,185,2022-08-30,No
+EMP-5209,Product,UX Designer,Bachelor,2.0,64965.54,3,3.87,175,2021-07-13,No
+EMP-5210,Sales,Sales Lead,Master,8.5,97081.48,3,4.53,120,2022-07-05,No
+EMP-5211,HR,HR Coordinator,Bachelor,12.4,121962.87,3,3.66,159,2024-08-14,No
+EMP-5212,HR,HRBP,Bachelor,1.8,65509.99,3,2.82,163,2023-02-27,No
+EMP-5213,Finance,Financial Analyst,Bachelor,2.4,59884.81,3,1.93,159,2024-05-15,No
+EMP-5214,Engineering,DevOps,Master,6.7,87050.85,5,3.83,144,2020-11-29,No
+EMP-5215,Product,UX Designer,Bachelor,2.0,61175.76,4,2.67,172,2021-07-12,No
+EMP-5216,Product,Product Lead,Bachelor,10.2,100505.89,4,4.17,154,2022-12-06,No
+EMP-5217,Marketing,SEO Specialist,Bachelor,1.2,59268.79,4,2.36,140,2023-07-08,No
+EMP-5218,Product,Product Lead,Bachelor,1.6,66188.34,3,3.64,138,2024-07-10,No
+EMP-5219,Finance,Finance Mgr,Bachelor,5.4,86517.18,2,1.56,211,2020-08-11,Yes
+EMP-5220,HR,Recruiter,Associate,3.8,72014.14,2,4.06,117,2021-09-06,No
+EMP-5221,Product,UX Designer,Bachelor,2.0,63229.02,2,3.67,158,2023-05-07,No
+EMP-5222,Marketing,SEO Specialist,Bachelor,2.7,68859.32,4,3.34,180,2023-12-17,No
+EMP-5223,Product,UX Designer,Bachelor,1.5,53885.23,4,2.21,122,2023-05-11,No
+EMP-5224,Finance,Accountant,Master,8.4,97431.33,2,3.62,135,2021-01-07,No
+EMP-5225,Finance,Financial Analyst,Bachelor,2.7,63524.22,3,1.03,181,2021-12-06,No
+EMP-5226,Sales,Sales Rep,Bachelor,11.8,116217.96,3,1.18,158,2023-04-21,No
+EMP-5227,HR,Recruiter,Bachelor,1.5,56014.08,2,3.3,176,2022-01-14,No
+EMP-5228,Marketing,SEO Specialist,Master,8.2,99398.79,4,3.89,151,2022-11-17,No
+EMP-5229,Sales,Sales Lead,Bachelor,6.0,79563.88,2,4.67,169,2023-06-27,No
+EMP-5230,Marketing,Marketing Mgr,Bachelor,2.6,64123.49,3,3.34,150,2020-01-16,No
+EMP-5231,Product,UX Designer,Bachelor,5.8,79824.6,2,2.09,158,2021-02-21,Yes
+EMP-5232,HR,HRBP,Associate,4.7,76982.65,2,4.77,119,2022-06-16,No
+EMP-5233,Marketing,SEO Specialist,Bachelor,4.7,78841.76,3,3.51,166,2021-07-06,No
+EMP-5234,Sales,Account Exec,Master,1.9,55297.75,4,1.08,155,2024-05-15,No
+EMP-5235,Engineering,Software Engineer,Bachelor,4.4,75786.06,1,3.46,164,2023-07-19,No
+EMP-5236,Marketing,Content Strategist,Bachelor,1.0,59086.61,4,2.43,156,2023-01-31,No
+EMP-5237,Product,UX Designer,Master,5.1,72840.09,4,2.56,141,2021-06-29,No
+EMP-5238,HR,HR Coordinator,Bachelor,9.0,105738.91,3,4.46,169,2024-01-27,No
+EMP-5239,Sales,Sales Lead,Master,6.9,94006.81,1,3.25,129,2021-03-23,No
+EMP-5240,Product,Product Lead,Bachelor,3.9,72038.05,1,3.23,179,2024-11-17,No
+EMP-5241,Product,Product Lead,Bachelor,4.2,77016.29,3,2.58,194,2021-06-15,No
+EMP-5242,HR,Recruiter,Bachelor,5.7,80227.91,3,4.04,155,2024-11-26,No
+EMP-5243,Product,Product Lead,Master,12.4,121749.77,3,2.01,190,2021-11-21,No
+EMP-5244,HR,HRBP,Associate,4.9,71928.83,5,4.16,180,2024-02-12,No
+EMP-5245,HR,HR Coordinator,Master,5.7,87422.22,3,3.13,119,2021-05-19,No
+EMP-5246,Marketing,Content Strategist,Bachelor,4.5,72699.91,3,1.34,134,2024-05-05,No
+EMP-5247,HR,HRBP,Bachelor,3.9,71009.37,3,1.46,177,2023-07-10,No
+EMP-5248,Sales,Account Exec,Master,2.1,64325.28,1,3.08,186,2021-10-23,No
+EMP-5249,Sales,Sales Rep,Master,1.6,58064.39,5,2.03,122,2020-06-20,No
+EMP-5250,Product,UX Designer,Bachelor,3.9,71765.34,5,4.71,146,2021-07-19,No
+EMP-5251,Engineering,Software Engineer,Associate,8.8,94185.33,3,1.8,153,2022-03-17,No
+EMP-5252,HR,HRBP,Bachelor,8.0,90741.78,5,2.46,151,2021-02-16,No
+EMP-5253,Product,Product Lead,Associate,2.8,70671.7,4,4.05,173,2023-07-02,No
+EMP-5254,Finance,Finance Mgr,Associate,6.5,90720.21,4,2.76,175,2020-04-27,No
+EMP-5255,Marketing,Content Strategist,Bachelor,2.9,60600.74,2,3.41,188,2020-12-25,No
+EMP-5256,Engineering,DevOps,Bachelor,2.4,58773.74,5,2.51,187,2020-04-08,No
+EMP-5257,Product,UX Designer,Associate,11.7,117835.18,3,2.97,167,2022-04-07,No
+EMP-5258,Finance,Finance Mgr,PhD,2.1,56547.32,3,3.25,193,2024-05-09,No
+EMP-5259,Sales,Sales Rep,Master,3.5,73061.66,4,2.57,136,2020-07-23,No
+EMP-5260,Marketing,SEO Specialist,Master,5.9,89938.88,3,3.98,125,2023-04-12,No
+EMP-5261,Marketing,SEO Specialist,Bachelor,3.6,75619.47,3,4.76,163,2020-07-20,No
+EMP-5262,Finance,Accountant,Master,3.9,76288.81,3,2.42,127,2022-04-13,No
+EMP-5263,Sales,Account Exec,Bachelor,1.6,60761.13,2,1.5,126,2024-09-01,Yes
+EMP-5264,Engineering,Software Engineer,Master,2.1,64273.88,2,4.73,137,2022-05-16,No
+EMP-5265,Engineering,QA Engineer,Bachelor,1.8,58424.45,3,2.08,146,2022-11-13,No
+EMP-5266,Marketing,Content Strategist,Bachelor,2.3,59958.09,3,4.19,157,2020-07-11,No
+EMP-5267,Engineering,Senior Dev,Bachelor,1.8,64439.16,3,4.97,160,2021-06-08,No
+EMP-5268,Finance,Financial Analyst,Master,7.7,98599.73,1,4.74,168,2024-08-17,No
+EMP-5269,Product,Product Lead,Bachelor,3.8,70958.05,4,1.5,168,2024-07-05,No
+EMP-5270,Engineering,Software Engineer,Bachelor,1.7,64352.27,5,2.5,166,2021-01-31,No
+EMP-5271,Marketing,Marketing Mgr,Master,2.6,66573.02,5,4.39,128,2021-09-12,No
+EMP-5272,Sales,Sales Lead,Bachelor,3.0,64970.77,4,2.81,231,2023-07-03,Yes
+EMP-5273,Engineering,Software Engineer,Bachelor,3.6,65558.75,5,2.82,164,2021-04-16,No
+EMP-5274,Product,Product Lead,Bachelor,2.7,60937.2,3,1.06,160,2023-12-06,No
+EMP-5275,Sales,Sales Lead,Bachelor,3.7,70993.98,2,2.23,184,2024-11-02,Yes
+EMP-5276,HR,HR Coordinator,Master,6.9,85788.32,3,1.68,150,2023-05-23,No
+EMP-5277,Marketing,Marketing Mgr,Bachelor,2.6,61199.94,4,4.15,166,2024-09-07,No
+EMP-5278,Sales,Account Exec,Bachelor,2.0,65562.0,4,1.9,160,2020-09-29,No
+EMP-5279,Product,Product Manager,Master,3.9,77659.82,4,4.74,162,2020-08-20,No
+EMP-5280,Product,UX Designer,Associate,4.9,82408.25,5,2.87,128,2021-05-16,No
+EMP-5281,Finance,Accountant,Bachelor,7.5,98151.42,2,2.06,201,2023-03-28,Yes
+EMP-5282,Marketing,Content Strategist,Bachelor,1.8,65844.07,3,4.52,129,2023-08-09,No
+EMP-5283,Marketing,Content Strategist,Associate,2.8,67888.95,2,4.22,146,2023-09-22,No
+EMP-5284,Finance,Finance Mgr,Master,2.2,65683.26,3,4.96,144,2022-09-02,No
+EMP-5285,Sales,Account Exec,Bachelor,10.4,104190.0,3,4.63,158,2023-08-01,No
+EMP-5286,Finance,Financial Analyst,Master,6.1,79332.76,3,3.78,186,2021-03-18,No
+EMP-5287,Marketing,SEO Specialist,PhD,2.2,65503.08,4,2.3,139,2020-09-02,No
+EMP-5288,Marketing,SEO Specialist,PhD,2.0,67733.17,3,3.82,212,2024-08-12,No
+EMP-5289,Engineering,Senior Dev,Bachelor,3.9,77733.75,3,1.78,168,2022-02-02,No
+EMP-5290,Sales,Sales Lead,PhD,7.6,88199.57,3,2.77,179,2020-04-13,No
+EMP-5291,Sales,Sales Lead,Bachelor,5.2,85879.35,2,1.12,166,2020-04-24,Yes
+EMP-5292,Engineering,QA Engineer,Master,4.1,79468.97,5,2.06,205,2020-06-29,No
+EMP-5293,Engineering,QA Engineer,Bachelor,5.0,75295.49,4,3.16,124,2024-03-19,No
+EMP-5294,Marketing,SEO Specialist,Bachelor,1.8,66982.74,1,2.25,154,2023-06-07,Yes
+EMP-5295,Product,Product Manager,Master,1.2,52129.63,3,4.59,157,2020-09-25,No
+EMP-5296,Product,UX Designer,Master,8.2,87762.19,3,3.46,179,2023-07-23,No
+EMP-5297,Sales,Sales Lead,Master,2.7,68964.8,5,2.05,201,2020-12-07,No
+EMP-5298,HR,Recruiter,Master,1.6,60164.62,3,3.86,160,2020-06-08,No
+EMP-5299,Finance,Accountant,Bachelor,2.5,64728.14,3,1.59,156,2023-01-19,No
+EMP-5300,Finance,Accountant,Bachelor,2.9,73149.08,3,2.37,158,2023-03-01,No
+EMP-5301,Product,Product Lead,Master,6.1,80955.96,4,2.27,194,2022-09-23,No
+EMP-5302,Product,Product Manager,Master,1.9,68652.9,4,4.92,152,2023-08-17,No
+EMP-5303,Marketing,SEO Specialist,Bachelor,1.0,61494.72,2,1.33,172,2024-11-08,Yes
+EMP-5304,Finance,Finance Mgr,Bachelor,2.4,68136.37,2,4.33,197,2023-11-10,No
+EMP-5305,Product,Product Manager,Bachelor,4.8,71385.7,5,4.92,191,2023-05-17,No
+EMP-5306,Product,Product Lead,Bachelor,1.4,61414.99,3,1.64,194,2022-02-05,No
+EMP-5307,Engineering,Software Engineer,Bachelor,2.0,59044.53,3,2.1,208,2024-03-05,No
+EMP-5308,Sales,Sales Rep,Bachelor,4.8,84046.63,3,1.3,179,2020-06-04,No
+EMP-5309,Engineering,Software Engineer,Bachelor,6.2,91699.16,2,1.91,158,2020-03-15,Yes
+EMP-5310,Marketing,Marketing Mgr,Master,5.0,82617.16,1,3.37,149,2021-01-09,No
+EMP-5311,Product,UX Designer,Associate,1.2,57149.81,3,2.8,138,2022-04-23,No
+EMP-5312,Engineering,QA Engineer,Master,2.6,63169.7,5,1.99,133,2024-06-29,No
+EMP-5313,Finance,Accountant,Bachelor,8.2,88724.08,3,3.14,176,2024-06-14,No
+EMP-5314,Engineering,Senior Dev,Master,9.9,103922.64,4,2.61,157,2024-08-12,No
+EMP-5315,Engineering,Senior Dev,Bachelor,1.2,54556.85,3,3.19,149,2022-03-19,No
+EMP-5316,Finance,Accountant,Bachelor,3.2,62667.54,3,2.82,174,2021-07-31,No
+EMP-5317,Sales,Sales Rep,Bachelor,5.9,77979.44,5,1.26,183,2022-06-24,No
+EMP-5318,Finance,Financial Analyst,Bachelor,3.9,77099.11,3,2.96,181,2024-05-05,No
+EMP-5319,Sales,Sales Rep,Master,3.5,69263.3,3,4.89,150,2022-04-28,No
+EMP-5320,Product,UX Designer,Master,1.7,67661.5,3,2.12,176,2022-06-17,No
+EMP-5321,Marketing,SEO Specialist,Master,3.2,65143.13,5,4.83,158,2020-03-04,No
+EMP-5322,Sales,Sales Lead,Bachelor,10.8,105293.35,4,4.67,185,2020-10-06,No
+EMP-5323,Sales,Account Exec,Associate,1.6,58965.81,3,4.13,168,2023-10-24,No
+EMP-5324,Finance,Financial Analyst,Associate,4.0,73469.47,5,2.91,169,2023-04-13,No
+EMP-5325,HR,HRBP,Bachelor,5.1,83778.89,3,2.02,164,2024-03-10,No
+EMP-5326,Product,Product Manager,Bachelor,6.5,79512.77,3,3.82,155,2021-08-17,No
+EMP-5327,Sales,Account Exec,Bachelor,3.0,69299.52,5,1.28,189,2022-12-30,No
+EMP-5328,Finance,Financial Analyst,Bachelor,1.3,65476.61,1,4.85,112,2020-06-23,No
+EMP-5329,Sales,Sales Rep,Master,1.5,62697.31,3,4.07,139,2023-12-04,No
+EMP-5330,HR,HRBP,Bachelor,4.0,77935.52,4,1.86,177,2022-10-17,No
+EMP-5331,Product,Product Manager,Bachelor,9.0,99299.66,2,1.87,172,2022-07-01,Yes
+EMP-5332,Sales,Sales Rep,Bachelor,3.6,63981.46,4,1.29,184,2022-01-18,No
+EMP-5333,Sales,Sales Rep,Bachelor,2.2,58883.75,3,3.22,170,2024-04-10,No
+EMP-5334,HR,HRBP,Master,6.5,85844.81,4,3.99,192,2024-02-17,No
+EMP-5335,Marketing,SEO Specialist,Bachelor,6.8,86737.84,3,3.07,178,2023-06-22,No
+EMP-5336,Sales,Account Exec,Master,5.4,82716.4,5,4.37,133,2021-09-25,No
+EMP-5337,HR,Recruiter,Associate,2.3,60600.72,5,1.79,184,2022-01-30,No
+EMP-5338,Marketing,Marketing Mgr,Master,6.2,87095.98,4,2.42,143,2021-08-06,No
+EMP-5339,Marketing,SEO Specialist,Bachelor,1.8,60680.65,4,2.86,177,2023-08-12,No
+EMP-5340,HR,HR Coordinator,Master,3.1,62718.39,5,1.17,147,2020-02-19,No
+EMP-5341,HR,HR Coordinator,Master,1.9,62411.97,1,2.01,158,2020-10-27,Yes
+EMP-5342,Finance,Financial Analyst,Bachelor,3.9,73877.24,5,3.58,174,2023-05-09,No
+EMP-5343,HR,Recruiter,Master,5.5,81998.25,4,3.96,157,2023-06-11,No
+EMP-5344,Sales,Sales Lead,Master,2.2,66360.73,1,1.33,173,2022-12-30,Yes
+EMP-5345,Marketing,SEO Specialist,Bachelor,2.8,64855.07,3,4.01,152,2022-06-12,No
+EMP-5346,Marketing,Content Strategist,Master,7.3,90095.56,3,4.08,140,2023-01-31,No
+EMP-5347,Finance,Accountant,Bachelor,10.9,102430.33,2,4.16,194,2020-03-26,No
+EMP-5348,Marketing,Marketing Mgr,Master,20.1,153930.6,4,1.46,182,2024-07-21,No
+EMP-5349,Engineering,Senior Dev,PhD,1.2,64799.7,3,3.94,154,2020-02-15,No
+EMP-5350,Product,Product Manager,Master,1.3,60168.09,3,1.62,161,2022-09-27,No
+EMP-5351,Sales,Account Exec,Bachelor,6.2,86896.23,3,1.14,183,2021-01-31,No
+EMP-5352,HR,Recruiter,Master,3.9,69230.45,3,3.4,188,2020-07-12,No
+EMP-5353,Sales,Account Exec,Bachelor,2.8,73602.2,2,3.69,143,2021-04-18,No
+EMP-5354,Finance,Accountant,PhD,19.6,158946.21,4,4.18,161,2024-04-12,No
+EMP-5355,Finance,Financial Analyst,Associate,2.9,62311.82,3,4.67,169,2022-09-24,No
+EMP-5356,Engineering,Senior Dev,Bachelor,5.0,79697.33,3,1.07,167,2021-10-31,No
+EMP-5357,Sales,Account Exec,Bachelor,1.5,55980.42,1,2.74,149,2024-08-22,No
+EMP-5358,Engineering,DevOps,PhD,4.0,75354.13,3,3.32,187,2024-05-02,No
+EMP-5359,HR,HR Coordinator,Master,1.4,55691.72,1,2.21,181,2021-04-07,Yes
+EMP-5360,Engineering,Software Engineer,Bachelor,1.3,64119.71,3,1.8,138,2020-02-03,No
+EMP-5361,Sales,Sales Rep,Bachelor,3.9,75370.7,3,2.01,155,2024-06-15,No
+EMP-5362,Marketing,SEO Specialist,Bachelor,6.1,88744.09,4,4.91,173,2022-12-25,No
+EMP-5363,HR,HR Coordinator,Master,6.0,77844.42,4,1.54,174,2020-03-15,No
+EMP-5364,Marketing,SEO Specialist,Master,11.8,117611.39,4,2.88,129,2022-06-13,No
+EMP-5365,HR,HRBP,Bachelor,2.5,71647.35,4,3.23,128,2023-12-10,No
+EMP-5366,Product,Product Lead,Master,3.4,67556.99,3,4.27,133,2023-04-21,No
+EMP-5367,Sales,Sales Rep,Master,10.8,112427.21,5,2.27,150,2021-09-05,No
+EMP-5368,HR,HR Coordinator,Master,9.7,106375.51,5,2.33,153,2020-09-02,No
+EMP-5369,Finance,Financial Analyst,Bachelor,14.5,129461.63,4,4.75,160,2024-01-07,No
+EMP-5370,Sales,Sales Lead,Bachelor,1.7,67523.44,4,3.62,165,2023-05-28,No
+EMP-5371,Finance,Financial Analyst,Bachelor,6.9,93881.46,3,4.97,174,2023-09-06,No
+EMP-5372,Sales,Sales Lead,Bachelor,6.8,89650.27,3,1.0,156,2021-10-06,No
+EMP-5373,HR,Recruiter,Bachelor,2.7,61855.92,4,4.66,187,2023-11-13,No
+EMP-5374,HR,HRBP,PhD,4.5,71849.42,2,3.62,182,2021-07-31,No
+EMP-5375,Marketing,Content Strategist,Bachelor,7.6,94053.9,3,4.93,176,2021-03-14,No
+EMP-5376,Sales,Sales Lead,Bachelor,4.5,72288.6,5,1.08,186,2023-01-23,No
+EMP-5377,Product,UX Designer,Bachelor,6.0,82451.24,4,1.91,141,2023-08-12,No
+EMP-5378,HR,HR Coordinator,Associate,16.4,144761.63,3,2.06,138,2021-12-22,No
+EMP-5379,Sales,Sales Rep,Bachelor,3.1,64289.28,3,2.36,141,2020-01-23,No
+EMP-5380,Marketing,SEO Specialist,Master,1.7,57783.21,1,3.82,141,2022-03-17,No
+EMP-5381,Product,Product Lead,Master,1.4,63594.23,1,2.0,159,2022-03-17,Yes
+EMP-5382,Marketing,Marketing Mgr,Bachelor,8.9,93462.37,4,1.06,142,2021-12-22,No
+EMP-5383,Engineering,QA Engineer,Master,3.5,63791.78,1,1.48,198,2020-03-24,Yes
+EMP-5384,Sales,Sales Rep,PhD,3.5,77069.34,3,3.5,173,2021-06-22,No
+EMP-5385,HR,HR Coordinator,Bachelor,9.8,99563.41,3,1.21,173,2020-03-12,No
+EMP-5386,HR,Recruiter,Bachelor,2.1,69441.0,4,3.21,149,2021-07-13,No
+EMP-5387,Engineering,DevOps,Bachelor,3.1,67802.17,4,2.85,206,2022-02-06,No
+EMP-5388,Engineering,Software Engineer,Bachelor,2.1,58684.97,2,4.05,198,2024-08-30,No
+EMP-5389,Sales,Sales Rep,Bachelor,2.9,69680.73,3,4.4,137,2020-02-05,No
+EMP-5390,Engineering,Software Engineer,Master,1.8,54684.72,3,3.72,158,2022-01-25,No
+EMP-5391,Finance,Finance Mgr,PhD,1.9,58392.92,3,1.69,142,2023-10-27,No
+EMP-5392,Finance,Financial Analyst,Bachelor,6.1,86388.45,4,2.91,183,2023-08-19,No
+EMP-5393,Sales,Account Exec,Master,10.5,111360.93,3,2.26,160,2020-06-09,No
+EMP-5394,Sales,Sales Lead,Bachelor,2.1,69046.83,4,3.52,200,2022-08-03,No
+EMP-5395,HR,HR Coordinator,Master,2.6,71427.67,3,4.2,153,2021-03-03,No
+EMP-5396,Sales,Sales Rep,Bachelor,1.1,56194.36,3,3.02,184,2023-03-28,No
+EMP-5397,Sales,Sales Rep,Master,1.4,64865.74,5,2.29,142,2020-09-01,No
+EMP-5398,Sales,Sales Rep,Bachelor,1.0,59018.29,3,4.49,164,2022-04-18,No
+EMP-5399,Finance,Financial Analyst,Bachelor,11.4,105606.56,5,4.69,148,2024-02-06,No

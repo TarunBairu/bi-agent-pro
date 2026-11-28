@@ -1,0 +1,61 @@
+SourceRecord,FarmerID,FarmerName,City,CollectionCentre,MilkType,CollectionDate,QuantityInLitres,FatPercentage,RatePerLitre,TotalAmount,PaymentStatus,FarmerAge,ContactNumber,CollectionShift,MilkQualityGrade,TemperatureC,PaymentMode,Supervisor,RouteNumber
+1,F101,,Hyderabad,Uppal,Cow,2026-10-01,,,44.1,551.2,,59,9929897562,Evening,A,7.0,Bank Transfer,Ravi,2.0
+2,F102,Lakshmi,Secunderabad,Tarnaka,Buffalo,2026-10-01,18,6.8,71.4,1285.2,Paid,29,9349755449,Evening,C,4.7,UPI,Suresh,4.0
+3,F103,Suresh,Vijayawada,Benz Circle,Cow,2026-10-02,9.5,3.9,40.9,388.6,Paid,23,9034643021,Morning,A,6.1,Cash,Suresh,3.0
+4,F104,Anitha,Hyderabad,Uppal,Buffalo,2026-10-02,15,7.1,74.5,1117.5,Paid,50,9742544561,Morning,B,4.8,Cash,Suresh,4.0
+5,F105,Venkat,Vijayawada,Benz Circle,Cow,2026-10-03,11,4.0,42.0,462.0,Paid,38,9179546033,Evening,B,6.3,UPI,Ravi,2.0
+6,F106,Padma,Secunderabad,Bowenpally,Cow,2026-10-03,14,4.3,45.1,631.4,Pending,42,9474840675,Morning,A,6.6,Cash,Ravi,8.0
+7,F107,Kiran,Hyderabad,Uppal,Buffalo,2026-10-04,20,6.5,68.2,1364.0,Paid,25,9947007857,Evening,B,4.2,Cash,Meena,3.0
+8,F108,Sarita,Vijayawada,Benz Circle,Cow,2026-10-04,8.5,3.8,39.9,339.1,Paid,38,9374301949,Evening,A,7.5,Bank Transfer,Anitha,2.0
+9,F109,,,,Buffalo,,16,7.0,73.5,1176.0,Paid,50,9302377733,Morning,C,6.2,Cash,,
+10,F110,Rekha,Hyderabad,Kukatpally,Cow,,13,4.1,43.0,559.0,Paid,,,Morning,,6.1,Cash,Ravi,5.0
+11,F111,Farmer 111,Vijayawada,Benz Circle,Cow,2026-10-19,15,3.6,37.8,567.0,Paid,58,9962119200,Morning,C,3.8,Bank Transfer,Ravi,6.0
+12,F112,Farmer 112,Vijayawada,Gunadala,Cow,2026-10-10,13,4.1,43.0,559.0,Paid,56,9292160400,Morning,C,4.0,Cash,Meena,8.0
+13,F113,Farmer 113,Hyderabad,Kukatpally,Cow,2026-10-12,9.2,4.3,45.1,414.9,Paid,52,9308694564,Morning,A,4.9,Bank Transfer,Meena,6.0
+14,F114,Farmer 114,Secunderabad,Tarnaka,Buffalo,2026-10-25,11.8,6.8,71.4,842.5,Pending,61,9558391129,Evening,B,2.7,UPI,Ravi,4.0
+15,F115,Farmer 115,Secunderabad,Bowenpally,,,10.2,,46.2,471.2,,,9275606057,,B,,UPI,Suresh,3.0
+16,F116,Farmer 116,Vijayawada,Benz Circle,Buffalo,2026-10-29,12.1,6.7,70.4,851.8,Paid,29,9992757841,Morning,B,6.5,UPI,Anitha,5.0
+17,F117,Farmer 117,Vijayawada,Gunadala,Buffalo,2026-10-06,17.1,6.4,67.2,1149.1,Pending,59,9761417302,Evening,B,4.4,Bank Transfer,Kiran,8.0
+18,F118,Farmer 118,Hyderabad,Uppal,Cow,2026-10-25,14.7,4.4,46.2,679.1,Pending,50,9658369306,Morning,A,6.8,Cash,Meena,5.0
+19,F119,Farmer 119,Vijayawada,Benz Circle,Buffalo,2026-10-20,-12.5,7.1,74.5,1043.0,Paid,-5,9635681423,Morning,A,2.9,UPI,Ravi,5.0
+20,F120,Farmer 120,Secunderabad,Tarnaka,Buffalo,2026-10-23,16,6.3,66.1,1057.6,Pending,35,9040954295,Morning,B,6.9,Cash,Ravi,1.0
+21,F121,Farmer 121,Secunderabad,Tarnaka,Buffalo,2026-10-29,16,6.2,65.1,1041.6,Pending,29,9969873738,Morning,A,3.8,UPI,Ravi,4.0
+22,F122,Farmer 122,Hyderabad,Kukatpally,Cow,2026-10-16,8.7,125.0,46.2,401.9,Paid,64,9301462824,Morning,B,-18.0,UPI,Anitha,6.0
+23,F123,Farmer 123,Secunderabad,Tarnaka,Buffalo,2026-10-30,18.5,6.3,66.1,1222.8,Pending,54,9351996574,Evening,A,7.9,Bank Transfer,Anitha,7.0
+24,F124,Farmer 124,Vijayawada,Gunadala,Cwo,2026-10-29,9.6,6.7,70.4,675.8,Piad,62,9802467798,Evening,A,6.6,Bank Transfer,Anitha,8.0
+25,F125,Farmer 125,Secunderabad,Bowenpally,Buffalo,32/15/2026,9.8,6.4,67.2,658.6,Paid,34,9936666541,Evening,A,4.9,UPI,Suresh,6.0
+26,F126,,,,Buffalo,,15.1,6.5,,1029.8,Paid,49,9103392201,,B,2.7,UPI,,8.0
+27,F127,Farmer 127,Secunderabad,Bowenpally,Buffalo,2026-10-20,14.8,7.2,75.6,1118.9,Pending,48,9636172093,Morning,A,7.1,Cash,Meena,1.0
+28,F128,Farmer 128,Vijayawada,Gunadala,Buffalo,2026-10-13,12.8,6.3,66.1,846.1,Paid,55,ABC12345,Evening,A,5.9,Bank Transfer,Kiran,5.0
+29,F129,Farmer 129,Hyderabad,Kukatpally,Cow,2026-10-07,13.3,3.7,-44.1,99999.0,Paid,27,9272411678,Evening,A,3.0,Bank Transfer,Meena,3.0
+30,F130,Farmer 130,Hyderabad,Kukatpally,Cow,2026-10-18,9.2,4.0,42.0,386.4,Paid,44,9524124723,Evening,B,5.9,Cash,Meena,3.0
+31,F131,Farmer 131,Hyderabad,Uppal,Buffalo,2026-10-05,15.6,7.3,76.6,1195.0,Pending,50,9005950516,Morning,B,2.5,UPI,Ravi,8.0
+32,F132,Farmer 132,Hyderabad,Uppal,Cow,2026-10-28,13.9,4.6,48.3,671.4,Pending,58,9432134569,Nighttt,Z,5.2,Cash,Kiran,6.0
+33,F133,Farmer 133,Secunderabad,Tarnaka,Cow,2026-10-05,9.2,3.9,40.9,376.3,Pending,50,9095088213,Morning,B,6.2,Bank Transfer,Kiran,4.0
+34,F134,Farmer 134,,Gunadala,Cow,2026-10-17,8.3,,,400.9,Paid,41,9892471728,,B,7.3,,,8.0
+35,F135,Farmer 135,Vijayawada,Benz Circle,Cow,2026-10-25,14.3,4.6,48.3,690.7,Pending,Twenty Five,9197286476,Evening,C,4.2,Cash,Suresh,4.0
+36,F136,Farmer 136,Vijayawada,Gunadala,Buffalo,2026-10-30,10,7.0,73.5,735.0,Paid,36,9026435195,Evening,A,3.9,UPI,Suresh,8.0
+37,F137,Farmer 137,Vijayawada,Benz Circle,Cow,2026-10-26,ten litres,4.0,42.0,457.8,Paid,28,9047556044,Evening,C,4.5,Bank Transfer,Suresh,3.0
+38,F138,Farmer 138,Vijayawada,Gunadala,Buffalo,2026-10-12,16.8,7.3,76.6,1286.9,Pending,34,9951829387,Morning,A,2.9,Cash,Ravi,3.0
+39,F139,Farmer 139,Secunderabad,Tarnaka,Cow,2026-10-23,15.3,3.9,40.9,625.8,Pending,28,9760287476,Morning,C,8.1,UPI/Cash/Card/Other/Unknown,Suresh,6.0
+40,F140,Farmer 140,Hyderabad,Kukatpally,Cow,2026-10-04,10.7,3.8,39.9,426.9,Pending,31,9750428828,Morning,A,7.8,Bank Transfer,Ravi,8.0
+41,F141,Farmer 141,Vijayawada,,Cow,2026-10-16,18.9,,40.9,773.0,Paid,59,,Morning,A,6.1,,Anitha,
+42,F142,Farmer 142,Secunderabad,Tarnaka,Cow,2026-10-16,18.7,4.0,42.0,785.4,Paid,45,9002323945,Evening,A,2.9,Bank Transfer,Meena,6.0
+43,F143,,Vijayawada,,Buffalo,2026-10-15,12.8,7.2,75.6,,Paid,26,,Evening,B,3.0,Bank Transfer,Kiran,4.0
+44,F144,Farmer 144,Hyderabad,Kukatpally,Cow,2026-10-05,15.1,4.1,43.0,649.3,Pending,40,9584435519,Evening,A,8.1,UPI,Suresh,7.0
+45,F145,Farmer 145,Hyderbad,Benz Circle,Buffalo,2026-10-05,14.6,6.3,66.1,965.1,Paid,33,9153860028,Morning,C,3.2,UPI,Anitha,999.0
+46,F146,Farmer 146,Vijayawada,Benz Circle,Cow,2026-10-14,19.8,3.8,39.9,790.0,Paid,51,9855645342,Morning,A,3.4,Cash,Meena,2.0
+47,F147,Farmer 147,Secunderabad,Tarnaka,Cow,2026-10-10,14,-2.5,46.2,646.8,Pending,58,9767334670,Evening,C,250.0,UPI,Meena,6.0
+48,F148,Farmer 148,Vijayawada,Gunadala,Buffalo,2026-10-27,9.6,7.2,75.6,725.8,Pending,22,9989245130,Evening,A,4.3,UPI,Suresh,8.0
+49,F149,Farmer 149,Vijayawada,Benz Circle,Buffalo,2026-10-27,19,6.8,71.4,1356.6,Paid,42,9143081225,Evening,A,5.0,UPI,Suresh,2.0
+50,F150,Farmer 150,,,Cow,2026-10-20,8,4.4,46.2,,Paid,,9901310926,Evening,,5.0,,Ravi,7.0
+51,F151,Farmer 151,Secunderabad,Tarnaka,Cow,2026-10-18,8.7,4.3,45.1,392.4,Paid,65,9870309494,Morning,A,6.7,UPI,Kiran,1.0
+52,F152,Farmer 152,,Benz Circle,Cow,2026-10-08,,3.6,,389.3,Pending,38,,Evening,B,5.3,UPI,Suresh,2.0
+53,F153,Farmer 153,Vijayawada,Gunadala,Cow,2026-10-25,18.7,3.7,38.9,727.4,Paid,29,9268275208,Morning,A,7.4,Cash,Suresh,3.0
+54,F154,Farmer 154,Vijayawada,,Buffalo,,14.1,,74.5,1050.5,Pending,30,9805000959,Morning,A,5.5,,Suresh,5.0
+55,F155,Farmer 155,Vijayawada,Gunadala,Cow,2026-10-27,13.4,4.0,42.0,562.8,Pending,43,9771455106,Evening,A,4.2,UPI,Ravi,7.0
+56,F156,Farmer 156,Secunderabad,Tarnaka,Cow,2026-10-22,10.9,3.7,38.9,424.0,Paid,48,9193944781,Morning,A,3.7,UPI,Ravi,1.0
+57,F157,Farmer 157,Hyderabad,Uppal,Buffalo,2026-10-05,11,6.4,67.2,739.2,Paid,36,9417618988,Morning,A,7.0,UPI,Anitha,1.0
+58,F158,Farmer 158,Vijayawada,Benz Circle,Cow,2026-10-13,18.6,3.8,39.9,742.1,Paid,41,9729357734,Evening,C,3.8,Cash,Anitha,6.0
+59,F159,Farmer 159,Vijayawada,Gunadala,Buffalo,2026-10-17,12.8,6.7,70.4,901.1,Pending,51,9433924178,Morning,B,6.2,Bank Transfer,Suresh,3.0
+60,F160,Farmer 160,Hyderabad,Kukatpally,,2026-10-01,12.1,6.7,,851.8,Pending,,9401212557,Evening,A,6.1,UPI,Kiran,

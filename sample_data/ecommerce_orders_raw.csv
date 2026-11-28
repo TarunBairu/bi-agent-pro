@@ -1,0 +1,52 @@
+Order ID,Order Date,Ship Date,Customer ID,Customer Name,Product,Category,Region,City,Quantity,Unit Price,Discount,Sales,Payment Method,Order Status,Sales Channel,Customer Email,Unnamed: 17,Internal Notes
+ORD-10000,2025-04-29 00:00:00,,C1210,Vikram Singh,Smartphone,Electronics,West,Mumbai,6,24692.85,,148157.1,Credit Card,Cancelled,In-store,customer40@example.com,,priority customer
+ORD-10001,2026-07-03 00:00:00,2026-07-10 00:00:00,C1317,Divya Nair,Notebook Pack,Stationery,Central,Raipur,3,258.38,,775.14,Credit Card,Delivered,Website,customer452@example.com,,manual review
+ORD-10002,2025-04-28 00:00:00,2025-04-29 00:00:00,C1134,Divya Nair,Smartphone,Electronics,West,Mumbai,5,23229.14,0.05,110338.41,Cash on Delivery,Shipped,Mobile App,customer83@example.com,,
+ORD-10003,2025-07-06 00:00:00,2025-07-12 00:00:00,C1272,Ananya Iyer,Water Bottle,Home & Kitchen,west ,Surat,6,477.79,5.0,2723.4,Net Banking,Shipped,Marketplace,customer376@example.com,,
+ORD-10004,2025-12-07 00:00:00,2025-12-13 00:00:00,C1202,Mohammed Khan,Smartphone,Electronics,Central,Nagpur,1,22231.63,,22231.63,Cash on Delivery,Delivered,Marketplace,customer230@example.com,,priority customer
+ORD-10005,not available,2025-04-09 00:00:00,C1384,Divya Nair,Laptop,Electronics,West,Surat,3,51185.79,5.0,145879.5,UPI,Delivered,In-store,customer263@example.com,,
+ORD-10006,2025-10-12 00:00:00,2025-10-19 00:00:00,C1006,Vikram Singh,Backpack,Accessories,South,Vijayawada,1,1360.0,10.0,1224.0,Cash on Delivery,Delivered,Marketplace,customer233@example.com,,call customer
+ORD-10007,2025-04-20 00:00:00,2025-04-22 00:00:00,C1215,Vikram Singh,Backpack,Accessories,East,Kolkata,3,1705.32,15.0,4348.57,Net Banking,Delivered,Mobile App,customer297@example.com,,manual review
+ORD-10008,2025-10-15 00:00:00,2025-10-23 00:00:00,C1095,Priya Reddy,Backpack,Accessories,South,Vijayawada,2,1428.38,,2856.76,Cash on Delivery,Delivered,In-store,customer467@example.com,,call customer
+ORD-10009,2025-12-15 00:00:00,2025-12-20 00:00:00,C1093,Divya Nair,Smart Watch,Electronics,North,Chandigarh,6,3753.47,0.05,21394.78,Net Banking,Delivered,In-store,customer173@example.com,,
+ORD-10010,2026-09-17 00:00:00,2026-09-22 00:00:00,C1195,Vikram Singh,Jeans,Fashion,West,Surat,3,1429.08,,4287.24,Cash on Delivery,Delivered,Marketplace,customer210@example.com,,call customer
+ORD-10011,2025-09-27 00:00:00,2025-10-03 00:00:00,C1185,Aarav Sharma,Backpack,Accessories,West,Pune,6,1322.21,0.0,7933.26,Net Banking,Returned,In-store,customer157@example.com,,
+ORD-10012,2025-06-22 00:00:00,2025-06-26 00:00:00,C1103,Divya Nair,Study Table,Furniture,North,Chandigarh,1,6010.17,0.2,4808.14,Net Banking,Processing,In-store,,,
+ORD-10013,2026-02-18 00:00:00,2026-02-20 00:00:00,C1070,,Notebook Pack,Stationery,east,Patna,3,257.11,,771.33,Debit Card,Delivered,Website,customer365@example.com,,call customer
+ORD-10014,2025-12-28 00:00:00,2025-12-29 00:00:00,C1168,Divya Nair,Mixer Grinder,Home & Kitchen,Central,Indore,6,4182.83,0.2,20077.58,Cash on Delivery,Processing,In-store,customer180@example.com,,
+ORD-10015,2026-07-19 00:00:00,2026-07-23 00:00:00,C1016,Ananya Iyer,Smartphone,Electronics,West,Mumbai,3,28661.03,15.0,73085.63,Credit Card,Shipped,In-store,customer338@example.com,,
+ORD-10016,2026-01-16 00:00:00,2026-01-23 00:00:00,C1001,Priya Reddy,Wireless Mouse,Electronics,East,Kolkata,5,804.85,0.0,4024.25,Cash on Delivery,Delivered,Website,customer20@example.com,,call customer
+ORD-10017,2026-05-12 00:00:00,2026-05-15 00:00:00,C1327,Priya Reddy,T-Shirt,Fashion,North,Delhi,5,722.81,0.15,3071.94,Net Banking,Returned,Marketplace,customer250@example.com,,call customer
+ORD-10018,2025-03-03 00:00:00,2025-03-07 00:00:00,C1445,Meera Das,Wireless Mouse,Electronics,South,Vijayawada,2,793.33,5.0,1507.33,Cash on Delivery,Shipped,Mobile App,customer177@example.com,,
+ORD-10019,2026-04-08 00:00:00,2026-04-14 00:00:00,C1331,Meera Das,Bedsheet,Home & Kitchen,North,Jaipur,1,1104.76,15.0,939.05,Net Banking,Cancelled,Marketplace,customer157@example.com,,manual review
+ORD-10020,2026-01-10 00:00:00,2026-01-12 00:00:00,C1348,Rahul Kumar,Smartphone,electronics,East,Patna,3,22291.26,0.1,60186.4,Net Banking,Delivered,Mobile App,customer260@example.com,,call customer
+ORD-10021,2026-09-27 00:00:00,2026-10-02 00:00:00,C1134,Aarav Sharma,Bedsheet,Home & Kitchen,North,Delhi,6,1275.45,10.0,6887.43,Cash on Delivery,Cancelled,Website,customer80@example.com,,manual review
+ORD-10022,2026-09-18 00:00:00,2026-09-19 00:00:00,C1134,Aarav Sharma,Backpack,Accessories,West,Mumbai,1,1301.13,5.0,1236.07,Net Banking,Delivered,Marketplace,customer489@example.com,,
+ORD-10023,2025-02-09 00:00:00,2025-02-13 00:00:00,C1039,Divya Nair,Mixer Grinder,Home & Kitchen,West,Surat,2,3141.25,0.05,5968.38,Net Banking,Delivered,Mobile App,customer47@example.com,,call customer
+ORD-10024,2025-01-09 00:00:00,2025-01-17 00:00:00,C1221,Sneha Patel,Wireless Mouse,Electronics,Central,Raipur,3,1005.8,,3017.4,Net Banking,Delivered,Mobile App,customer278@example.com,,call customer
+ORD-10025,2026-01-13 00:00:00,2026-01-21 00:00:00,C1137,Kiran Rao,Jeans,Fashion,South,Hyderabad,4,1477.92,,5911.68,Credit Card,Shipped,Mobile App,customer459@example.com,,priority customer
+ORD-10026,2025-05-05 00:00:00,2025-05-07 00:00:00,C1354,Divya Nair,Laptop,Electronics,Central,Indore,2,44301.08,0.0,88602.16,Cash on Delivery,Shipped,Website,customer291@example.com,,call customer
+ORD-10027,2025-02-15 00:00:00,2025-02-20 00:00:00,C1354,Vikram Singh,Wireless Mouse,Electronics,Central,Indore,4,762.92,0.15,2593.93,Credit Card,Shipped,Mobile App,customer458@example.com,,
+ORD-10028,2025-06-03 00:00:00,2025-06-09 00:00:00,C1366,Vikram Singh,Water Bottle,Home & Kitchen,West,Surat,6,352.52,10.0,1903.61,UPI,Delivered,Mobile App,customer237@example.com,,call customer
+ORD-10029,2025-03-30 00:00:00,2025-04-03 00:00:00,C1066,Divya Nair,Study Table,Furniture,North,Chandigarh,1,8085.87,0.2,6468.7,Cash on Delivery,Delivered,Mobile App,customer383@example.com,,call customer
+ORD-10030,2025-02-14 00:00:00,2025-02-19 00:00:00,C1385,Divya Nair,Study Table,Furniture,Central,Bhopal,3,5683.47,15.0,14492.85,Net Banking,Processing,Marketplace,customer181@example.com,,
+ORD-10031,2025-01-20 00:00:00,2025-01-26 00:00:00,C1270,Sneha Patel,Backpack,Accessories,South,Hyderabad,4,1558.02,0.15,5297.27,UPI,cancelled,Marketplace,customer169@example.com,,priority customer
+ORD-10032,2026-03-18 00:00:00,2026-03-22 00:00:00,C1126,Aarav Sharma,Water Bottle,Home & Kitchen,Central,Nagpur,4,448.03,0.1,1612.91,Credit Card,Delivered,Mobile App,customer167@example.com,,
+ORD-10033,2026-09-04 00:00:00,2026-09-09 00:00:00,C1190,Vikram Singh,Smartphone,Electronics,Central,Indore,1,27305.68,0.2,21844.54,Net Banking,Delivered,Marketplace,customer116@example.com,,call customer
+ORD-10034,2025-12-07 00:00:00,2025-12-15 00:00:00,C1396,Priya Reddy,Jeans,Fashion,Central,Nagpur,6,1481.63,0.1,8000.8,UPI,Returned,Mobile App,customer371@example.com,,manual review
+ORD-10035,2026-07-22 00:00:00,2026-07-25 00:00:00,C1035,Rahul Kumar,Smartphone,Electronics,South,Hyderabad,3,20823.82,5.0,59347.89,Net Banking,Delivered,Website,customer59@example.com,,manual review
+ORD-10036,2026-03-14 00:00:00,2026-03-17 00:00:00,C1213,Mohammed Khan,Office Chair,Furniture,West,Ahmedabad,3,8846.92,0.1,35930.83,UPI,Delivered,Marketplace,customer168@example.com,,
+ORD-10037,2026-09-03 00:00:00,2026-09-09 00:00:00,C1239,Priya Reddy,Water Bottle,Home & Kitchen,South,Bengaluru,4,506.11,,2024.44,UPI,Delivered,Website,customer372@example.com,,
+ORD-10038,2026-08-11 00:00:00,2026-08-15 00:00:00,C1292,Ananya Iyer,Jeans,Fashion,Central,Raipur,3,1910.53,5.0,5445.01,Net Banking,Shipped,Website,customer353@example.com,,manual review
+ORD-10039,2026-08-28 00:00:00,2026-08-31 00:00:00,C1313,Meera Das,Smart Watch,Electronics,East,Bhubaneswar,5,3021.44,5.0,14351.84,Net Banking,Delivered,Website,customer344@example.com,,
+ORD-10040,2026-02-03 00:00:00,2026-02-05 00:00:00,C1046,Mohammed Khan,Jeans,Fashion,West,Surat,4,1512.2,,6048.8,Debit Card,return,Marketplace,customer2@example.com,,manual review
+ORD-10041,2025-06-09 00:00:00,2025-06-11 00:00:00,C1020,Mohammed Khan,Laptop,Electronics,East,Patna,3,63175.74,0.0,189527.22,Debit Card,Shipped,Website,customer57@example.com,,priority customer
+ORD-10042,2025-08-31 00:00:00,2025-09-07 00:00:00,C1120,Meera Das,Office Chair,Furniture,East,Kolkata,4,6473.74,5.0,24600.21,Net Banking,RETURNED,Mobile App,customer30@example.com,,priority customer
+ORD-10043,2025-02-01 00:00:00,2025-02-06 00:00:00,C1126,Rahul Kumar,Bedsheet,Home & Kitchen,South,Vijayawada,6,1107.67,0.05,6313.72,UPI,Delivered,Mobile App,customer120@example.com,,manual review
+ORD-10044,2026-03-17 00:00:00,2026-03-19 00:00:00,C1355,Aarav Sharma,Bedsheet,Home & Kitchen,West,Surat,5,1245.58,0.2,4982.32,Net Banking,Delivered,In-store,customer134@example.com,,manual review
+ORD-10045,2026-03-16 00:00:00,2026-03-23 00:00:00,C1389,Kiran Rao,Water Bottle,Home & Kitchen,East,Bhubaneswar,3,437.09,0.15,1114.58,Credit Card,Delivered,Website,customer277@example.com,,priority customer
+ORD-10046,2025-10-17 00:00:00,2025-10-21 00:00:00,C1351,Kiran Rao,Jeans,Fashion,Central,,2,1325.29,,2650.58,Credit Card,Delivered,Website,customer130@example.com,,priority customer
+ORD-10047,2025-12-27 00:00:00,2026-01-04 00:00:00,C1259,Kiran Rao,Office Chair,Furniture,Central,Nagpur,3,8265.02,15.0,21075.8,Debit Card,Delivered,Website,customer16@example.com,,priority customer
+ORD-10048,2025-03-21 00:00:00,2025-03-24 00:00:00,C1094,Aarav Sharma,Backpack,Accessories,North,Lucknow,4,1556.77,,6227.08,Debit Card,Shipped,Marketplace,customer88@example.com,,priority customer
+ORD-10049,2026-03-31 00:00:00,2026-04-08 00:00:00,C1015,Divya Nair,Laptop,Electronics,South,Hyderabad,3,46257.22,0.15,117955.91,Credit Card,Shipped,Mobile App,customer468@example.com,,
+ORD-10050,2025-02-18 00:00:00,2025-02-21 00:00:00,C1076,Sneha Patel,Smart Watch,Electronics,East,Patna,4,4668.6,5.0,17740.68,Debit Card,Cancelled,Marketplace,customer151@example.com,,call customer
