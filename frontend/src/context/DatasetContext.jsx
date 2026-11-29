@@ -76,6 +76,26 @@ export const DatasetProvider = ({ children }) => {
     }
   };
 
+  // Trigger supervised workflow with high-level analytical goal
+  const triggerSupervisedWorkflow = async (goal, config = {}) => {
+    if (!selectedDatasetId || !goal) return;
+    try {
+      setIsWorkflowRunning(true);
+      const res = await workflowApi.startSupervised(selectedDatasetId, { goal, ...config });
+      if (res.data.status === 'success') {
+        setActiveWorkflow(res.data.state);
+        const detail = await datasetApi.get(selectedDatasetId);
+        setSelectedDataset(detail.data);
+      }
+      return res.data;
+    } catch (err) {
+      console.error('Supervised workflow execution error:', err);
+      throw err;
+    } finally {
+      setIsWorkflowRunning(false);
+    }
+  };
+
   return (
     <DatasetContext.Provider
       value={{
@@ -88,6 +108,7 @@ export const DatasetProvider = ({ children }) => {
         setActiveWorkflow,
         isWorkflowRunning,
         triggerFullWorkflow,
+        triggerSupervisedWorkflow,
         loading,
       }}
     >

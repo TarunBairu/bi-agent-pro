@@ -43,6 +43,8 @@ export const agentApi = {
 export const workflowApi = {
   start: (datasetId, config = { cleaning_mode: 'auto' }) => 
     api.post(`/workflow/start/${datasetId}`, config),
+  startSupervised: (datasetId, config = {}) =>
+    api.post(`/workflow/supervised/${datasetId}`, config),
   status: (workflowId) => api.get(`/workflow/${workflowId}/status`),
   logs: (workflowId) => api.get(`/workflow/${workflowId}/logs`),
   latest: (datasetId) => api.get(`/workflow/latest/${datasetId}`),

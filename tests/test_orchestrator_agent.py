@@ -143,3 +143,33 @@ def test_error_handling_nonexistent_dataset(orchestrator):
     assert result.status == "failed"
     assert result.workflow_status == "failed"
     assert "not found" in result.error.lower()
+
+def test_supervisor_workflow_planning_and_execution(orchestrator, imported_sales_dataset):
+    goal = "Investigate key revenue drivers and forecast next period; skip heavy cleaning since data is valid."
+    result = orchestrator.run_supervised_workflow(
+        dataset_id=imported_sales_dataset,
+        goal=goal
+    )
+
+    assert result.status == "success"
+    assert result.workflow_status == "completed"
+    assert result.state.supervisor_plan is not None
+    assert "stages" in result.state.supervisor_plan
+    assert len(result.state.supervisor_plan["stages"]) >= 2
+    assert result.state.supervisor_synthesis is not None
+    assert "executive_summary" in result.state.supervisor_synthesis
+    assert result.state.user_goal == goal
+
+def test_supervisor_workflow_profiling_focus(orchestrator, imported_sales_dataset):
+    goal = "Only profile dataset health and quality score without building charts."
+    result = orchestrator.run_supervised_workflow(
+        dataset_id=imported_sales_dataset,
+        goal=goal
+    )
+
+    assert result.status == "success"
+    assert result.workflow_status == "completed"
+    assert result.state.supervisor_plan is not None
+    # Check that skipped stages exist in execution history
+    skipped_events = [ev for ev in result.state.agent_execution_history if ev.status == "skipped"]
+    assert len(skipped_events) >= 1

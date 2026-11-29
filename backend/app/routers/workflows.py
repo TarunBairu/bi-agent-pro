@@ -38,6 +38,41 @@ def start_workflow(
 
     return result
 
+@router.post("/supervised/{dataset_id}")
+def start_supervised_workflow(
+    dataset_id: str,
+    payload: Dict[str, Any] = Body(...),
+    db: Session = Depends(get_db)
+):
+    """
+    Executes an LLM-Supervised dynamic workflow where the Master Supervisor plans,
+    selectively executes or skips specialist agents based on the user's goal, and delivers
+    an executive cross-agent meta-synthesis.
+    """
+    d = db.query(DatasetModel).filter(DatasetModel.dataset_id == dataset_id).first()
+    if not d:
+        raise HTTPException(status_code=404, detail="Dataset not found")
+
+    goal = payload.get("goal", "").strip()
+    if not goal:
+        raise HTTPException(status_code=400, detail="Strategic analytical goal must be provided for the supervisor.")
+
+    cleaning_mode = payload.get("cleaning_mode", "auto")
+    manual_ops = payload.get("manual_cleaning_operations")
+    target_metric = payload.get("target_metric")
+    dimension = payload.get("dimension")
+
+    result = orchestrator.run_supervised_workflow(
+        dataset_id=dataset_id,
+        goal=goal,
+        cleaning_mode=cleaning_mode,
+        manual_cleaning_operations=manual_ops,
+        target_metric=target_metric,
+        dimension=dimension
+    )
+
+    return result
+
 @router.get("/{workflow_id}/status")
 def get_workflow_status(workflow_id: str):
     """

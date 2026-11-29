@@ -25,10 +25,21 @@ class SharedWorkflowState(BaseModel):
     current_agent: Optional[str] = None
     error_message: Optional[str] = None
     agent_execution_history: List[AgentExecutionEvent] = []
+    user_goal: Optional[str] = None
+    supervisor_plan: Optional[Dict[str, Any]] = None
+    supervisor_synthesis: Optional[Dict[str, Any]] = None
 
 class WorkflowStartInput(BaseModel):
     dataset_id: str = Field(..., description="Unique dataset identifier to process")
     cleaning_mode: str = Field("auto", description="'auto' or 'manual'")
+    manual_cleaning_operations: Optional[List[Dict[str, Any]]] = None
+    target_metric: Optional[str] = None
+    dimension: Optional[str] = None
+
+class SupervisedWorkflowInput(BaseModel):
+    dataset_id: str = Field(..., description="Unique dataset identifier to process")
+    goal: str = Field(..., description="High-level analytical objective or directive for the LLM Supervisor")
+    cleaning_mode: Optional[str] = Field("auto", description="'auto' or 'manual'")
     manual_cleaning_operations: Optional[List[Dict[str, Any]]] = None
     target_metric: Optional[str] = None
     dimension: Optional[str] = None
