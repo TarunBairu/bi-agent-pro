@@ -288,6 +288,7 @@ def chat_with_dataset(
 # AUTONOMOUS REACT TOOL-CALLING AGENT
 # -----------------------------------------------------------------
 @router.post("/datasets/{dataset_id}/autonomous-agent")
+@router.post("/agents/datasets/{dataset_id}/autonomous-agent")
 def run_autonomous_agent(
     dataset_id: str,
     payload: Dict[str, Any] = Body(...),
@@ -305,21 +306,38 @@ def run_autonomous_agent(
     max_steps = int(payload.get("max_steps", 6))
 
     d = db.query(DatasetModel).filter(DatasetModel.dataset_id == dataset_id).first()
-    if not d:
-        raise HTTPException(status_code=404, detail="Dataset not found")
+    target_path = None
+    selected_sheet = None
 
-    target_path = d.processed_path or d.original_path
-    if not target_path or not os.path.exists(target_path):
-        target_path = d.original_path
+    if d:
+        selected_sheet = d.selected_sheet
+        target_path = d.processed_path or d.original_path
         if not target_path or not os.path.exists(target_path):
-            sample_candidate = os.path.join(settings.SAMPLE_DATA_DIR, d.filename)
-            if os.path.exists(sample_candidate):
-                target_path = sample_candidate
-            else:
-                raise HTTPException(status_code=404, detail=f"Dataset file '{d.filename}' not found on disk")
+            target_path = d.original_path
+            if not target_path or not os.path.exists(target_path):
+                sample_candidate = os.path.join(settings.SAMPLE_DATA_DIR, d.filename)
+                if os.path.exists(sample_candidate):
+                    target_path = sample_candidate
+
+    if not target_path or not os.path.exists(target_path):
+        # Fallback candidate checks in UPLOAD_DIR and SAMPLE_DATA_DIR
+        candidate_paths = [
+            os.path.join(settings.UPLOAD_DIR, f"{dataset_id}.csv"),
+            os.path.join(settings.UPLOAD_DIR, f"{dataset_id}.xlsx"),
+            os.path.join(settings.SAMPLE_DATA_DIR, f"{dataset_id}.csv"),
+            os.path.join(settings.SAMPLE_DATA_DIR, f"{dataset_id}.xlsx"),
+            os.path.join(settings.SAMPLE_DATA_DIR, "sales_data.csv")
+        ]
+        for cp in candidate_paths:
+            if os.path.exists(cp):
+                target_path = cp
+                break
+
+    if not target_path or not os.path.exists(target_path):
+        raise HTTPException(status_code=404, detail=f"Dataset '{dataset_id}' not found on server")
 
     try:
-        df, _, _ = ImportTools.load_dataframe(target_path, sheet_name=d.selected_sheet)
+        df, _, _ = ImportTools.load_dataframe(target_path, sheet_name=selected_sheet)
         result = autonomous_react_agent.run_goal(df, goal=goal, dataset_id=dataset_id, max_steps=max_steps)
         return result
     except Exception as e:

@@ -91,3 +91,26 @@ def test_end_to_end_workflow_api(client):
     assert res_excel.status_code == 200
     assert "spreadsheetml" in res_excel.headers["content-type"]
     assert len(res_excel.content) > 1000
+
+def test_autonomous_agent_api(client):
+    res_load = client.post("/api/datasets/load-sample/sales")
+    assert res_load.status_code == 200
+    dataset_id = res_load.json()["dataset"]["dataset_id"]
+
+    # Test both URL paths
+    res1 = client.post(
+        f"/api/datasets/{dataset_id}/autonomous-agent",
+        json={"goal": "Find key KPIs", "max_steps": 3}
+    )
+    assert res1.status_code == 200
+    data1 = res1.json()
+    assert data1["status"] in ["completed", "success"]
+    assert "steps" in data1
+    assert "final_answer" in data1
+
+    res2 = client.post(
+        f"/api/agents/datasets/{dataset_id}/autonomous-agent",
+        json={"goal": "Detect outliers", "max_steps": 3}
+    )
+    assert res2.status_code == 200
+    assert res2.json()["status"] in ["completed", "success"]
