@@ -257,6 +257,22 @@ export const DataImportPage = () => {
 
             <div className="space-y-2.5">
               <button
+                onClick={() => handleLoadSample('realtime_sales_excel')}
+                disabled={uploading}
+                className="w-full text-left p-3 rounded-lg bg-gradient-to-r from-blue-50 to-indigo-50 border border-blue-300 hover:border-blue-500 hover:shadow-xs transition-all group"
+              >
+                <div className="flex items-center justify-between">
+                  <span className="text-xs font-bold text-blue-900 group-hover:text-blue-700 flex items-center">
+                    ⭐ Real-Time Enterprise Sales 2026
+                  </span>
+                  <span className="text-[10px] text-blue-800 bg-blue-100 px-2 py-0.5 rounded font-mono font-bold">Excel (.xlsx)</span>
+                </div>
+                <p className="text-[11px] text-slate-600 mt-1">
+                  Faculty Demonstration Dataset: 362 transactions, Indian metros (Hyderabad, Bangalore, Mumbai), high-tech revenue, outliers & trends.
+                </p>
+              </button>
+
+              <button
                 onClick={() => handleLoadSample('ecommerce')}
                 disabled={uploading}
                 className="w-full text-left p-3 rounded-lg bg-slate-50/80 border border-slate-200 hover:border-amber-300 hover:bg-amber-50/30 transition-all group"

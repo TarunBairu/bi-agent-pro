@@ -1,0 +1,363 @@
+Order_ID,Order_Date,Region,City,Customer_Segment,Product_Category,Product_Name,Quantity,Unit_Price,Discount_Rate,Gross_Revenue,Net_Revenue,COGS,Profit,Profit_Margin_Pct,Payment_Method,Delivery_Status
+ORD-2026-1088,2026-01-27,South,Hyderabad,High-Growth SME,Cloud & AI Infrastructure,Enterprise AI Storage 20TB,3,70678.47,0.1,212035.41,190831.87,131080.5,59751.37,31.31,Corporate UPI,Shipped
+ORD-2026-1098,2026-01-28,South,Bangalore,High-Growth SME,Cloud & AI Infrastructure,Dedicated Edge Server,4,111297.41,0.2,445189.64,356151.71,275055.76,81095.95,22.77,Corporate UPI,Delivered
+ORD-2026-1291,2026-01-28,South,Bangalore,Corporate Enterprise,Cloud & AI Infrastructure,Enterprise AI Storage 20TB,4,67228.48,0.05,268913.92,255468.22,177235.53,78232.69,30.62,Corporate UPI,Shipped
+ORD-2026-1287,2026-01-29,South,Hyderabad,Government / PSU,Workplace Hardware,Executive Ergonomic Chair,2,18733.53,0.05,37467.06,35593.71,24286.65,11307.06,31.77,Corporate RTGS/NEFT,Delivered
+ORD-2026-1354,2026-02-01,South,Bangalore,High-Growth SME,Software Subscriptions,Cybersecurity Defense Suite,2,22552.07,0.0,45104.14,45104.14,28566.36,16537.78,36.67,Company Credit Card,Processing
+ORD-2026-1183,2026-02-01,South,Hyderabad,Consumer Tech,Workplace Hardware,Smart Conference Hub,2,40894.86,0.1,81789.72,73610.75,51770.99,21839.76,29.67,Corporate RTGS/NEFT,Delivered
+ORD-2026-1073,2026-02-03,South,Bangalore,High-Growth SME,Workplace Hardware,Smart Conference Hub,1,40960.24,0.08,40960.24,37683.42,28976.29,8707.13,23.11,Direct Invoicing (30-Day),Processing
+ORD-2026-1082,2026-02-05,North,Delhi NCR,Corporate Enterprise,Software Subscriptions,DevOps Pipeline Pro,4,16416.36,0.05,65665.44,62382.17,43115.21,19266.96,30.89,Company Credit Card,Delivered
+ORD-2026-1037,2026-02-05,South,Bangalore,Corporate Enterprise,Cloud & AI Infrastructure,Enterprise AI Storage 20TB,10,68110.84,0.0,681108.4,681108.4,473658.0,207450.4,30.46,Corporate UPI,Delivered
+ORD-2026-1190,2026-02-05,West,Pune,Corporate Enterprise,Workplace Hardware,Executive Ergonomic Chair,12,18799.4,0.05,225592.8,214313.16,155135.22,59177.94,27.61,Corporate UPI,Processing
+ORD-2026-1145,2026-02-11,South,Hyderabad,High-Growth SME,Workplace Hardware,Smart Conference Hub,10,40679.21,0.1,406792.1,366112.89,281984.88,84128.01,22.98,Company Credit Card,Delivered
+ORD-2026-1232,2026-02-12,South,Hyderabad,Corporate Enterprise,Workplace Hardware,Enterprise Network Switch,3,25047.05,0.0,75141.15,75141.15,51648.47,23492.68,31.26,Direct Invoicing (30-Day),Processing
+ORD-2026-1059,2026-02-14,South,Bangalore,Government / PSU,Software Subscriptions,DevOps Pipeline Pro,1,15941.92,0.05,15941.92,15144.82,10681.7,4463.12,29.47,Corporate UPI,Shipped
+ORD-2026-1163,2026-02-16,West,Mumbai,Government / PSU,Cloud & AI Infrastructure,Dedicated Edge Server,10,114468.58,0.0,1144685.8,1144685.8,696907.16,447778.64,39.12,Corporate RTGS/NEFT,Delivered
+ORD-2026-1040,2026-02-19,North,Delhi NCR,Consumer Tech,Cloud & AI Infrastructure,Enterprise AI Storage 20TB,1,67020.61,0.1,67020.61,60318.55,40328.13,19990.42,33.14,Company Credit Card,Shipped
+ORD-2026-1018,2026-02-20,South,Hyderabad,High-Growth SME,Software Subscriptions,Cybersecurity Defense Suite,3,22005.89,0.0,66017.67,66017.67,41818.07,24199.6,36.66,Company Credit Card,Processing
+ORD-2026-1036,2026-02-20,South,Hyderabad,Corporate Enterprise,Software Subscriptions,BI Analytics Enterprise License,1,12653.61,0.0,12653.61,12653.61,7670.64,4982.97,39.38,Corporate RTGS/NEFT,Delivered
+ORD-2026-1344,2026-02-22,South,Bangalore,Corporate Enterprise,Workplace Hardware,Enterprise Network Switch,4,26557.25,0.05,106229.0,100917.55,75477.76,25439.79,25.21,Company Credit Card,Processing
+ORD-2026-1201,2026-02-24,West,Pune,High-Growth SME,Workplace Hardware,Smart Conference Hub,12,40142.68,0.08,481712.16,443175.19,345889.31,97285.88,21.95,Corporate RTGS/NEFT,Delivered
+ORD-2026-1212,2026-03-02,West,Mumbai,Corporate Enterprise,Workplace Hardware,Enterprise Network Switch,1,24913.65,0.2,24913.65,19930.92,15831.46,4099.46,20.57,Corporate RTGS/NEFT,Delivered
+ORD-2026-1351,2026-03-06,South,Bangalore,High-Growth SME,Workplace Hardware,Enterprise Network Switch,1,26452.45,0.0,26452.45,26452.45,17613.71,8838.74,33.41,Corporate UPI,Delivered
+ORD-2026-1259,2026-03-07,South,Hyderabad,Government / PSU,Workplace Hardware,Executive Ergonomic Chair,6,17783.27,0.08,106699.62,98163.65,70942.85,27220.8,27.73,Company Credit Card,Shipped
+ORD-2026-1222,2026-03-07,South,Hyderabad,High-Growth SME,Software Subscriptions,DevOps Pipeline Pro,1,16417.59,0.0,16417.59,16417.59,11319.73,5097.86,31.05,Direct Invoicing (30-Day),Delivered
+ORD-2026-1068,2026-03-07,North,Delhi NCR,Corporate Enterprise,Software Subscriptions,Cybersecurity Defense Suite,3,21623.25,0.08,64869.75,59680.17,40791.23,18888.94,31.65,Corporate RTGS/NEFT,Delivered
+ORD-2026-1233,2026-03-07,South,Hyderabad,High-Growth SME,Workplace Hardware,Smart Conference Hub,1,42462.95,0.0,42462.95,42462.95,29306.44,13156.51,30.98,Company Credit Card,Delivered
+ORD-2026-1273,2026-03-08,South,Hyderabad,Government / PSU,Cloud & AI Infrastructure,Dedicated Edge Server,4,110066.59,0.0,440266.36,440266.36,282903.08,157363.28,35.74,Direct Invoicing (30-Day),Delivered
+ORD-2026-1180,2026-03-09,West,Mumbai,High-Growth SME,Software Subscriptions,Cybersecurity Defense Suite,1,22398.46,0.0,22398.46,22398.46,14850.62,7547.84,33.7,Direct Invoicing (30-Day),Delivered
+ORD-2026-1179,2026-03-10,North,Delhi NCR,Corporate Enterprise,Software Subscriptions,BI Analytics Enterprise License,5,12548.95,0.0,62744.75,62744.75,42242.28,20502.47,32.68,Company Credit Card,Delivered
+ORD-2026-1221,2026-03-11,South,Hyderabad,Corporate Enterprise,Software Subscriptions,Cybersecurity Defense Suite,1,22121.19,0.08,22121.19,20351.49,14907.87,5443.62,26.75,Corporate UPI,Delivered
+ORD-2026-1087,2026-03-12,South,Hyderabad,Corporate Enterprise,Workplace Hardware,Executive Ergonomic Chair,3,17791.26,0.15,53373.78,45367.71,36044.65,9323.06,20.55,Direct Invoicing (30-Day),Delivered
+ORD-2026-1058,2026-03-16,South,Bangalore,Corporate Enterprise,Cloud & AI Infrastructure,Cloud GPU Compute Unit,6,42954.51,0.0,257727.06,257727.06,184029.85,73697.21,28.6,Corporate RTGS/NEFT,Delivered
+ORD-2026-1360,2026-03-16,South,Bangalore,High-Growth SME,Software Subscriptions,Cybersecurity Defense Suite,3,22442.51,0.08,67327.53,61941.33,43694.1,18247.23,29.46,Direct Invoicing (30-Day),Delivered
+ORD-2026-1129,2026-03-18,West,Mumbai,High-Growth SME,Software Subscriptions,BI Analytics Enterprise License,6,13034.69,0.2,78208.14,62566.51,48556.89,14009.62,22.39,Corporate UPI,Delivered
+ORD-2026-1097,2026-03-21,South,Hyderabad,Government / PSU,Workplace Hardware,Smart Conference Hub,1,41993.14,0.05,41993.14,39893.48,29805.95,10087.53,25.29,Direct Invoicing (30-Day),Delivered
+ORD-2026-1101,2026-03-21,West,Mumbai,High-Growth SME,Cloud & AI Infrastructure,Cloud GPU Compute Unit,1,46628.04,0.15,46628.04,39633.83,30065.63,9568.2,24.14,Corporate UPI,Delivered
+ORD-2026-1045,2026-03-22,South,Bangalore,High-Growth SME,Software Subscriptions,BI Analytics Enterprise License,2,12931.09,0.0,25862.18,25862.18,18044.98,7817.2,30.23,Corporate RTGS/NEFT,Processing
+ORD-2026-1301,2026-03-24,South,Hyderabad,Consumer Tech,Software Subscriptions,Cybersecurity Defense Suite,3,21687.19,0.08,65061.57,59856.64,39996.63,19860.01,33.18,Corporate UPI,Processing
+ORD-2026-1022,2026-03-24,West,Mumbai,High-Growth SME,Workplace Hardware,Enterprise Network Switch,8,25057.55,0.0,200460.4,200460.4,123005.87,77454.53,38.64,Corporate RTGS/NEFT,Delivered
+ORD-2026-1122,2026-03-25,West,Mumbai,Corporate Enterprise,Cloud & AI Infrastructure,Cloud GPU Compute Unit,3,46736.9,0.08,140210.7,128993.84,88046.03,40947.81,31.74,Direct Invoicing (30-Day),Delivered
+ORD-2026-1133,2026-03-26,South,Chennai,High-Growth SME,Software Subscriptions,DevOps Pipeline Pro,4,15321.81,0.1,61287.24,55158.52,40413.88,14744.64,26.73,Corporate UPI,Shipped
+ORD-2026-1205,2026-03-27,West,Mumbai,High-Growth SME,Cloud & AI Infrastructure,Cloud GPU Compute Unit,1,42804.54,0.0,42804.54,42804.54,30695.34,12109.2,28.29,Corporate RTGS/NEFT,Shipped
+ORD-2026-1302,2026-03-27,South,Bangalore,High-Growth SME,Workplace Hardware,Enterprise Network Switch,1,26474.8,0.0,26474.8,26474.8,18153.09,8321.71,31.43,Direct Invoicing (30-Day),Shipped
+ORD-2026-1235,2026-03-29,South,Bangalore,Consumer Tech,Software Subscriptions,BI Analytics Enterprise License,3,11917.02,0.0,35751.06,35751.06,25339.37,10411.69,29.12,Company Credit Card,Processing
+ORD-2026-1091,2026-04-01,South,Chennai,Corporate Enterprise,Software Subscriptions,Cybersecurity Defense Suite,2,21299.51,0.15,42599.02,36209.17,28541.64,7667.53,21.18,Company Credit Card,Delivered
+ORD-2026-1008,2026-04-02,South,Bangalore,Consumer Tech,Workplace Hardware,Dual 4K Pro Monitor,1,39148.35,0.0,39148.35,39148.35,28125.21,11023.14,28.16,Direct Invoicing (30-Day),Processing
+ORD-2026-1266,2026-04-02,West,Pune,High-Growth SME,Software Subscriptions,DevOps Pipeline Pro,2,15778.96,0.05,31557.92,29980.02,19107.62,10872.4,36.27,Corporate RTGS/NEFT,Shipped
+ORD-2026-1193,2026-04-03,West,Pune,High-Growth SME,Cloud & AI Infrastructure,Cloud GPU Compute Unit,3,43151.06,0.1,129453.18,116507.86,79655.86,36852.0,31.63,Corporate RTGS/NEFT,Delivered
+ORD-2026-1047,2026-04-03,South,Hyderabad,Government / PSU,Cloud & AI Infrastructure,Cloud GPU Compute Unit,2,44424.08,0.1,88848.16,79963.34,56942.47,23020.87,28.79,Corporate RTGS/NEFT,Shipped
+ORD-2026-1012,2026-04-03,West,Mumbai,High-Growth SME,Software Subscriptions,DevOps Pipeline Pro,1,15372.63,0.0,15372.63,15372.63,10397.57,4975.06,32.36,Corporate RTGS/NEFT,Processing
+ORD-2026-1184,2026-04-03,South,Hyderabad,High-Growth SME,Workplace Hardware,Smart Conference Hub,3,41797.42,0.05,125392.26,119122.65,77763.48,41359.17,34.72,Direct Invoicing (30-Day),Processing
+ORD-2026-1116,2026-04-04,West,Mumbai,Corporate Enterprise,Software Subscriptions,DevOps Pipeline Pro,4,15635.43,0.05,62541.72,59414.63,40234.14,19180.49,32.28,Direct Invoicing (30-Day),Shipped
+ORD-2026-1147,2026-04-05,South,Hyderabad,Corporate Enterprise,Cloud & AI Infrastructure,Cloud GPU Compute Unit,4,44686.38,0.0,178745.52,178745.52,117791.75,60953.77,34.1,Company Credit Card,Delivered
+ORD-2026-1035,2026-04-07,North,Delhi NCR,Government / PSU,Cloud & AI Infrastructure,Cloud GPU Compute Unit,3,42887.25,0.0,128661.75,128661.75,89897.52,38764.23,30.13,Corporate RTGS/NEFT,Shipped
+ORD-2026-1009,2026-04-10,South,Chennai,Corporate Enterprise,Cloud & AI Infrastructure,Cloud GPU Compute Unit,4,46030.53,0.1,184122.12,165709.91,112109.26,53600.65,32.35,Corporate RTGS/NEFT,Delivered
+ORD-2026-1111,2026-04-10,South,Bangalore,Corporate Enterprise,Workplace Hardware,Executive Ergonomic Chair,4,17899.44,0.15,71597.76,60858.1,46556.62,14301.48,23.5,Direct Invoicing (30-Day),Delivered
+ORD-2026-1330,2026-04-12,West,Pune,High-Growth SME,Software Subscriptions,Cybersecurity Defense Suite,2,21775.24,0.15,43550.48,37017.91,31321.1,5696.81,15.39,Direct Invoicing (30-Day),Delivered
+ORD-2026-1102,2026-04-14,South,Hyderabad,Corporate Enterprise,Workplace Hardware,Smart Conference Hub,1,42907.08,0.08,42907.08,39474.51,25883.76,13590.75,34.43,Company Credit Card,Delivered
+ORD-2026-1089,2026-04-15,West,Mumbai,High-Growth SME,Cloud & AI Infrastructure,Kubernetes Cluster Node,3,32839.87,0.15,98519.61,83741.67,63155.98,20585.69,24.58,Company Credit Card,Delivered
+ORD-2026-1203,2026-04-15,South,Bangalore,Corporate Enterprise,Workplace Hardware,Smart Conference Hub,2,40448.98,0.15,80897.96,68763.27,52905.18,15858.09,23.06,Company Credit Card,Shipped
+ORD-2026-1060,2026-04-16,South,Hyderabad,Corporate Enterprise,Cloud & AI Infrastructure,Dedicated Edge Server,5,117124.41,0.0,585622.05,585622.05,415388.32,170233.73,29.07,Corporate UPI,Delivered
+ORD-2026-1143,2026-04-16,South,Hyderabad,Corporate Enterprise,Workplace Hardware,Dual 4K Pro Monitor,1,37742.87,0.15,37742.87,32081.44,24546.73,7534.71,23.49,Company Credit Card,Shipped
+ORD-2026-1139,2026-04-16,South,Hyderabad,High-Growth SME,Workplace Hardware,Smart Conference Hub,3,43814.52,0.0,131443.56,131443.56,93649.25,37794.31,28.75,Direct Invoicing (30-Day),Delivered
+ORD-2026-1106,2026-04-16,North,Delhi NCR,Government / PSU,Cloud & AI Infrastructure,Kubernetes Cluster Node,2,31230.15,0.05,62460.3,59337.28,41900.58,17436.7,29.39,Direct Invoicing (30-Day),Shipped
+ORD-2026-1099,2026-04-17,North,Delhi NCR,High-Growth SME,Cloud & AI Infrastructure,Enterprise AI Storage 20TB,4,66027.36,0.15,264109.44,224493.02,164967.18,59525.84,26.52,Corporate UPI,Delivered
+ORD-2026-1083,2026-04-18,South,Bangalore,Government / PSU,Cloud & AI Infrastructure,Kubernetes Cluster Node,10,30797.75,0.08,307977.5,283339.3,219465.03,63874.27,22.54,Corporate UPI,Shipped
+ORD-2026-1224,2026-04-18,North,Delhi NCR,High-Growth SME,Software Subscriptions,Cybersecurity Defense Suite,3,21761.36,0.05,65284.08,62019.88,44619.98,17399.9,28.06,Company Credit Card,Delivered
+ORD-2026-1342,2026-04-20,South,Bangalore,Government / PSU,Cloud & AI Infrastructure,Kubernetes Cluster Node,3,32669.83,0.0,98009.49,98009.49,67986.81,30022.68,30.63,Company Credit Card,Delivered
+ORD-2026-1334,2026-04-20,South,Bangalore,High-Growth SME,Workplace Hardware,Enterprise Network Switch,3,26043.42,0.1,78130.26,70317.23,49526.73,20790.5,29.57,Corporate UPI,Delivered
+ORD-2026-1032,2026-04-22,South,Hyderabad,Corporate Enterprise,Software Subscriptions,BI Analytics Enterprise License,1,12522.91,0.15,12522.91,10644.47,8626.94,2017.53,18.95,Corporate UPI,Delivered
+ORD-2026-1210,2026-04-23,South,Bangalore,Government / PSU,Software Subscriptions,DevOps Pipeline Pro,4,15266.68,0.0,61066.72,61066.72,41889.25,19177.47,31.4,Corporate RTGS/NEFT,Processing
+ORD-2026-1359,2026-04-24,South,Chennai,Corporate Enterprise,Cloud & AI Infrastructure,Kubernetes Cluster Node,3,31401.3,0.0,94203.9,94203.9,63278.66,30925.24,32.83,Corporate UPI,Processing
+ORD-2026-1250,2026-04-24,South,Bangalore,High-Growth SME,Cloud & AI Infrastructure,Kubernetes Cluster Node,3,33029.24,0.05,99087.72,94133.33,63707.04,30426.29,32.32,Direct Invoicing (30-Day),Shipped
+ORD-2026-1349,2026-04-25,West,Mumbai,Corporate Enterprise,Cloud & AI Infrastructure,Kubernetes Cluster Node,5,32168.66,0.05,160843.3,152801.14,99048.24,53752.9,35.18,Direct Invoicing (30-Day),Delivered
+ORD-2026-1044,2026-04-26,South,Bangalore,High-Growth SME,Software Subscriptions,Cybersecurity Defense Suite,3,22971.22,0.05,68913.66,65467.98,49296.9,16171.08,24.7,Corporate RTGS/NEFT,Delivered
+ORD-2026-1262,2026-04-26,South,Hyderabad,Corporate Enterprise,Cloud & AI Infrastructure,Kubernetes Cluster Node,3,30767.79,0.0,92303.37,92303.37,65457.42,26845.95,29.08,Company Credit Card,Delivered
+ORD-2026-1046,2026-04-27,South,Hyderabad,Corporate Enterprise,Software Subscriptions,BI Analytics Enterprise License,6,12793.84,0.1,76763.04,69086.74,48655.8,20430.94,29.57,Corporate UPI,Shipped
+ORD-2026-1238,2026-04-27,South,Hyderabad,Corporate Enterprise,Workplace Hardware,Executive Ergonomic Chair,2,17786.08,0.0,35572.16,35572.16,22305.1,13267.06,37.3,Direct Invoicing (30-Day),Delivered
+ORD-2026-1046,2026-04-27,South,Hyderabad,Corporate Enterprise,Software Subscriptions,BI Analytics Enterprise License,6,12793.84,0.1,76763.04,69086.74,48655.8,20430.94,29.57,Corporate UPI,Shipped
+ORD-2026-1150,2026-04-29,South,Hyderabad,High-Growth SME,Software Subscriptions,BI Analytics Enterprise License,1,12498.61,0.08,12498.61,11498.72,8552.75,2945.97,25.62,Corporate RTGS/NEFT,Delivered
+ORD-2026-1209,2026-04-29,South,Hyderabad,Corporate Enterprise,Software Subscriptions,Cybersecurity Defense Suite,6,22300.67,0.08,133804.02,123099.7,81352.61,41747.09,33.91,Corporate RTGS/NEFT,Delivered
+ORD-2026-1104,2026-04-30,North,Delhi NCR,High-Growth SME,Cloud & AI Infrastructure,Cloud GPU Compute Unit,6,46485.99,0.05,278915.94,264970.14,189710.32,75259.82,28.4,Direct Invoicing (30-Day),Processing
+ORD-2026-1280,2026-04-30,South,Hyderabad,High-Growth SME,Workplace Hardware,Executive Ergonomic Chair,1,17622.08,0.08,17622.08,16212.31,11920.07,4292.24,26.48,Corporate RTGS/NEFT,Delivered
+ORD-2026-1141,2026-04-30,South,Bangalore,Corporate Enterprise,Cloud & AI Infrastructure,Enterprise AI Storage 20TB,1,66800.55,0.05,66800.55,63460.52,46255.97,17204.55,27.11,Direct Invoicing (30-Day),
+ORD-2026-1269,2026-04-30,South,Hyderabad,High-Growth SME,Software Subscriptions,BI Analytics Enterprise License,8,12371.27,0.0,98970.16,98970.16,66710.64,32259.52,32.6,Company Credit Card,Shipped
+ORD-2026-1105,2026-04-30,South,Bangalore,Corporate Enterprise,Software Subscriptions,DevOps Pipeline Pro,1,15532.62,0.0,15532.62,15532.62,9657.75,5874.87,37.82,Direct Invoicing (30-Day),Delivered
+ORD-2026-1181,2026-05-01,West,Mumbai,High-Growth SME,Software Subscriptions,DevOps Pipeline Pro,10,15973.67,0.1,159736.7,143763.03,106388.98,37374.05,26.0,Direct Invoicing (30-Day),Processing
+ORD-2026-1025,2026-05-01,South,Hyderabad,Corporate Enterprise,Software Subscriptions,BI Analytics Enterprise License,3,11886.5,0.0,35659.5,35659.5,24234.92,11424.58,32.04,Direct Invoicing (30-Day),Shipped
+ORD-2026-1030,2026-05-02,West,Pune,High-Growth SME,Workplace Hardware,Smart Conference Hub,2,43959.95,0.2,87919.9,70335.92,61751.52,8584.4,12.2,Corporate RTGS/NEFT,Delivered
+ORD-2026-1313,2026-05-02,South,Hyderabad,Corporate Enterprise,Cloud & AI Infrastructure,Dedicated Edge Server,1,115182.41,0.0,115182.41,115182.41,80657.36,34525.05,29.97,Direct Invoicing (30-Day),Shipped
+ORD-2026-1356,2026-05-03,North,Delhi NCR,Corporate Enterprise,Workplace Hardware,Enterprise Network Switch,2,25733.79,0.0,51467.58,51467.58,32148.71,19318.87,37.54,Corporate RTGS/NEFT,Processing
+ORD-2026-1353,2026-05-04,West,Mumbai,Consumer Tech,Workplace Hardware,Executive Ergonomic Chair,2,17679.68,0.05,35359.36,33591.39,25223.03,8368.36,24.91,Corporate UPI,Delivered
+ORD-2026-1337,2026-05-06,South,Hyderabad,High-Growth SME,Cloud & AI Infrastructure,Enterprise AI Storage 20TB,4,69843.64,0.08,279374.56,257024.6,172706.95,84317.65,32.81,Corporate RTGS/NEFT,Processing
+ORD-2026-1345,2026-05-07,South,Bangalore,Government / PSU,Cloud & AI Infrastructure,Kubernetes Cluster Node,5,31024.77,0.0,155123.85,155123.85,99321.65,55802.2,35.97,Direct Invoicing (30-Day),Delivered
+ORD-2026-1015,2026-05-07,North,Delhi NCR,High-Growth SME,Cloud & AI Infrastructure,Cloud GPU Compute Unit,85,43245.23,0.0,3675844.55,3308260.1,56327.17,1157891.03,34.87,Direct Invoicing (30-Day),Shipped
+ORD-2026-1264,2026-05-08,South,Bangalore,High-Growth SME,Workplace Hardware,Smart Conference Hub,3,42551.49,0.05,127654.47,121271.75,87356.0,33915.75,27.97,Corporate RTGS/NEFT,Processing
+ORD-2026-1094,2026-05-08,West,Mumbai,Government / PSU,Cloud & AI Infrastructure,Cloud GPU Compute Unit,8,44778.78,0.0,358230.24,358230.24,257274.13,100956.11,28.18,Company Credit Card,Processing
+ORD-2026-1219,2026-05-08,South,Bangalore,High-Growth SME,Cloud & AI Infrastructure,Enterprise AI Storage 20TB,5,69583.05,0.05,347915.25,330519.49,233396.07,97123.42,29.39,Company Credit Card,Processing
+ORD-2026-1171,2026-05-08,South,Hyderabad,High-Growth SME,Software Subscriptions,DevOps Pipeline Pro,4,16282.42,0.0,65129.68,65129.68,44227.37,20902.31,32.09,Corporate RTGS/NEFT,Processing
+ORD-2026-1042,2026-05-09,West,Pune,Corporate Enterprise,Workplace Hardware,Enterprise Network Switch,1,25673.99,0.08,25673.99,23620.07,16954.5,6665.57,28.22,Company Credit Card,Processing
+ORD-2026-1159,2026-05-09,South,Hyderabad,High-Growth SME,Software Subscriptions,BI Analytics Enterprise License,3,12966.78,0.15,38900.34,33065.29,25308.81,7756.48,23.46,Direct Invoicing (30-Day),Processing
+ORD-2026-1288,2026-05-10,North,Delhi NCR,High-Growth SME,Software Subscriptions,Cybersecurity Defense Suite,2,20986.81,0.05,41973.62,39874.94,27919.3,11955.64,29.98,Corporate RTGS/NEFT,Delivered
+ORD-2026-1156,2026-05-13,South,Bangalore,Corporate Enterprise,Software Subscriptions,DevOps Pipeline Pro,1,16463.52,0.08,16463.52,15146.44,10862.36,4284.08,28.28,Direct Invoicing (30-Day),Delivered
+ORD-2026-1198,2026-05-13,West,Mumbai,Corporate Enterprise,Workplace Hardware,Smart Conference Hub,4,40634.32,0.05,162537.28,154410.42,105298.08,49112.34,31.81,Company Credit Card,Delivered
+ORD-2026-1152,2026-05-13,West,Mumbai,Government / PSU,Software Subscriptions,DevOps Pipeline Pro,5,15520.24,0.0,77601.2,77601.2,47534.47,30066.73,38.75,Company Credit Card,Delivered
+ORD-2026-1261,2026-05-14,South,Bangalore,High-Growth SME,Software Subscriptions,Cybersecurity Defense Suite,1,21426.92,0.1,21426.92,19284.23,12945.3,6338.93,32.87,Corporate RTGS/NEFT,Delivered
+ORD-2026-1249,2026-05-14,South,Hyderabad,High-Growth SME,Software Subscriptions,BI Analytics Enterprise License,6,11974.26,0.08,71845.56,66097.92,44723.1,21374.82,32.34,Company Credit Card,Delivered
+ORD-2026-1245,2026-05-15,South,Bangalore,Corporate Enterprise,Workplace Hardware,Executive Ergonomic Chair,2,19267.92,0.05,38535.84,36609.05,23851.93,12757.12,34.85,Corporate UPI,Delivered
+ORD-2026-1341,2026-05-15,South,Chennai,Corporate Enterprise,Software Subscriptions,BI Analytics Enterprise License,6,12883.37,0.2,77300.22,61840.18,53376.56,8463.62,13.69,Corporate RTGS/NEFT,Delivered
+ORD-2026-1066,2026-05-15,West,Mumbai,Corporate Enterprise,Workplace Hardware,Dual 4K Pro Monitor,1,36155.27,0.05,36155.27,34347.51,24252.6,10094.91,29.39,Direct Invoicing (30-Day),Delivered
+ORD-2026-1191,2026-05-18,South,Hyderabad,Government / PSU,Software Subscriptions,BI Analytics Enterprise License,1,12737.51,0.0,12737.51,12737.51,8461.52,4275.99,33.57,Corporate UPI,Delivered
+ORD-2026-1340,2026-05-19,South,Bangalore,Corporate Enterprise,Workplace Hardware,Enterprise Network Switch,5,25798.84,0.0,128994.2,128994.2,82431.86,46562.34,36.1,Direct Invoicing (30-Day),Delivered
+ORD-2026-1140,2026-05-19,West,Pune,Corporate Enterprise,Workplace Hardware,Dual 4K Pro Monitor,1,38312.25,0.0,38312.25,38312.25,25841.99,12470.26,32.55,Company Credit Card,Delivered
+ORD-2026-1272,2026-05-20,South,Hyderabad,Government / PSU,Workplace Hardware,Enterprise Network Switch,3,26485.13,0.0,79455.39,79455.39,51333.0,28122.39,35.39,Corporate RTGS/NEFT,Delivered
+ORD-2026-1216,2026-05-20,South,Hyderabad,High-Growth SME,Software Subscriptions,BI Analytics Enterprise License,3,12232.38,0.1,36697.14,33027.43,25811.46,7215.97,21.85,Direct Invoicing (30-Day),Shipped
+ORD-2026-1309,2026-05-22,North,Delhi NCR,Consumer Tech,Software Subscriptions,Cybersecurity Defense Suite,10,22000.88,0.05,220008.8,209008.36,144089.03,64919.33,31.06,Corporate UPI,Delivered
+ORD-2026-1017,2026-05-23,West,Mumbai,Corporate Enterprise,Software Subscriptions,Cybersecurity Defense Suite,2,23037.92,0.2,46075.84,36860.67,29037.63,7823.04,21.22,Corporate UPI,Delivered
+ORD-2026-1194,2026-05-23,South,Hyderabad,High-Growth SME,Cloud & AI Infrastructure,Dedicated Edge Server,2,112275.79,0.05,224551.58,213324.0,137092.59,76231.41,35.74,Corporate RTGS/NEFT,Delivered
+ORD-2026-1090,2026-05-23,South,Bangalore,Corporate Enterprise,Cloud & AI Infrastructure,Kubernetes Cluster Node,1,31133.6,0.08,31133.6,28642.91,21370.24,7272.67,25.39,Company Credit Card,Processing
+ORD-2026-1285,2026-05-24,West,Pune,Corporate Enterprise,Cloud & AI Infrastructure,Kubernetes Cluster Node,3,30893.26,0.05,92679.78,88045.79,61632.48,26413.31,30.0,Company Credit Card,Processing
+ORD-2026-1011,2026-05-24,South,Bangalore,Government / PSU,Cloud & AI Infrastructure,Dedicated Edge Server,1,117452.32,0.1,117452.32,105707.09,78382.19,27324.9,25.85,Direct Invoicing (30-Day),Delivered
+ORD-2026-1085,2026-05-24,North,Delhi NCR,Government / PSU,Workplace Hardware,Smart Conference Hub,3,41407.09,0.15,124221.27,105588.08,80382.77,25205.31,23.87,Corporate UPI,Shipped
+ORD-2026-1095,2026-05-24,South,Bangalore,Corporate Enterprise,Software Subscriptions,Cybersecurity Defense Suite,2,21020.48,0.0,42040.96,42040.96,29274.9,12766.06,30.37,Corporate UPI,Shipped
+ORD-2026-1011,2026-05-24,South,Bangalore,Government / PSU,Cloud & AI Infrastructure,Dedicated Edge Server,1,117452.32,0.1,117452.32,105707.09,78382.19,27324.9,25.85,Direct Invoicing (30-Day),Delivered
+ORD-2026-1024,2026-05-25,North,Delhi NCR,High-Growth SME,Cloud & AI Infrastructure,Dedicated Edge Server,4,119566.77,0.15,478267.08,406527.02,331718.9,74808.12,18.4,Corporate UPI,Delivered
+ORD-2026-1135,2026-05-25,South,Hyderabad,High-Growth SME,Software Subscriptions,DevOps Pipeline Pro,4,16539.22,0.08,66156.88,60864.33,45093.65,15770.68,25.91,Direct Invoicing (30-Day),Shipped
+ORD-2026-1315,2026-05-26,South,Bangalore,Corporate Enterprise,Software Subscriptions,Cybersecurity Defense Suite,5,22600.43,0.05,113002.15,107352.04,81036.29,26315.75,24.51,Direct Invoicing (30-Day),Processing
+ORD-2026-1256,2026-05-27,South,Chennai,Corporate Enterprise,Workplace Hardware,Enterprise Network Switch,4,26157.15,0.0,104628.6,104628.6,68390.14,36238.46,34.64,Corporate RTGS/NEFT,Shipped
+ORD-2026-1010,2026-05-27,North,Delhi NCR,Consumer Tech,Cloud & AI Infrastructure,Cloud GPU Compute Unit,2,43036.01,0.0,86072.02,86072.02,55001.91,31070.11,36.1,Company Credit Card,Delivered
+ORD-2026-1019,2026-05-28,South,Hyderabad,Corporate Enterprise,Cloud & AI Infrastructure,Kubernetes Cluster Node,12,31174.58,0.08,374094.96,344167.36,258647.14,85520.22,24.85,Corporate RTGS/NEFT,Delivered
+ORD-2026-1115,2026-05-28,North,Delhi NCR,Corporate Enterprise,Cloud & AI Infrastructure,Kubernetes Cluster Node,1,32730.2,0.05,32730.2,31093.69,22341.91,8751.78,28.15,Corporate UPI,Delivered
+ORD-2026-1117,2026-05-29,West,Pune,High-Growth SME,Workplace Hardware,Smart Conference Hub,3,43566.37,0.08,130699.11,120243.18,91069.48,29173.7,24.26,Direct Invoicing (30-Day),Delivered
+ORD-2026-1305,2026-05-29,South,Hyderabad,Corporate Enterprise,Software Subscriptions,Cybersecurity Defense Suite,1,22529.99,0.0,22529.99,22529.99,13793.47,8736.52,38.78,Direct Invoicing (30-Day),Shipped
+ORD-2026-1223,2026-05-29,South,Hyderabad,High-Growth SME,Workplace Hardware,Dual 4K Pro Monitor,1,37261.3,0.15,37261.3,31672.1,26811.75,4860.35,15.35,Company Credit Card,Delivered
+ORD-2026-1034,2026-05-29,South,Hyderabad,Corporate Enterprise,Software Subscriptions,DevOps Pipeline Pro,2,15800.93,0.0,31601.86,31601.86,21154.08,10447.78,33.06,Company Credit Card,Delivered
+ORD-2026-1306,2026-05-29,South,Hyderabad,Corporate Enterprise,Software Subscriptions,BI Analytics Enterprise License,5,12989.84,0.05,64949.2,61701.74,46061.53,15640.21,25.35,Direct Invoicing (30-Day),Delivered
+ORD-2026-1028,2026-06-01,North,Delhi NCR,Corporate Enterprise,Workplace Hardware,Executive Ergonomic Chair,5,18504.88,0.05,92524.4,87898.18,60983.03,26915.15,30.62,Direct Invoicing (30-Day),Processing
+ORD-2026-1114,2026-06-01,West,Mumbai,High-Growth SME,Software Subscriptions,DevOps Pipeline Pro,2,16152.12,0.0,32304.24,32304.24,21306.71,10997.53,34.04,Company Credit Card,Shipped
+ORD-2026-1064,2026-06-02,North,Delhi NCR,Corporate Enterprise,Cloud & AI Infrastructure,Kubernetes Cluster Node,3,31546.12,0.0,94638.36,94638.36,64409.81,30228.55,31.94,Corporate UPI,Delivered
+ORD-2026-1358,2026-06-02,South,Hyderabad,High-Growth SME,Cloud & AI Infrastructure,Enterprise AI Storage 20TB,3,69009.83,0.0,207029.49,207029.49,124593.1,82436.39,39.82,Company Credit Card,Delivered
+ORD-2026-1170,2026-06-02,South,Hyderabad,Corporate Enterprise,Workplace Hardware,Enterprise Network Switch,8,26476.44,0.05,211811.52,201220.94,142790.97,58429.97,29.04,Corporate RTGS/NEFT,Shipped
+ORD-2026-1050,2026-06-03,South,Hyderabad,High-Growth SME,Cloud & AI Infrastructure,Cloud GPU Compute Unit,2,44069.45,0.0,88138.9,88138.9,59996.34,28142.56,31.93,Company Credit Card,Processing
+ORD-2026-1226,2026-06-04,South,Hyderabad,Government / PSU,Cloud & AI Infrastructure,Kubernetes Cluster Node,3,32564.7,0.1,97694.1,87924.69,61779.65,26145.04,29.74,Company Credit Card,Processing
+ORD-2026-1021,2026-06-05,South,Hyderabad,Consumer Tech,Software Subscriptions,Cybersecurity Defense Suite,4,20936.49,0.05,83745.96,79558.66,52523.75,27034.91,33.98,Corporate RTGS/NEFT,Delivered
+ORD-2026-1131,2026-06-05,South,Hyderabad,High-Growth SME,Software Subscriptions,Cybersecurity Defense Suite,2,21184.93,0.15,42369.86,36014.38,30280.81,5733.57,15.92,Direct Invoicing (30-Day),Delivered
+ORD-2026-1128,2026-06-06,South,Chennai,Corporate Enterprise,Software Subscriptions,Cybersecurity Defense Suite,1,21288.36,0.0,21288.36,21288.36,13249.29,8039.07,37.76,Direct Invoicing (30-Day),Processing
+ORD-2026-1043,2026-06-06,West,Mumbai,High-Growth SME,Cloud & AI Infrastructure,Dedicated Edge Server,3,109554.88,0.05,328664.64,312231.41,234281.24,77950.17,24.97,Corporate UPI,Delivered
+ORD-2026-1308,2026-06-06,South,Hyderabad,Corporate Enterprise,Software Subscriptions,Cybersecurity Defense Suite,10,22445.59,0.0,224455.9,224455.9,137511.51,86944.39,38.74,Corporate UPI,Delivered
+ORD-2026-1234,2026-06-07,South,Hyderabad,Government / PSU,Cloud & AI Infrastructure,Cloud GPU Compute Unit,1,46828.15,0.0,46828.15,46828.15,29625.08,17203.07,36.74,Company Credit Card,Shipped
+ORD-2026-1282,2026-06-08,South,Hyderabad,High-Growth SME,Workplace Hardware,Smart Conference Hub,3,40015.65,0.05,120046.95,114044.6,85915.45,28129.15,24.67,Corporate RTGS/NEFT,Processing
+ORD-2026-1281,2026-06-08,North,Delhi NCR,High-Growth SME,Workplace Hardware,Dual 4K Pro Monitor,4,38401.96,0.05,153607.84,145927.45,96181.1,49746.35,34.09,Corporate UPI,Delivered
+ORD-2026-1283,2026-06-09,South,Hyderabad,Corporate Enterprise,Workplace Hardware,Enterprise Network Switch,1,24760.72,0.1,24760.72,22284.65,16218.84,6065.81,27.22,Company Credit Card,Delivered
+ORD-2026-1299,2026-06-09,West,Mumbai,High-Growth SME,Cloud & AI Infrastructure,Enterprise AI Storage 20TB,4,64941.54,0.0,259766.16,259766.16,168418.04,91348.12,35.17,Corporate UPI,Delivered
+ORD-2026-1274,2026-06-09,North,Delhi NCR,Corporate Enterprise,Workplace Hardware,Smart Conference Hub,3,39942.55,0.08,119827.65,110241.44,85029.03,25212.41,22.87,Company Credit Card,Delivered
+ORD-2026-1118,2026-06-10,South,Hyderabad,Corporate Enterprise,Cloud & AI Infrastructure,Dedicated Edge Server,3,111793.91,0.2,335381.73,268305.38,239223.47,29081.91,10.84,Corporate RTGS/NEFT,Processing
+ORD-2026-1084,2026-06-10,West,Mumbai,Consumer Tech,Software Subscriptions,Cybersecurity Defense Suite,5,21207.5,0.1,106037.5,95433.75,66188.11,29245.64,30.64,Company Credit Card,Processing
+ORD-2026-1126,2026-06-10,North,Delhi NCR,Consumer Tech,Cloud & AI Infrastructure,Enterprise AI Storage 20TB,1,71059.74,0.1,71059.74,63953.77,43398.27,20555.5,32.14,Corporate RTGS/NEFT,Processing
+ORD-2026-1005,2026-06-11,South,Bangalore,Government / PSU,Cloud & AI Infrastructure,Enterprise AI Storage 20TB,1,67967.2,0.0,67967.2,67967.2,48196.8,19770.4,29.09,Company Credit Card,Delivered
+ORD-2026-1289,2026-06-12,West,Mumbai,High-Growth SME,Software Subscriptions,DevOps Pipeline Pro,1,16464.82,0.0,16464.82,16464.82,11448.08,5016.74,30.47,Direct Invoicing (30-Day),Delivered
+ORD-2026-1239,2026-06-12,South,Chennai,Corporate Enterprise,Workplace Hardware,Dual 4K Pro Monitor,1,39368.53,0.08,39368.53,36219.05,23940.8,12278.25,33.9,Direct Invoicing (30-Day),Delivered
+ORD-2026-1200,2026-06-13,South,Hyderabad,Corporate Enterprise,Software Subscriptions,DevOps Pipeline Pro,1,16225.32,0.0,16225.32,16225.32,10941.55,5283.77,32.56,Direct Invoicing (30-Day),Shipped
+ORD-2026-1230,2026-06-13,South,Hyderabad,Corporate Enterprise,Software Subscriptions,BI Analytics Enterprise License,2,12293.14,0.0,24586.28,24586.28,14823.14,9763.14,39.71,Corporate RTGS/NEFT,Delivered
+ORD-2026-1151,2026-06-13,North,Delhi NCR,Government / PSU,Workplace Hardware,Enterprise Network Switch,1,25611.63,0.0,25611.63,25611.63,15608.48,10003.15,39.06,Corporate RTGS/NEFT,Delivered
+ORD-2026-1014,2026-06-13,South,Hyderabad,Consumer Tech,Software Subscriptions,DevOps Pipeline Pro,3,16594.34,0.1,49783.02,44804.72,30984.37,13820.35,30.85,Corporate UPI,Delivered
+ORD-2026-1304,2026-06-14,West,Mumbai,Corporate Enterprise,Workplace Hardware,Smart Conference Hub,4,41233.86,0.0,164935.44,164935.44,109077.66,55857.78,33.87,Company Credit Card,Delivered
+ORD-2026-1255,2026-06-14,North,Delhi NCR,Corporate Enterprise,Software Subscriptions,BI Analytics Enterprise License,4,13047.88,0.15,52191.52,44362.79,36112.76,8250.03,18.6,Company Credit Card,Delivered
+ORD-2026-1320,2026-06-14,South,Hyderabad,Corporate Enterprise,Software Subscriptions,DevOps Pipeline Pro,2,15560.61,0.0,31121.22,31121.22,19198.57,11922.65,38.31,Direct Invoicing (30-Day),Processing
+ORD-2026-1174,2026-06-16,South,Chennai,High-Growth SME,Workplace Hardware,Smart Conference Hub,5,40404.88,0.05,202024.4,191923.18,121354.25,70568.93,36.77,Corporate RTGS/NEFT,Processing
+ORD-2026-1055,2026-06-17,South,Hyderabad,Corporate Enterprise,Workplace Hardware,Executive Ergonomic Chair,1,17792.42,0.08,17792.42,16369.03,12268.33,4100.7,25.05,Direct Invoicing (30-Day),Processing
+ORD-2026-1093,2026-06-17,South,Hyderabad,Corporate Enterprise,Cloud & AI Infrastructure,Kubernetes Cluster Node,8,32663.16,0.0,261305.28,261305.28,174853.63,86451.65,33.08,Direct Invoicing (30-Day),Shipped
+ORD-2026-1081,2026-06-18,South,Bangalore,Corporate Enterprise,Software Subscriptions,DevOps Pipeline Pro,3,16052.14,0.0,48156.42,48156.42,30839.01,17317.41,35.96,,Delivered
+ORD-2026-1079,2026-06-18,South,Hyderabad,Corporate Enterprise,Cloud & AI Infrastructure,Cloud GPU Compute Unit,4,46932.19,0.05,187728.76,178342.32,125514.23,52828.09,29.62,Corporate UPI,Shipped
+ORD-2026-1056,2026-06-18,South,Bangalore,Government / PSU,Cloud & AI Infrastructure,Cloud GPU Compute Unit,6,43756.18,0.2,262537.08,210029.66,157905.17,52124.49,24.82,Company Credit Card,Delivered
+ORD-2026-1173,2026-06-18,West,Mumbai,High-Growth SME,Software Subscriptions,DevOps Pipeline Pro,6,15846.62,0.0,95079.72,95079.72,64664.78,30414.94,31.99,Corporate UPI,Delivered
+ORD-2026-1188,2026-06-19,South,Chennai,High-Growth SME,Cloud & AI Infrastructure,Kubernetes Cluster Node,1,31434.79,0.0,31434.79,31434.79,20199.98,11234.81,35.74,Direct Invoicing (30-Day),Delivered
+ORD-2026-1204,2026-06-20,West,Mumbai,Corporate Enterprise,Workplace Hardware,Enterprise Network Switch,4,26700.19,0.0,106800.76,106800.76,69413.92,37386.84,35.01,Direct Invoicing (30-Day),Delivered
+ORD-2026-1033,2026-06-20,South,Chennai,Government / PSU,Cloud & AI Infrastructure,Enterprise AI Storage 20TB,5,70108.77,0.1,350543.85,315489.46,248742.01,66747.45,21.16,Direct Invoicing (30-Day),Shipped
+ORD-2026-1051,2026-06-20,West,Pune,Consumer Tech,Cloud & AI Infrastructure,Enterprise AI Storage 20TB,3,64991.4,0.05,194974.2,185225.49,127314.97,57910.52,31.26,Direct Invoicing (30-Day),Delivered
+ORD-2026-1318,2026-06-21,South,Hyderabad,Corporate Enterprise,Software Subscriptions,Cybersecurity Defense Suite,2,21566.41,0.0,43132.82,43132.82,27061.02,16071.8,37.26,Company Credit Card,Processing
+ORD-2026-1303,2026-06-21,South,Hyderabad,Government / PSU,Workplace Hardware,Enterprise Network Switch,1,26715.9,0.0,26715.9,26715.9,17621.9,9094.0,34.04,Company Credit Card,Delivered
+ORD-2026-1336,2026-06-21,West,Mumbai,Corporate Enterprise,Software Subscriptions,Cybersecurity Defense Suite,1,21051.82,0.15,21051.82,17894.05,13911.68,3982.37,22.26,Direct Invoicing (30-Day),Delivered
+ORD-2026-1132,2026-06-22,South,Hyderabad,High-Growth SME,Software Subscriptions,Cybersecurity Defense Suite,1,21798.6,0.05,21798.6,20708.67,13758.63,6950.04,33.56,Corporate RTGS/NEFT,Delivered
+ORD-2026-1346,2026-06-22,North,Delhi NCR,Corporate Enterprise,Software Subscriptions,Cybersecurity Defense Suite,3,22983.6,0.05,68950.8,65503.26,44518.92,20984.34,32.04,Direct Invoicing (30-Day),Delivered
+ORD-2026-1125,2026-06-22,North,Delhi NCR,Corporate Enterprise,Cloud & AI Infrastructure,Cloud GPU Compute Unit,2,43801.23,0.0,87602.46,87602.46,52749.37,34853.09,39.79,Corporate UPI,Delivered
+ORD-2026-1208,2026-06-22,South,Hyderabad,Corporate Enterprise,Software Subscriptions,BI Analytics Enterprise License,2,12193.34,0.1,24386.68,21948.01,14744.46,7203.55,32.82,Corporate UPI,Shipped
+ORD-2026-1220,2026-06-23,South,Hyderabad,Corporate Enterprise,Cloud & AI Infrastructure,Enterprise AI Storage 20TB,6,68926.78,0.1,413560.68,372204.61,256080.33,116124.28,31.2,Direct Invoicing (30-Day),Delivered
+ORD-2026-1217,2026-06-23,West,Mumbai,High-Growth SME,Workplace Hardware,Smart Conference Hub,2,43436.39,0.08,86872.78,79922.96,60217.93,19705.03,24.66,Direct Invoicing (30-Day),Delivered
+ORD-2026-1119,2026-06-25,West,Pune,High-Growth SME,Cloud & AI Infrastructure,Enterprise AI Storage 20TB,3,70825.32,0.0,212475.96,212475.96,145267.78,67208.18,31.63,Company Credit Card,Delivered
+ORD-2026-1327,2026-06-25,South,Hyderabad,Corporate Enterprise,Cloud & AI Infrastructure,Kubernetes Cluster Node,1,31926.08,0.08,31926.08,29371.99,20103.24,9268.75,31.56,Corporate UPI,Shipped
+ORD-2026-1063,2026-06-25,West,Mumbai,Corporate Enterprise,Workplace Hardware,Executive Ergonomic Chair,5,18032.59,0.05,90162.95,85654.8,55495.22,30159.58,35.21,Direct Invoicing (30-Day),Delivered
+ORD-2026-1347,2026-06-25,South,Hyderabad,Corporate Enterprise,Workplace Hardware,Executive Ergonomic Chair,1,19127.15,0.0,19127.15,19127.15,13091.46,6035.69,31.56,Corporate UPI,Processing
+ORD-2026-1316,2026-06-26,West,Mumbai,Corporate Enterprise,Cloud & AI Infrastructure,Kubernetes Cluster Node,1,31338.59,0.1,31338.59,28204.73,20751.01,7453.72,26.43,Direct Invoicing (30-Day),Delivered
+ORD-2026-1016,2026-06-27,South,Hyderabad,Corporate Enterprise,Software Subscriptions,DevOps Pipeline Pro,2,15555.37,0.0,31110.74,31110.74,19926.86,11183.88,35.95,Direct Invoicing (30-Day),Delivered
+ORD-2026-1293,2026-06-27,South,Chennai,Corporate Enterprise,Workplace Hardware,Smart Conference Hub,5,43650.98,0.0,218254.9,218254.9,154091.4,64163.5,29.4,Company Credit Card,Shipped
+ORD-2026-1296,2026-06-27,South,Bangalore,Government / PSU,Cloud & AI Infrastructure,Cloud GPU Compute Unit,1,46140.43,0.1,46140.43,41526.39,31330.5,10195.89,24.55,Corporate UPI,Delivered
+ORD-2026-1146,2026-06-29,South,Hyderabad,High-Growth SME,Cloud & AI Infrastructure,Enterprise AI Storage 20TB,1,64821.18,0.15,64821.18,55098.0,43689.35,11408.65,20.71,Direct Invoicing (30-Day),Processing
+ORD-2026-1286,2026-06-30,South,Hyderabad,High-Growth SME,Software Subscriptions,Cybersecurity Defense Suite,2,21328.17,0.0,42656.34,42656.34,27346.71,15309.63,35.89,Corporate UPI,Processing
+ORD-2026-1218,2026-07-01,West,Mumbai,Corporate Enterprise,Workplace Hardware,Dual 4K Pro Monitor,8,36264.06,0.0,290112.48,290112.48,178653.43,111459.05,38.42,Direct Invoicing (30-Day),Processing
+ORD-2026-1165,2026-07-02,South,Hyderabad,High-Growth SME,Workplace Hardware,Executive Ergonomic Chair,4,18453.07,0.1,73812.28,66431.05,51423.57,15007.48,22.59,Company Credit Card,Processing
+ORD-2026-1297,2026-07-02,South,Hyderabad,Corporate Enterprise,Software Subscriptions,BI Analytics Enterprise License,3,11972.06,0.05,35916.18,34120.37,23304.31,10816.06,31.7,Direct Invoicing (30-Day),Processing
+ORD-2026-1100,2026-07-03,West,Mumbai,Corporate Enterprise,Workplace Hardware,Dual 4K Pro Monitor,1,39047.0,0.05,39047.0,37094.65,25885.3,11209.35,30.22,Corporate UPI,Shipped
+ORD-2026-1123,2026-07-03,West,Mumbai,High-Growth SME,Cloud & AI Infrastructure,Cloud GPU Compute Unit,5,47240.7,0.05,236203.5,224393.32,163467.61,60925.71,27.15,Direct Invoicing (30-Day),Shipped
+ORD-2026-1258,2026-07-03,South,Hyderabad,Corporate Enterprise,Cloud & AI Infrastructure,Dedicated Edge Server,2,119723.86,0.1,239447.72,215502.95,166796.6,48706.35,22.6,Corporate UPI,Delivered
+ORD-2026-1185,2026-07-04,South,Bangalore,High-Growth SME,Cloud & AI Infrastructure,Kubernetes Cluster Node,1,32454.31,0.08,32454.31,29857.97,21601.71,8256.26,27.65,Corporate RTGS/NEFT,Shipped
+ORD-2026-1057,2026-07-04,South,Hyderabad,Corporate Enterprise,Cloud & AI Infrastructure,Dedicated Edge Server,3,120396.98,0.05,361190.94,343131.39,243994.53,99136.86,28.89,Corporate UPI,Shipped
+ORD-2026-1197,2026-07-04,South,Hyderabad,High-Growth SME,Software Subscriptions,DevOps Pipeline Pro,4,15753.76,0.2,63015.04,50412.03,42655.93,7756.1,15.39,Direct Invoicing (30-Day),Shipped
+ORD-2026-1154,2026-07-04,North,Delhi NCR,Consumer Tech,Cloud & AI Infrastructure,Kubernetes Cluster Node,1,33263.41,0.05,33263.41,31600.24,23220.38,8379.86,26.52,Corporate UPI,Shipped
+ORD-2026-1138,2026-07-05,South,Bangalore,Corporate Enterprise,Cloud & AI Infrastructure,Cloud GPU Compute Unit,3,45179.93,0.1,135539.79,121985.81,83063.89,38921.92,31.91,Direct Invoicing (30-Day),Processing
+ORD-2026-1300,2026-07-05,West,Mumbai,High-Growth SME,Software Subscriptions,Cybersecurity Defense Suite,8,21791.23,0.15,174329.84,148180.36,111323.46,36856.9,24.87,Corporate RTGS/NEFT,Delivered
+ORD-2026-1072,2026-07-06,South,Bangalore,Consumer Tech,Workplace Hardware,Enterprise Network Switch,1,25244.31,0.05,25244.31,23982.09,16614.36,7367.73,30.72,Corporate RTGS/NEFT,Delivered
+ORD-2026-1062,2026-07-06,North,Delhi NCR,Consumer Tech,Cloud & AI Infrastructure,Kubernetes Cluster Node,5,31899.82,0.05,159499.1,151524.14,100932.44,50591.7,33.39,Corporate RTGS/NEFT,Delivered
+ORD-2026-1343,2026-07-07,South,Chennai,Consumer Tech,Workplace Hardware,Dual 4K Pro Monitor,4,38984.22,0.0,155936.88,155936.88,103177.59,52759.29,33.83,Corporate RTGS/NEFT,Delivered
+ORD-2026-1161,2026-07-07,South,Hyderabad,High-Growth SME,Workplace Hardware,Executive Ergonomic Chair,10,17909.81,0.1,179098.1,161188.29,118038.78,43149.51,26.77,Corporate RTGS/NEFT,Shipped
+ORD-2026-1260,2026-07-09,South,Bangalore,Government / PSU,Cloud & AI Infrastructure,Dedicated Edge Server,2,116131.11,0.0,232262.22,232262.22,147716.52,84545.7,36.4,Corporate UPI,Delivered
+ORD-2026-1153,2026-07-10,South,Bangalore,High-Growth SME,Workplace Hardware,Smart Conference Hub,1,42173.44,0.08,42173.44,38799.56,29711.88,9087.68,23.42,Company Credit Card,Delivered
+ORD-2026-1276,2026-07-10,West,Mumbai,Corporate Enterprise,Software Subscriptions,BI Analytics Enterprise License,3,11929.67,0.0,35789.01,35789.01,23872.6,11916.41,33.3,Direct Invoicing (30-Day),Delivered
+ORD-2026-1049,2026-07-10,South,Hyderabad,Corporate Enterprise,Software Subscriptions,DevOps Pipeline Pro,1,16648.61,0.0,16648.61,16648.61,10627.1,6021.51,36.17,Direct Invoicing (30-Day),Shipped
+ORD-2026-1120,2026-07-11,West,Mumbai,Consumer Tech,Software Subscriptions,DevOps Pipeline Pro,5,15710.56,0.1,78552.8,70697.52,47480.53,23216.99,32.84,Direct Invoicing (30-Day),Delivered
+ORD-2026-1053,2026-07-12,South,Bangalore,High-Growth SME,Workplace Hardware,Dual 4K Pro Monitor,12,37522.23,0.55,450266.76,202620.04,314077.25,-111457.21,-55.01,Direct Invoicing (30-Day),Delivered
+ORD-2026-1176,2026-07-15,South,Hyderabad,High-Growth SME,Workplace Hardware,Enterprise Network Switch,2,26944.67,0.05,53889.34,51194.87,35432.34,15762.53,30.79,Corporate UPI,Delivered
+ORD-2026-1263,2026-07-15,South,Hyderabad,Government / PSU,Software Subscriptions,DevOps Pipeline Pro,3,15888.68,0.0,47666.04,47666.04,31085.48,16580.56,34.78,Corporate RTGS/NEFT,Processing
+ORD-2026-1244,2026-07-17,West,Mumbai,Government / PSU,Software Subscriptions,DevOps Pipeline Pro,10,15526.03,0.05,155260.3,147497.29,98505.92,48991.37,33.22,Corporate RTGS/NEFT,Shipped
+ORD-2026-1178,2026-07-18,West,Pune,Corporate Enterprise,Cloud & AI Infrastructure,Kubernetes Cluster Node,1,33390.2,0.05,33390.2,31720.69,20440.5,11280.19,35.56,Direct Invoicing (30-Day),Delivered
+ORD-2026-1196,2026-07-18,South,Bangalore,Corporate Enterprise,Software Subscriptions,BI Analytics Enterprise License,6,12960.07,0.1,77760.42,69984.38,54028.22,15956.16,22.8,Company Credit Card,Processing
+ORD-2026-1206,2026-07-19,South,Hyderabad,High-Growth SME,Cloud & AI Infrastructure,Cloud GPU Compute Unit,3,44794.7,0.1,134384.1,120945.69,82212.15,38733.54,32.03,Direct Invoicing (30-Day),Delivered
+ORD-2026-1027,2026-07-19,North,Delhi NCR,Consumer Tech,Cloud & AI Infrastructure,Kubernetes Cluster Node,1,31576.69,0.0,31576.69,31576.69,19870.54,11706.15,37.07,Corporate RTGS/NEFT,Processing
+ORD-2026-1242,2026-07-19,South,Hyderabad,High-Growth SME,Software Subscriptions,Cybersecurity Defense Suite,4,22042.65,0.0,88170.6,88170.6,62190.22,25980.38,29.47,Corporate UPI,Processing
+ORD-2026-1041,2026-07-20,South,Bangalore,Government / PSU,Cloud & AI Infrastructure,Enterprise AI Storage 20TB,1,67942.99,0.05,67942.99,64545.84,42177.94,22367.9,34.65,Company Credit Card,Delivered
+ORD-2026-1295,2026-07-20,West,Mumbai,Corporate Enterprise,Software Subscriptions,DevOps Pipeline Pro,10,15214.18,0.2,152141.8,121713.44,103641.82,18071.62,14.85,Corporate UPI,Delivered
+ORD-2026-1253,2026-07-20,North,Delhi NCR,Government / PSU,Cloud & AI Infrastructure,Dedicated Edge Server,4,112988.7,0.08,451954.8,415798.42,274949.84,140848.58,33.87,Corporate RTGS/NEFT,Shipped
+ORD-2026-1168,2026-07-21,South,Chennai,Consumer Tech,Workplace Hardware,Smart Conference Hub,3,42700.83,0.0,128102.49,128102.49,77322.26,50780.23,39.64,Direct Invoicing (30-Day),Shipped
+ORD-2026-1110,2026-07-22,West,Mumbai,High-Growth SME,Software Subscriptions,Cybersecurity Defense Suite,3,22333.12,0.1,66999.36,60299.42,41859.23,18440.19,30.58,Direct Invoicing (30-Day),Delivered
+ORD-2026-1136,2026-07-23,South,Hyderabad,High-Growth SME,Software Subscriptions,Cybersecurity Defense Suite,6,20964.34,0.1,125786.04,113207.44,77416.83,35790.61,31.62,Direct Invoicing (30-Day),Processing
+ORD-2026-1078,2026-07-23,South,Bangalore,High-Growth SME,Workplace Hardware,Dual 4K Pro Monitor,12,36525.75,0.05,438309.0,416393.55,313976.71,102416.84,24.6,Corporate UPI,Delivered
+ORD-2026-1007,2026-07-23,South,Hyderabad,Government / PSU,Software Subscriptions,Cybersecurity Defense Suite,1,21615.73,0.05,21615.73,20534.94,13673.29,6861.65,33.41,Corporate RTGS/NEFT,Shipped
+ORD-2026-1267,2026-07-23,North,Delhi NCR,Corporate Enterprise,Workplace Hardware,Enterprise Network Switch,3,25209.85,0.08,75629.55,69579.19,47925.08,21654.11,31.12,Direct Invoicing (30-Day),Delivered
+ORD-2026-1002,2026-07-24,West,Mumbai,High-Growth SME,Software Subscriptions,BI Analytics Enterprise License,5,12140.42,0.0,60702.1,60702.1,37757.22,22944.88,37.8,Company Credit Card,Delivered
+ORD-2026-1307,2026-07-24,South,Bangalore,Corporate Enterprise,Cloud & AI Infrastructure,Enterprise AI Storage 20TB,3,67236.01,0.08,201708.03,185571.39,138061.65,47509.74,25.6,Corporate RTGS/NEFT,Delivered
+ORD-2026-1039,2026-07-24,North,Delhi NCR,Corporate Enterprise,Software Subscriptions,BI Analytics Enterprise License,4,12700.25,0.0,50801.0,50801.0,36301.57,14499.43,28.54,Corporate RTGS/NEFT,Processing
+ORD-2026-1321,2026-07-24,South,Hyderabad,Government / PSU,Software Subscriptions,Cybersecurity Defense Suite,5,22299.1,0.05,111495.5,105920.72,75916.8,30003.92,28.33,Direct Invoicing (30-Day),Shipped
+ORD-2026-1248,2026-07-24,North,Delhi NCR,High-Growth SME,Software Subscriptions,Cybersecurity Defense Suite,4,22296.28,0.0,89185.12,89185.12,62949.65,26235.47,29.42,Corporate UPI,Delivered
+ORD-2026-1275,2026-07-25,West,Pune,High-Growth SME,Workplace Hardware,Enterprise Network Switch,6,24872.75,0.05,149236.5,141774.67,92087.35,49687.32,35.05,Direct Invoicing (30-Day),Delivered
+ORD-2026-1070,2026-07-25,South,Chennai,Corporate Enterprise,Cloud & AI Infrastructure,Kubernetes Cluster Node,1,31874.49,0.0,31874.49,31874.49,20518.0,11356.49,35.63,Corporate RTGS/NEFT,Processing
+ORD-2026-1294,2026-07-28,North,Delhi NCR,Corporate Enterprise,Workplace Hardware,Dual 4K Pro Monitor,4,38731.62,0.0,154926.48,154926.48,98522.0,56404.48,36.41,Company Credit Card,Shipped
+ORD-2026-1254,2026-07-29,North,Delhi NCR,High-Growth SME,Cloud & AI Infrastructure,Cloud GPU Compute Unit,2,45642.97,0.08,91285.94,83983.06,60387.34,23595.72,28.1,Direct Invoicing (30-Day),Delivered
+ORD-2026-1331,2026-07-30,South,Bangalore,Corporate Enterprise,Cloud & AI Infrastructure,Dedicated Edge Server,4,119811.9,0.2,479247.6,383398.08,320738.71,62659.37,16.34,Direct Invoicing (30-Day),Delivered
+ORD-2026-1001,2026-07-31,West,Mumbai,Corporate Enterprise,Workplace Hardware,Executive Ergonomic Chair,1,17863.59,0.0,17863.59,17863.59,12574.92,5288.67,29.61,Corporate UPI,Delivered
+ORD-2026-1166,2026-07-31,South,Hyderabad,High-Growth SME,Workplace Hardware,Smart Conference Hub,2,40139.76,0.05,80279.52,76265.54,57190.54,19075.0,25.01,Direct Invoicing (30-Day),Delivered
+ORD-2026-1103,2026-08-01,South,Hyderabad,High-Growth SME,Software Subscriptions,BI Analytics Enterprise License,1,12874.9,0.0,12874.9,12874.9,8733.42,4141.48,32.17,Corporate RTGS/NEFT,Delivered
+ORD-2026-1292,2026-08-02,South,Hyderabad,High-Growth SME,Workplace Hardware,Smart Conference Hub,5,43111.02,0.05,215555.1,204777.34,154062.76,50714.58,24.77,Corporate UPI,Processing
+ORD-2026-1182,2026-08-02,South,Hyderabad,Corporate Enterprise,Workplace Hardware,Enterprise Network Switch,5,26998.94,0.0,134994.7,134994.7,84431.81,50562.89,37.46,Company Credit Card,Delivered
+ORD-2026-1333,2026-08-03,South,Bangalore,High-Growth SME,Software Subscriptions,Cybersecurity Defense Suite,1,20979.24,0.0,20979.24,20979.24,14769.65,6209.59,29.6,Direct Invoicing (30-Day),Delivered
+ORD-2026-1167,2026-08-06,South,Chennai,High-Growth SME,Workplace Hardware,Executive Ergonomic Chair,1,17849.43,0.2,17849.43,14279.54,12776.88,1502.66,10.52,Corporate RTGS/NEFT,Shipped
+ORD-2026-1270,2026-08-06,West,Mumbai,Government / PSU,Cloud & AI Infrastructure,Kubernetes Cluster Node,3,32647.23,0.2,97941.69,78353.35,60310.41,18042.94,23.03,Corporate RTGS/NEFT,Delivered
+ORD-2026-1335,2026-08-06,South,Hyderabad,Consumer Tech,Cloud & AI Infrastructure,Dedicated Edge Server,3,114971.71,0.0,344915.13,344915.13,231415.85,113499.28,32.91,Company Credit Card,Delivered
+ORD-2026-1092,2026-08-08,South,Chennai,Corporate Enterprise,Workplace Hardware,Smart Conference Hub,3,42024.73,0.08,126074.19,115988.25,75918.5,40069.75,34.55,Corporate UPI,Shipped
+ORD-2026-1355,2026-08-09,South,Chennai,High-Growth SME,Software Subscriptions,BI Analytics Enterprise License,3,12099.21,0.2,36297.63,29038.1,22272.1,6766.0,23.3,Corporate UPI,Processing
+ORD-2026-1048,2026-08-09,West,Mumbai,High-Growth SME,Workplace Hardware,Enterprise Network Switch,4,24968.12,0.15,99872.48,84891.61,65978.78,18912.83,22.28,Corporate UPI,Delivered
+ORD-2026-1317,2026-08-09,South,Bangalore,Corporate Enterprise,Cloud & AI Infrastructure,Enterprise AI Storage 20TB,3,71224.52,0.1,213673.56,192306.2,128809.13,63497.07,33.02,Company Credit Card,Processing
+ORD-2026-1075,2026-08-10,South,Bangalore,Corporate Enterprise,Workplace Hardware,Executive Ergonomic Chair,3,18831.34,0.1,56494.02,50844.62,37275.49,13569.13,26.69,Company Credit Card,Processing
+ORD-2026-1252,2026-08-11,West,Pune,High-Growth SME,Workplace Hardware,Smart Conference Hub,4,42507.9,0.05,170031.6,161530.02,119187.68,42342.34,26.21,Company Credit Card,Delivered
+ORD-2026-1284,2026-08-12,South,Bangalore,High-Growth SME,Workplace Hardware,Enterprise Network Switch,2,27009.85,0.08,54019.7,49698.12,37770.84,11927.28,24.0,Direct Invoicing (30-Day),Delivered
+ORD-2026-1157,2026-08-14,North,Delhi NCR,Corporate Enterprise,Software Subscriptions,Cybersecurity Defense Suite,10,22330.72,0.0,223307.2,223307.2,152212.3,71094.9,31.84,Corporate RTGS/NEFT,Delivered
+ORD-2026-1162,2026-08-15,West,Pune,High-Growth SME,Software Subscriptions,BI Analytics Enterprise License,2,12616.19,0.0,25232.38,25232.38,16323.58,8908.8,35.31,Company Credit Card,Delivered
+ORD-2026-1175,2026-08-16,South,Hyderabad,Corporate Enterprise,Workplace Hardware,Enterprise Network Switch,2,25866.6,0.0,51733.2,51733.2,33357.06,18376.14,35.52,Company Credit Card,Delivered
+ORD-2026-1026,2026-08-16,South,Hyderabad,,Workplace Hardware,Executive Ergonomic Chair,4,18013.91,0.0,72055.64,72055.64,49688.05,22367.59,31.04,Corporate RTGS/NEFT,Delivered
+ORD-2026-1322,2026-08-16,North,Delhi NCR,Corporate Enterprise,Software Subscriptions,BI Analytics Enterprise License,2,12987.68,0.08,25975.36,23897.33,15779.11,8118.22,33.97,Company Credit Card,Processing
+ORD-2026-1350,2026-08-17,South,Hyderabad,Corporate Enterprise,Workplace Hardware,Enterprise Network Switch,6,26449.03,0.1,158694.18,142824.76,99986.24,42838.52,29.99,Direct Invoicing (30-Day),Delivered
+ORD-2026-1177,2026-08-17,South,Chennai,Consumer Tech,Workplace Hardware,Enterprise Network Switch,3,26688.7,0.1,80066.1,72059.49,54939.34,17120.15,23.76,Corporate RTGS/NEFT,Shipped
+ORD-2026-1290,2026-08-18,North,Delhi NCR,High-Growth SME,Software Subscriptions,DevOps Pipeline Pro,2,16769.58,0.05,33539.16,31862.2,23599.02,8263.18,25.93,Corporate UPI,Delivered
+ORD-2026-1148,2026-08-18,West,Mumbai,Corporate Enterprise,Software Subscriptions,Cybersecurity Defense Suite,2,21901.48,0.0,43802.96,43802.96,26662.58,17140.38,39.13,Direct Invoicing (30-Day),Shipped
+ORD-2026-1189,2026-08-20,West,Pune,Consumer Tech,Workplace Hardware,Dual 4K Pro Monitor,45,120000.0,0.15,5400000.0,4968000.0,25871.11,1490400.0,20.22,Corporate UPI,Processing
+ORD-2026-1257,2026-08-21,South,Hyderabad,High-Growth SME,Cloud & AI Infrastructure,Kubernetes Cluster Node,10,30754.31,0.05,307543.1,292165.95,186076.79,106089.16,36.31,Corporate RTGS/NEFT,Delivered
+ORD-2026-1207,2026-08-21,South,Bangalore,Government / PSU,Workplace Hardware,Dual 4K Pro Monitor,3,37528.38,0.05,112585.14,106955.88,73758.31,33197.57,31.04,Direct Invoicing (30-Day),Processing
+ORD-2026-1074,2026-08-21,South,Hyderabad,Corporate Enterprise,Workplace Hardware,Executive Ergonomic Chair,3,18023.57,0.0,54070.71,54070.71,34890.43,19180.28,35.47,Direct Invoicing (30-Day),Shipped
+ORD-2026-1127,2026-08-22,North,Delhi NCR,High-Growth SME,Software Subscriptions,BI Analytics Enterprise License,3,12083.79,0.2,36251.37,29001.1,22758.63,6242.47,21.52,Company Credit Card,Shipped
+ORD-2026-1251,2026-08-22,South,Hyderabad,Corporate Enterprise,Workplace Hardware,Executive Ergonomic Chair,4,19103.06,0.0,76412.24,76412.24,48046.86,28365.38,37.12,Direct Invoicing (30-Day),Processing
+ORD-2026-1231,2026-08-22,West,Pune,High-Growth SME,Workplace Hardware,Smart Conference Hub,8,40989.05,0.05,327912.4,311516.78,231088.93,80427.85,25.82,Direct Invoicing (30-Day),Delivered
+ORD-2026-1192,2026-08-23,South,Hyderabad,Corporate Enterprise,Software Subscriptions,BI Analytics Enterprise License,4,12869.31,0.15,51477.24,43755.65,32335.79,11419.86,26.1,Direct Invoicing (30-Day),Delivered
+ORD-2026-1065,2026-08-23,North,Delhi NCR,High-Growth SME,Workplace Hardware,Executive Ergonomic Chair,3,18612.74,0.15,55838.22,47462.49,36206.5,11255.99,23.72,Corporate UPI,Delivered
+ORD-2026-1054,2026-08-24,South,Chennai,Corporate Enterprise,Cloud & AI Infrastructure,Cloud GPU Compute Unit,3,44659.0,0.15,133977.0,113880.45,82173.95,31706.5,27.84,Corporate UPI,Delivered
+ORD-2026-1121,2026-08-24,North,Delhi NCR,Corporate Enterprise,Workplace Hardware,Executive Ergonomic Chair,4,18203.77,0.08,72815.08,66989.87,44260.12,22729.75,33.93,Direct Invoicing (30-Day),Delivered
+ORD-2026-1314,2026-08-24,South,Hyderabad,Corporate Enterprise,Software Subscriptions,DevOps Pipeline Pro,3,16152.21,0.0,48456.63,48456.63,31772.6,16684.03,34.43,Corporate UPI,Delivered
+ORD-2026-1339,2026-08-25,South,Hyderabad,High-Growth SME,Cloud & AI Infrastructure,Enterprise AI Storage 20TB,1,66668.55,0.0,66668.55,66668.55,41844.52,24824.03,37.23,Company Credit Card,Shipped
+ORD-2026-1310,2026-08-26,South,Bangalore,High-Growth SME,Workplace Hardware,Enterprise Network Switch,4,25782.91,0.1,103131.64,92818.48,72402.72,20415.76,22.0,Company Credit Card,Delivered
+ORD-2026-1229,2026-08-27,South,Hyderabad,Consumer Tech,Software Subscriptions,BI Analytics Enterprise License,5,12022.92,0.05,60114.6,57108.87,42126.89,14981.98,26.23,Corporate UPI,Delivered
+ORD-2026-1076,2026-08-27,South,Bangalore,Corporate Enterprise,Workplace Hardware,Smart Conference Hub,2,40435.84,0.0,80871.68,80871.68,52046.58,28825.1,35.64,Corporate UPI,Processing
+ORD-2026-1215,2026-08-28,South,Hyderabad,Corporate Enterprise,Workplace Hardware,Dual 4K Pro Monitor,1,37514.23,0.05,37514.23,35638.52,24486.61,11151.91,31.29,Corporate RTGS/NEFT,Delivered
+ORD-2026-1113,2026-08-29,South,Chennai,Corporate Enterprise,Software Subscriptions,Cybersecurity Defense Suite,2,22146.09,0.05,44292.18,42077.57,30102.76,11974.81,28.46,Company Credit Card,Processing
+ORD-2026-1211,2026-08-30,South,Chennai,Government / PSU,Workplace Hardware,Dual 4K Pro Monitor,5,38613.21,0.0,193066.05,193066.05,119873.38,73192.67,37.91,Corporate UPI,Delivered
+ORD-2026-1328,2026-08-31,South,Bangalore,High-Growth SME,Workplace Hardware,Dual 4K Pro Monitor,5,37995.8,0.0,189979.0,189979.0,114193.45,75785.55,39.89,Corporate UPI,Processing
+ORD-2026-1124,2026-09-01,South,Bangalore,Corporate Enterprise,Cloud & AI Infrastructure,Dedicated Edge Server,4,114054.32,0.05,456217.28,433406.42,314110.1,119296.32,27.53,Company Credit Card,Delivered
+ORD-2026-1108,2026-09-04,North,Delhi NCR,High-Growth SME,Workplace Hardware,Smart Conference Hub,5,41685.9,0.0,208429.5,208429.5,131777.73,76651.77,36.78,Company Credit Card,Processing
+ORD-2026-1031,2026-09-04,South,Hyderabad,Corporate Enterprise,Software Subscriptions,DevOps Pipeline Pro,1,16090.88,0.15,16090.88,13677.25,10998.5,2678.75,19.59,Corporate UPI,Processing
+ORD-2026-1186,2026-09-05,South,Bangalore,Consumer Tech,Workplace Hardware,Dual 4K Pro Monitor,12,36618.47,0.08,439421.64,404267.91,284972.95,119294.96,29.51,Direct Invoicing (30-Day),Delivered
+ORD-2026-1004,2026-09-05,South,Hyderabad,High-Growth SME,Software Subscriptions,Cybersecurity Defense Suite,3,21002.19,0.08,63006.57,57966.04,39093.24,18872.8,32.56,Corporate UPI,Shipped
+ORD-2026-1241,2026-09-05,North,Delhi NCR,Corporate Enterprise,Software Subscriptions,DevOps Pipeline Pro,1,16020.0,0.1,16020.0,14418.0,10494.84,3923.16,27.21,Corporate UPI,Delivered
+ORD-2026-1071,2026-09-06,South,Chennai,High-Growth SME,Software Subscriptions,DevOps Pipeline Pro,3,15330.81,0.15,45992.43,39093.57,32677.84,6415.73,16.41,Corporate UPI,Delivered
+ORD-2026-1199,2026-09-06,South,Bangalore,Government / PSU,Cloud & AI Infrastructure,Cloud GPU Compute Unit,1,47084.02,0.05,47084.02,44729.82,33707.39,11022.43,24.64,Direct Invoicing (30-Day),Processing
+ORD-2026-1080,2026-09-07,South,Bangalore,High-Growth SME,Workplace Hardware,Smart Conference Hub,2,42031.96,0.0,84063.92,84063.92,51596.79,32467.13,38.62,Corporate UPI,Shipped
+ORD-2026-1312,2026-09-08,South,Hyderabad,Corporate Enterprise,Workplace Hardware,Smart Conference Hub,3,41559.55,0.08,124678.65,114704.36,77787.74,36916.62,32.18,Direct Invoicing (30-Day),Processing
+ORD-2026-1271,2026-09-09,South,Hyderabad,High-Growth SME,Cloud & AI Infrastructure,Dedicated Edge Server,6,117461.38,0.08,704768.28,648386.82,449025.3,199361.52,30.75,Direct Invoicing (30-Day),Processing
+ORD-2026-1038,2026-09-10,South,Bangalore,Corporate Enterprise,Cloud & AI Infrastructure,Dedicated Edge Server,10,118863.77,0.08,1188637.7,1093546.68,771514.25,322032.43,29.45,Company Credit Card,Delivered
+ORD-2026-1228,2026-09-10,North,Delhi NCR,Corporate Enterprise,Software Subscriptions,BI Analytics Enterprise License,2,11985.75,0.0,23971.5,23971.5,16103.74,7867.76,32.82,Corporate UPI,Delivered
+ORD-2026-1069,2026-09-10,South,Bangalore,Corporate Enterprise,Workplace Hardware,Smart Conference Hub,6,41890.64,0.08,251343.84,231236.33,156003.69,75232.64,32.53,Corporate RTGS/NEFT,Shipped
+ORD-2026-1142,2026-09-11,West,Mumbai,Corporate Enterprise,Workplace Hardware,Dual 4K Pro Monitor,5,38735.99,0.0,193679.95,193679.95,118122.64,75557.31,39.01,Company Credit Card,Delivered
+ORD-2026-1323,2026-09-11,South,Hyderabad,Government / PSU,Software Subscriptions,DevOps Pipeline Pro,4,15321.98,0.0,61287.92,61287.92,42707.62,18580.3,30.32,Corporate RTGS/NEFT,Processing
+ORD-2026-1112,2026-09-11,South,Hyderabad,Government / PSU,Software Subscriptions,Cybersecurity Defense Suite,4,21082.16,0.08,84328.64,77582.35,53079.98,24502.37,31.58,Corporate RTGS/NEFT,Processing
+ORD-2026-1144,2026-09-11,South,Hyderabad,High-Growth SME,Software Subscriptions,Cybersecurity Defense Suite,6,21405.9,0.0,128435.4,128435.4,77541.09,50894.31,39.63,Company Credit Card,Delivered
+ORD-2026-1052,2026-09-11,South,Chennai,Government / PSU,Cloud & AI Infrastructure,Dedicated Edge Server,4,116359.51,0.0,465438.04,465438.04,283960.4,181477.64,38.99,Direct Invoicing (30-Day),Delivered
+ORD-2026-1107,2026-09-12,West,Mumbai,Corporate Enterprise,Software Subscriptions,DevOps Pipeline Pro,2,15671.15,0.15,31342.3,26640.96,21677.36,4963.6,18.63,Direct Invoicing (30-Day),Processing
+ORD-2026-1352,2026-09-12,West,Mumbai,High-Growth SME,Cloud & AI Infrastructure,Kubernetes Cluster Node,2,32744.64,0.05,65489.28,62214.82,39830.74,22384.08,35.98,Direct Invoicing (30-Day),Delivered
+ORD-2026-1029,2026-09-13,North,Delhi NCR,Corporate Enterprise,Cloud & AI Infrastructure,Enterprise AI Storage 20TB,3,65804.35,0.15,197413.05,167801.09,141045.98,26755.11,15.94,Direct Invoicing (30-Day),Shipped
+ORD-2026-1278,2026-09-13,West,Mumbai,Corporate Enterprise,Workplace Hardware,Enterprise Network Switch,5,26929.66,0.15,134648.3,114451.06,87752.75,26698.31,23.33,Company Credit Card,Delivered
+ORD-2026-1246,2026-09-14,South,Chennai,High-Growth SME,Cloud & AI Infrastructure,Enterprise AI Storage 20TB,6,66482.95,0.2,398897.7,319118.16,246074.16,73044.0,22.89,Corporate UPI,Delivered
+ORD-2026-1325,2026-09-15,South,Bangalore,Corporate Enterprise,Software Subscriptions,DevOps Pipeline Pro,1,16722.29,0.2,16722.29,13377.83,11461.57,1916.26,14.32,Company Credit Card,Delivered
+ORD-2026-1130,2026-09-18,South,Hyderabad,Corporate Enterprise,Cloud & AI Infrastructure,Enterprise AI Storage 20TB,5,66126.2,0.0,330631.0,330631.0,219683.45,110947.55,33.56,Corporate RTGS/NEFT,Delivered
+ORD-2026-1020,2026-09-19,North,Delhi NCR,Corporate Enterprise,Cloud & AI Infrastructure,Kubernetes Cluster Node,3,32114.48,0.0,96343.44,96343.44,67463.17,28880.27,29.98,Corporate RTGS/NEFT,Shipped
+ORD-2026-1164,2026-09-20,South,Hyderabad,Corporate Enterprise,Cloud & AI Infrastructure,Kubernetes Cluster Node,2,31195.89,0.08,62391.78,57400.44,42726.72,14673.72,25.56,Corporate UPI,Delivered
+ORD-2026-1225,2026-09-20,South,Hyderabad,Corporate Enterprise,Workplace Hardware,Executive Ergonomic Chair,1,18663.17,0.05,18663.17,17730.01,12636.44,5093.57,28.73,Company Credit Card,Delivered
+ORD-2026-1298,2026-09-20,South,Chennai,Government / PSU,Workplace Hardware,Executive Ergonomic Chair,8,17708.79,0.2,141670.32,113336.26,93886.22,19450.04,17.16,Direct Invoicing (30-Day),Delivered
+ORD-2026-1332,2026-09-21,South,Chennai,Consumer Tech,Workplace Hardware,Executive Ergonomic Chair,2,18789.77,0.0,37579.54,37579.54,23411.72,14167.82,37.7,Company Credit Card,Delivered
+ORD-2026-1202,2026-09-21,North,Delhi NCR,High-Growth SME,Software Subscriptions,DevOps Pipeline Pro,1,16015.08,0.2,16015.08,12812.06,11173.34,1638.72,12.79,Corporate UPI,Shipped
+ORD-2026-1187,2026-09-22,South,Bangalore,Consumer Tech,Workplace Hardware,Dual 4K Pro Monitor,1,36495.62,0.08,36495.62,33575.97,24430.4,9145.57,27.24,Direct Invoicing (30-Day),Processing
+ORD-2026-1214,2026-09-22,South,Hyderabad,High-Growth SME,Workplace Hardware,Smart Conference Hub,3,42346.18,0.08,127038.54,116875.46,88598.25,28277.21,24.19,Company Credit Card,Delivered
+ORD-2026-1137,2026-09-23,South,Bangalore,Corporate Enterprise,Software Subscriptions,BI Analytics Enterprise License,5,12509.33,0.0,62546.65,62546.65,39682.38,22864.27,36.56,Company Credit Card,Delivered
+ORD-2026-1240,2026-09-23,South,Hyderabad,High-Growth SME,Workplace Hardware,Enterprise Network Switch,3,25131.01,0.15,75393.03,64084.08,52925.68,11158.4,17.41,Direct Invoicing (30-Day),Processing
+ORD-2026-1357,2026-09-24,South,Hyderabad,Government / PSU,Software Subscriptions,BI Analytics Enterprise License,10,12629.55,0.0,126295.5,126295.5,76922.8,49372.7,39.09,Corporate UPI,Delivered
+ORD-2026-1243,2026-09-25,West,Mumbai,Corporate Enterprise,Software Subscriptions,Cybersecurity Defense Suite,1,21043.45,0.05,21043.45,19991.28,14922.05,5069.23,25.36,Direct Invoicing (30-Day),Delivered
+ORD-2026-1311,2026-09-25,South,Hyderabad,Corporate Enterprise,Workplace Hardware,Executive Ergonomic Chair,1,18828.95,0.08,18828.95,17322.63,11964.6,5358.03,30.93,Corporate UPI,Processing
+ORD-2026-1247,2026-09-26,South,Hyderabad,High-Growth SME,Software Subscriptions,DevOps Pipeline Pro,3,15333.54,0.15,46000.62,39100.53,32036.32,7064.21,18.07,Corporate RTGS/NEFT,Delivered
+ORD-2026-1277,2026-09-26,South,Hyderabad,Corporate Enterprise,Workplace Hardware,Enterprise Network Switch,4,25817.82,0.08,103271.28,95009.58,65375.44,29634.14,31.19,Company Credit Card,Processing
+ORD-2026-1329,2026-09-27,South,Hyderabad,Corporate Enterprise,Software Subscriptions,Cybersecurity Defense Suite,5,22503.5,0.0,112517.5,112517.5,73298.88,39218.62,34.86,Company Credit Card,Delivered
+ORD-2026-1268,2026-09-28,South,Hyderabad,Corporate Enterprise,Cloud & AI Infrastructure,Cloud GPU Compute Unit,1,42915.25,0.0,42915.25,42915.25,27494.22,15421.03,35.93,Direct Invoicing (30-Day),Delivered
+ORD-2026-1096,2026-09-29,South,Hyderabad,Corporate Enterprise,Workplace Hardware,Executive Ergonomic Chair,8,18215.74,0.0,145725.92,145725.92,100332.32,45393.6,31.15,Company Credit Card,Delivered
+ORD-2026-1067,2026-09-29,West,Mumbai,Corporate Enterprise,Software Subscriptions,Cybersecurity Defense Suite,3,22624.04,0.05,67872.12,64478.51,45789.95,18688.56,28.98,Corporate RTGS/NEFT,Delivered
+ORD-2026-1169,2026-09-30,North,Delhi NCR,Corporate Enterprise,Workplace Hardware,Smart Conference Hub,10,40294.38,0.08,402943.8,370708.3,263223.05,107485.25,28.99,Corporate RTGS/NEFT,Delivered
+ORD-2026-1158,2026-10-01,South,Bangalore,High-Growth SME,Cloud & AI Infrastructure,Cloud GPU Compute Unit,4,44664.72,0.0,178658.88,178658.88,115150.05,63508.83,35.55,Company Credit Card,Delivered
+ORD-2026-1006,2026-10-02,South,Hyderabad,Corporate Enterprise,Workplace Hardware,Dual 4K Pro Monitor,3,36802.45,0.2,110407.35,88325.88,76514.05,11811.83,13.37,Corporate RTGS/NEFT,Shipped
+ORD-2026-1023,2026-10-02,South,Bangalore,High-Growth SME,Software Subscriptions,DevOps Pipeline Pro,3,15586.96,0.0,46760.88,46760.88,33091.08,13669.8,29.23,Direct Invoicing (30-Day),Processing
+ORD-2026-1155,2026-10-02,South,Hyderabad,High-Growth SME,Software Subscriptions,Cybersecurity Defense Suite,1,21032.77,0.0,21032.77,21032.77,13022.34,8010.43,38.09,Company Credit Card,Delivered
+ORD-2026-1319,2026-10-03,South,Bangalore,High-Growth SME,Software Subscriptions,BI Analytics Enterprise License,1,13072.24,0.15,13072.24,11111.4,9075.05,2036.35,18.33,Direct Invoicing (30-Day),Processing
+ORD-2026-1134,2026-10-03,South,Hyderabad,Corporate Enterprise,Cloud & AI Infrastructure,Dedicated Edge Server,4,115755.92,0.0,463023.68,463023.68,326633.39,136390.29,29.46,Corporate UPI,Delivered
+ORD-2026-1265,2026-10-04,South,Hyderabad,High-Growth SME,Cloud & AI Infrastructure,Cloud GPU Compute Unit,3,45685.01,0.2,137055.03,109644.02,92111.69,17532.33,15.99,Direct Invoicing (30-Day),Delivered
+ORD-2026-1227,2026-10-05,South,Hyderabad,Government / PSU,Software Subscriptions,Cybersecurity Defense Suite,2,22626.77,0.08,45253.54,41633.26,31434.64,10198.62,24.5,Corporate UPI,Delivered
+ORD-2026-1213,2026-10-07,North,Delhi NCR,High-Growth SME,Workplace Hardware,Dual 4K Pro Monitor,1,38437.05,0.1,38437.05,34593.34,26032.2,8561.14,24.75,Corporate UPI,Delivered
+ORD-2026-1172,2026-10-09,West,Mumbai,Government / PSU,Workplace Hardware,Executive Ergonomic Chair,12,17664.19,0.2,211970.28,169576.22,137532.46,32043.76,18.9,Direct Invoicing (30-Day),Delivered
+ORD-2026-1109,2026-10-09,South,Hyderabad,Government / PSU,Cloud & AI Infrastructure,Dedicated Edge Server,5,120570.63,0.05,602853.15,572710.49,374131.58,198578.91,34.67,Company Credit Card,Delivered
+ORD-2026-1077,2026-10-09,South,Bangalore,Government / PSU,Software Subscriptions,BI Analytics Enterprise License,1,12182.45,0.0,12182.45,12182.45,7582.21,4600.24,37.76,Corporate RTGS/NEFT,Delivered
+ORD-2026-1160,2026-10-11,South,Hyderabad,Corporate Enterprise,Software Subscriptions,Cybersecurity Defense Suite,3,22289.43,0.08,66868.29,61518.83,41176.7,20342.13,33.07,Corporate RTGS/NEFT,Processing
+ORD-2026-1326,2026-10-11,North,Delhi NCR,Corporate Enterprise,Software Subscriptions,DevOps Pipeline Pro,3,15316.93,0.08,45950.79,42274.73,32980.78,9293.95,21.98,Corporate RTGS/NEFT,Delivered
+ORD-2026-1348,2026-10-11,North,Delhi NCR,Government / PSU,Workplace Hardware,Enterprise Network Switch,5,26120.72,0.2,130603.6,104482.88,79171.93,25310.95,24.22,Corporate RTGS/NEFT,Shipped
+ORD-2026-1086,2026-10-13,South,Bangalore,High-Growth SME,Software Subscriptions,Cybersecurity Defense Suite,2,22544.74,0.05,45089.48,42835.01,28310.13,14524.88,33.91,Company Credit Card,Delivered
+ORD-2026-1237,2026-10-13,South,Hyderabad,Government / PSU,Workplace Hardware,Dual 4K Pro Monitor,12,37074.81,0.08,444897.72,409305.9,277514.61,131791.29,32.2,Corporate UPI,Delivered
+ORD-2026-1338,2026-10-14,South,Hyderabad,Corporate Enterprise,Cloud & AI Infrastructure,Kubernetes Cluster Node,1,30809.17,0.1,30809.17,27728.25,18485.55,9242.7,33.33,Direct Invoicing (30-Day),Shipped
+ORD-2026-1061,2026-10-15,West,Mumbai,Corporate Enterprise,Software Subscriptions,Cybersecurity Defense Suite,6,20999.48,0.0,125996.88,125996.88,81290.11,44706.77,35.48,Corporate UPI,Delivered
+ORD-2026-1003,2026-10-16,South,Hyderabad,Corporate Enterprise,Software Subscriptions,DevOps Pipeline Pro,3,15423.19,0.0,46269.57,46269.57,29795.91,16473.66,35.6,Corporate RTGS/NEFT,Processing
+ORD-2026-1279,2026-10-16,West,Mumbai,Government / PSU,Software Subscriptions,Cybersecurity Defense Suite,4,22414.49,0.05,89657.96,85175.06,55590.02,29585.04,34.73,Direct Invoicing (30-Day),Delivered
+ORD-2026-1013,2026-10-17,West,Mumbai,High-Growth SME,Cloud & AI Infrastructure,Enterprise AI Storage 20TB,2,69737.75,0.0,139475.5,139475.5,84973.72,54501.78,39.08,Company Credit Card,Shipped
+ORD-2026-1195,2026-10-19,South,Hyderabad,Corporate Enterprise,Workplace Hardware,Dual 4K Pro Monitor,2,38382.26,0.05,76764.52,72926.29,54527.91,18398.38,25.23,Corporate RTGS/NEFT,Shipped
+ORD-2026-1324,2026-10-22,South,Bangalore,Consumer Tech,Software Subscriptions,DevOps Pipeline Pro,1,15912.87,0.0,15912.87,15912.87,9643.16,6269.71,39.4,Corporate UPI,Delivered
+ORD-2026-1149,2026-10-23,North,Delhi NCR,Consumer Tech,Cloud & AI Infrastructure,Kubernetes Cluster Node,4,33152.39,0.1,132609.56,119348.6,80196.2,39152.4,32.81,Corporate UPI,Shipped
+ORD-2026-1236,2026-10-23,West,Mumbai,Corporate Enterprise,Workplace Hardware,Executive Ergonomic Chair,6,17615.37,0.08,105692.22,97236.84,75634.13,21602.71,22.22,Corporate RTGS/NEFT,Shipped

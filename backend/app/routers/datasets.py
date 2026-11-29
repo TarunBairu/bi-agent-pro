@@ -158,7 +158,9 @@ def load_sample_dataset(sample_name: str, db: Session = Depends(get_db)):
         "ecommerce": ("ecommerce_orders_raw.csv", "ecommerce_orders_raw.csv"),
         "ecommerce_excel": ("ecommerce_orders_workbook.xlsx", "ecommerce_orders_workbook.xlsx"),
         "dairy": ("dairy_collection_raw.csv", "dairy_collection_raw.csv"),
-        "dairy_excel": ("dairy_collection_operations.xlsx", "dairy_collection_operations.xlsx")
+        "dairy_excel": ("dairy_collection_operations.xlsx", "dairy_collection_operations.xlsx"),
+        "realtime_sales": ("realtime_enterprise_sales_2026.csv", "realtime_enterprise_sales_2026.csv"),
+        "realtime_sales_excel": ("realtime_enterprise_sales_2026.xlsx", "realtime_enterprise_sales_2026.xlsx")
     }
 
     if sample_name.lower() not in name_map:
