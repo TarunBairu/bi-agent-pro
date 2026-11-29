@@ -51,17 +51,20 @@ export const DashboardLayout = () => {
       {/* Sidebar */}
       <aside className="w-64 bg-white border-r border-slate-200 flex flex-col justify-between shrink-0 shadow-xs">
         <div>
-          {/* Logo & Platform Name */}
-          <div className="p-5 border-b border-slate-200 flex items-center space-x-3">
-            <div className="w-9 h-9 rounded-xl bg-gradient-to-tr from-blue-600 via-indigo-600 to-blue-500 flex items-center justify-center shadow-md shadow-blue-500/20">
-              <Cpu className="w-5 h-5 text-white" />
-            </div>
-            <div>
-              <h1 className="font-bold text-base tracking-wide text-slate-900">
+          {/* Top-Left Corner: MGM Logo & Platform Brand */}
+          <div className="p-4 px-5 border-b border-slate-200 flex items-center space-x-3.5 bg-slate-50/60">
+            <img
+              src={mgmLogo}
+              alt="MGM - MygoMinds Logo"
+              className="w-13 h-13 object-contain rounded-full shadow-md border-2 border-white ring-1 ring-slate-200/80 hover:scale-105 transition-transform shrink-0"
+              title="MGM - MygoMinds (Train Your Brain)"
+            />
+            <div className="min-w-0">
+              <h1 className="font-extrabold text-base tracking-tight text-slate-900 leading-snug">
                 BI-AGENT PRO
               </h1>
-              <p className="text-[10px] text-blue-600 tracking-wider font-semibold uppercase">
-                Multi-Agent GenAI BI
+              <p className="text-[10px] text-blue-600 tracking-wider font-bold uppercase">
+                MygoMinds Analytics
               </p>
             </div>
           </div>
@@ -181,19 +184,6 @@ export const DashboardLayout = () => {
                 </>
               )}
             </button>
-
-            {/* Vertical Divider */}
-            <div className="h-8 w-px bg-slate-200"></div>
-
-            {/* MGM Logo at Top Right Corner */}
-            <div className="flex items-center space-x-2 pl-0.5">
-              <img
-                src={mgmLogo}
-                alt="MGM - MygoMinds"
-                className="h-10 w-10 object-contain rounded-full shadow-xs hover:scale-105 transition-transform cursor-pointer border border-slate-200/80 bg-white"
-                title="MGM - MygoMinds (Train Your Brain)"
-              />
-            </div>
           </div>
         </header>
 
