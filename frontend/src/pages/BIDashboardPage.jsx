@@ -17,7 +17,10 @@ import {
   Layers,
   Bot,
   Send,
-  X
+  X,
+  Wrench,
+  ChevronDown,
+  ChevronUp
 } from 'lucide-react';
 import {
   ResponsiveContainer,
@@ -47,13 +50,19 @@ export const BIDashboardPage = () => {
   const [chatOpen, setChatOpen] = useState(false);
   const [chatQuery, setChatQuery] = useState('');
   const [chatLoading, setChatLoading] = useState(false);
+  const [autonomousMode, setAutonomousMode] = useState(false);
+  const [expandedChatSteps, setExpandedChatSteps] = useState({});
   const [chatHistory, setChatHistory] = useState([
     {
       role: 'assistant',
-      text: 'Hello! I am your AI Analytics Copilot powered by openai/gpt-oss-20b. Ask me anything about this dataset (e.g. "What are the top revenue drivers?", "Are there sales outliers?", or "Compare regions").'
+      text: 'Hello! I am your AI Analytics Copilot powered by openai/gpt-oss-120b & 20b. Ask me anything, or toggle Autonomous Agent Mode to watch me iteratively reason and call Python tools to solve complex goals.'
     }
   ]);
   const navigate = useNavigate();
+
+  const toggleChatStep = (msgIdx) => {
+    setExpandedChatSteps((prev) => ({ ...prev, [msgIdx]: !prev[msgIdx] }));
+  };
 
   const handleSendChat = async (e) => {
     e.preventDefault();
@@ -65,16 +74,34 @@ export const BIDashboardPage = () => {
     setChatLoading(true);
 
     try {
-      const res = await agentApi.chatWithDataset(selectedDatasetId, userText);
-      setChatHistory((prev) => [
-        ...prev,
-        {
-          role: 'assistant',
-          text: res.data.answer,
-          model: res.data.model,
-          mode: res.data.mode
-        }
-      ]);
+      if (autonomousMode) {
+        // Run Autonomous ReAct Agent Loop
+        const res = await agentApi.runAutonomousAgent(selectedDatasetId, userText, 6);
+        setChatHistory((prev) => [
+          ...prev,
+          {
+            role: 'assistant',
+            text: res.data.final_answer,
+            model: res.data.engine,
+            mode: res.data.engine?.includes('live_llm') ? 'live_llm' : 'deterministic_fallback',
+            steps: res.data.steps,
+            tools: res.data.tools_used,
+            isAutonomous: true
+          }
+        ]);
+      } else {
+        // Standard conversational Q&A
+        const res = await agentApi.chatWithDataset(selectedDatasetId, userText);
+        setChatHistory((prev) => [
+          ...prev,
+          {
+            role: 'assistant',
+            text: res.data.answer,
+            model: res.data.model,
+            mode: res.data.mode
+          }
+        ]);
+      }
     } catch (err) {
       setChatHistory((prev) => [
         ...prev,
@@ -475,22 +502,48 @@ export const BIDashboardPage = () => {
       {chatOpen && (
         <div className="fixed inset-y-0 right-0 w-full max-w-md bg-white border-l border-slate-200 shadow-2xl z-50 flex flex-col justify-between">
           {/* Header */}
-          <div className="p-4 border-b border-slate-200 flex items-center justify-between bg-slate-50">
-            <div className="flex items-center space-x-2">
-              <div className="w-8 h-8 rounded-lg bg-blue-100 flex items-center justify-center text-blue-700">
-                <Bot className="w-4 h-4" />
+          <div className="p-4 border-b border-slate-200 bg-slate-50 space-y-2.5">
+            <div className="flex items-center justify-between">
+              <div className="flex items-center space-x-2">
+                <div className="w-8 h-8 rounded-lg bg-blue-100 flex items-center justify-center text-blue-700">
+                  <Bot className="w-4 h-4" />
+                </div>
+                <div>
+                  <h3 className="text-sm font-bold text-slate-900">AI Analytics Copilot</h3>
+                  <p className="text-[10px] text-slate-500 font-mono">
+                    {autonomousMode ? 'Autonomous ReAct Agent Loop' : 'Interactive Conversational Q&A'}
+                  </p>
+                </div>
               </div>
-              <div>
-                <h3 className="text-sm font-bold text-slate-900">AI Analytics Copilot</h3>
-                <p className="text-[10px] text-slate-500 font-mono">Model: openai/gpt-oss-20b</p>
-              </div>
+              <button
+                onClick={() => setChatOpen(false)}
+                className="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-200/60"
+              >
+                <X className="w-4 h-4" />
+              </button>
             </div>
-            <button
-              onClick={() => setChatOpen(false)}
-              className="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-200/60"
-            >
-              <X className="w-4 h-4" />
-            </button>
+
+            {/* Mode Switcher */}
+            <div className="flex items-center space-x-1.5 bg-slate-200/70 p-1 rounded-lg">
+              <button
+                type="button"
+                onClick={() => setAutonomousMode(false)}
+                className={`flex-1 py-1 px-2 rounded-md text-[10px] font-bold transition-all ${
+                  !autonomousMode ? 'bg-white text-blue-700 shadow-xs' : 'text-slate-600 hover:text-slate-900'
+                }`}
+              >
+                ⚡ Fast Q&A
+              </button>
+              <button
+                type="button"
+                onClick={() => setAutonomousMode(true)}
+                className={`flex-1 py-1 px-2 rounded-md text-[10px] font-bold transition-all ${
+                  autonomousMode ? 'bg-indigo-600 text-white shadow-xs' : 'text-slate-600 hover:text-slate-900'
+                }`}
+              >
+                🤖 Autonomous ReAct Loop
+              </button>
+            </div>
           </div>
 
           {/* Chat Messages */}
@@ -508,18 +561,54 @@ export const BIDashboardPage = () => {
                   }`}
                 >
                   {msg.text}
+
+                  {/* Expandable ReAct Tool Calling Trace */}
+                  {msg.steps && msg.steps.length > 0 && (
+                    <div className="mt-2.5 pt-2 border-t border-slate-200/80">
+                      <button
+                        type="button"
+                        onClick={() => toggleChatStep(i)}
+                        className="flex items-center text-indigo-700 hover:text-indigo-900 font-bold text-[10px]"
+                      >
+                        <Wrench className="w-3 h-3 mr-1" />
+                        {msg.steps.length} Tool Iterations ({msg.tools?.join(', ')})
+                        {expandedChatSteps[i] ? <ChevronUp className="w-3 h-3 ml-1" /> : <ChevronDown className="w-3 h-3 ml-1" />}
+                      </button>
+
+                      {expandedChatSteps[i] && (
+                        <div className="mt-2 space-y-2 max-h-56 overflow-y-auto font-mono text-[10px]">
+                          {msg.steps.map((st, sIdx) => (
+                            <div key={sIdx} className="bg-white p-2 rounded-lg border border-slate-200 shadow-2xs space-y-1">
+                              <span className="font-bold text-sky-700 block">
+                                Step {st.step}: {st.tool_name}()
+                              </span>
+                              {st.thought && (
+                                <p className="text-slate-600 font-sans italic text-[9px]">
+                                  💭 {st.thought}
+                                </p>
+                              )}
+                              <pre className="text-emerald-700 text-[9px] overflow-x-auto bg-slate-50 p-1.5 rounded max-h-24">
+                                {JSON.stringify(st.observation, null, 1)}
+                              </pre>
+                            </div>
+                          ))}
+                        </div>
+                      )}
+                    </div>
+                  )}
                 </div>
+
                 {msg.mode && (
                   <div className="mt-1 flex items-center px-1">
                     {msg.mode === 'live_llm' ? (
                       <span className="inline-flex items-center text-[10px] font-medium text-emerald-700 bg-emerald-50 border border-emerald-200 rounded px-1.5 py-0.5 font-mono">
                         <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 mr-1 animate-pulse"></span>
-                        Live AI (openai/gpt-oss-20b)
+                        {msg.isAutonomous ? 'Autonomous ReAct Agent' : 'Live AI (openai/gpt-oss)'}
                       </span>
                     ) : (
                       <span className="inline-flex items-center text-[10px] font-medium text-slate-600 bg-slate-100 border border-slate-300 rounded px-1.5 py-0.5 font-mono">
                         <span className="w-1.5 h-1.5 rounded-full bg-slate-400 mr-1"></span>
-                        Rule-Grounded Engine (Fallback)
+                        Rule-Grounded Engine
                       </span>
                     )}
                   </div>
@@ -529,7 +618,9 @@ export const BIDashboardPage = () => {
             {chatLoading && (
               <div className="flex items-center text-slate-500 space-x-2 text-xs py-2">
                 <Loader2 className="w-4 h-4 animate-spin text-blue-600" />
-                <span>AI Copilot evaluating dataset...</span>
+                <span>
+                  {autonomousMode ? 'Autonomous Agent reasoning and executing tool loop...' : 'AI Copilot evaluating dataset...'}
+                </span>
               </div>
             )}
           </div>

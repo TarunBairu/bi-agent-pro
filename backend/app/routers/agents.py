@@ -284,3 +284,46 @@ def chat_with_dataset(
         logger.error(f"Error in chat_with_dataset: {str(e)}", exc_info=True)
         raise HTTPException(status_code=500, detail=f"Copilot query failed: {str(e)}")
 
+# -----------------------------------------------------------------
+# AUTONOMOUS REACT TOOL-CALLING AGENT
+# -----------------------------------------------------------------
+@router.post("/datasets/{dataset_id}/autonomous-agent")
+def run_autonomous_agent(
+    dataset_id: str,
+    payload: Dict[str, Any] = Body(...),
+    db: Session = Depends(get_db)
+):
+    """
+    Autonomous ReAct Agent Loop: Solves user-defined analytical goals by dynamically
+    selecting tools, executing them in a loop against Pandas/Scikit-learn, and synthesizing answers.
+    """
+    from app.agents.autonomous_react_agent import autonomous_react_agent
+
+    goal = payload.get("goal", "").strip()
+    if not goal:
+        raise HTTPException(status_code=400, detail="Goal cannot be empty")
+    max_steps = int(payload.get("max_steps", 6))
+
+    d = db.query(DatasetModel).filter(DatasetModel.dataset_id == dataset_id).first()
+    if not d:
+        raise HTTPException(status_code=404, detail="Dataset not found")
+
+    target_path = d.processed_path or d.original_path
+    if not target_path or not os.path.exists(target_path):
+        target_path = d.original_path
+        if not target_path or not os.path.exists(target_path):
+            sample_candidate = os.path.join(settings.SAMPLE_DATA_DIR, d.filename)
+            if os.path.exists(sample_candidate):
+                target_path = sample_candidate
+            else:
+                raise HTTPException(status_code=404, detail=f"Dataset file '{d.filename}' not found on disk")
+
+    try:
+        df, _, _ = ImportTools.load_dataframe(target_path, sheet_name=d.selected_sheet)
+        result = autonomous_react_agent.run_goal(df, goal=goal, dataset_id=dataset_id, max_steps=max_steps)
+        return result
+    except Exception as e:
+        logger.error(f"Autonomous agent execution failed: {e}", exc_info=True)
+        raise HTTPException(status_code=500, detail=f"Autonomous agent failed: {str(e)}")
+
+

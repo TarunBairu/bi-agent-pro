@@ -36,6 +36,8 @@ export const agentApi = {
   dashboard: (datasetId) => api.get(`/datasets/${datasetId}/dashboard`),
   runDashboard: (datasetId) => api.post(`/agents/dashboard/${datasetId}`),
   chatWithDataset: (datasetId, query) => api.post(`/datasets/${datasetId}/chat`, { query }),
+  runAutonomousAgent: (datasetId, goal, maxSteps = 6) =>
+    api.post(`/agents/datasets/${datasetId}/autonomous-agent`, { goal, max_steps: maxSteps }),
 };
 
 export const workflowApi = {

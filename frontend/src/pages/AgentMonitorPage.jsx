@@ -8,9 +8,16 @@ import {
   RefreshCw,
   Activity,
   Layers,
-  ArrowRight
+  ArrowRight,
+  Sparkles,
+  Play,
+  Terminal,
+  Wrench,
+  Eye,
+  ChevronDown,
+  ChevronUp
 } from 'lucide-react';
-import { workflowApi } from '../services/api';
+import { workflowApi, agentApi } from '../services/api';
 import { useDataset } from '../context/DatasetContext';
 
 const AGENT_CATALOG = [
@@ -63,6 +70,36 @@ export const AgentMonitorPage = () => {
   const [logs, setLogs] = useState([]);
   const [loadingLogs, setLoadingLogs] = useState(false);
   const [autoRefresh, setAutoRefresh] = useState(true);
+
+  // Autonomous ReAct Agent State
+  const [reactGoal, setReactGoal] = useState('Identify our top volume driver, scan for outlier risks, and recommend operational actions.');
+  const [reactLoading, setReactLoading] = useState(false);
+  const [reactResult, setReactResult] = useState(null);
+  const [reactError, setReactError] = useState(null);
+  const [expandedSteps, setExpandedSteps] = useState({});
+
+  const toggleStep = (stepIdx) => {
+    setExpandedSteps((prev) => ({ ...prev, [stepIdx]: !prev[stepIdx] }));
+  };
+
+  const handleRunReAct = async (customGoal) => {
+    const goalToRun = customGoal || reactGoal;
+    if (!selectedDatasetId || !goalToRun.trim() || reactLoading) return;
+    setReactLoading(true);
+    setReactError(null);
+    try {
+      const res = await agentApi.runAutonomousAgent(selectedDatasetId, goalToRun.trim(), 6);
+      setReactResult(res.data);
+      const exp = {};
+      res.data?.steps?.forEach((_, idx) => { exp[idx] = true; });
+      setExpandedSteps(exp);
+    } catch (err) {
+      console.error('ReAct Agent failed:', err);
+      setReactError(err.response?.data?.detail || err.message);
+    } finally {
+      setReactLoading(false);
+    }
+  };
 
   const fetchLogs = async () => {
     if (!activeWorkflow?.workflow_id) return;
@@ -142,6 +179,192 @@ export const AgentMonitorPage = () => {
             Refresh Logs
           </button>
         </div>
+      </div>
+
+      {/* Autonomous ReAct Agent Console */}
+      <div className="bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 rounded-2xl p-6 text-white shadow-xl border border-indigo-500/30 space-y-5">
+        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 border-b border-indigo-500/20 pb-4">
+          <div className="flex items-center space-x-3">
+            <div className="w-10 h-10 rounded-xl bg-indigo-500/20 border border-indigo-400/40 flex items-center justify-center text-indigo-300">
+              <Sparkles className="w-5 h-5" />
+            </div>
+            <div>
+              <div className="flex items-center space-x-2">
+                <h3 className="text-base font-bold text-white">Autonomous ReAct Agent Console</h3>
+                <span className="px-2 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/40">
+                  Goal ➔ Thought ➔ Action ➔ Observation Loop
+                </span>
+              </div>
+              <p className="text-xs text-slate-300 mt-0.5">
+                Give the LLM any complex business or analytical goal. It will autonomously select and invoke Python tools in a loop until solved.
+              </p>
+            </div>
+          </div>
+          {reactResult && (
+            <div className="flex items-center space-x-2 text-xs">
+              <span className="px-2.5 py-1 rounded-lg bg-indigo-500/20 border border-indigo-500/40 text-indigo-300 font-mono">
+                {reactResult.total_steps} loop steps
+              </span>
+              <span className="px-2.5 py-1 rounded-lg bg-emerald-500/20 border border-emerald-500/40 text-emerald-300 font-mono">
+                {reactResult.duration_seconds}s
+              </span>
+            </div>
+          )}
+        </div>
+
+        {/* Goal Input & Quick Action Pills */}
+        <div className="space-y-3">
+          <div className="flex flex-col sm:flex-row gap-3">
+            <input
+              type="text"
+              value={reactGoal}
+              onChange={(e) => setReactGoal(e.target.value)}
+              placeholder="State your goal (e.g., 'Discover our top sales driver, scan for outlier risks, and recommend operational actions.')"
+              className="flex-1 bg-slate-800/90 border border-indigo-500/40 rounded-xl px-4 py-2.5 text-xs text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-400 font-medium"
+            />
+            <button
+              onClick={() => handleRunReAct()}
+              disabled={reactLoading || !selectedDatasetId || !reactGoal.trim()}
+              className={`px-5 py-2.5 rounded-xl text-xs font-bold transition-all flex items-center justify-center shrink-0 shadow-lg ${
+                reactLoading || !selectedDatasetId || !reactGoal.trim()
+                  ? 'bg-slate-700 text-slate-400 cursor-not-allowed'
+                  : 'bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 text-white shadow-indigo-500/25'
+              }`}
+            >
+              {reactLoading ? (
+                <>
+                  <Loader2 className="w-4 h-4 mr-2 animate-spin text-white" />
+                  Agent Reasoning & Executing Loop...
+                </>
+              ) : (
+                <>
+                  <Play className="w-4 h-4 mr-2 fill-white" />
+                  Launch Autonomous Agent Loop
+                </>
+              )}
+            </button>
+          </div>
+
+          {/* Quick Preset Goals */}
+          <div className="flex flex-wrap items-center gap-2 pt-1">
+            <span className="text-[11px] text-slate-400 font-semibold">Quick Goals:</span>
+            {[
+              "Find the top revenue driver, check outlier risks, and recommend operational actions.",
+              "Run multivariate IsolationForest and check if there are severe anomalies.",
+              "Fit predictive linear regression and evaluate trend trajectory over time."
+            ].map((preset, idx) => (
+              <button
+                key={idx}
+                onClick={() => {
+                  setReactGoal(preset);
+                  handleRunReAct(preset);
+                }}
+                disabled={reactLoading || !selectedDatasetId}
+                className="text-[11px] px-2.5 py-1 rounded-lg bg-slate-800/80 hover:bg-slate-700 text-slate-300 hover:text-white border border-slate-700 transition-all truncate max-w-xs"
+              >
+                {preset}
+              </button>
+            ))}
+          </div>
+        </div>
+
+        {/* Error Notification */}
+        {reactError && (
+          <div className="p-3 rounded-xl bg-rose-500/10 border border-rose-500/30 text-rose-300 text-xs flex items-center space-x-2">
+            <AlertCircle className="w-4 h-4 shrink-0 text-rose-400" />
+            <span>Autonomous agent error: {reactError}</span>
+          </div>
+        )}
+
+        {/* Live ReAct Execution Trace & Steps */}
+        {reactResult && (
+          <div className="space-y-4 pt-2">
+            {/* Final Answer Banner */}
+            <div className="bg-slate-800/90 border border-emerald-500/40 rounded-xl p-5 space-y-3">
+              <div className="flex items-center justify-between">
+                <span className="text-xs font-bold text-emerald-400 uppercase tracking-wider flex items-center">
+                  <CheckCircle2 className="w-4 h-4 mr-1.5" />
+                  Autonomous Mission Complete: Final Strategic Answer
+                </span>
+                <span className="text-[10px] mono px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">
+                  {reactResult.engine}
+                </span>
+              </div>
+              <div className="text-xs text-slate-200 whitespace-pre-line leading-relaxed font-sans bg-slate-900/60 p-4 rounded-lg border border-slate-700">
+                {reactResult.final_answer}
+              </div>
+            </div>
+
+            {/* Step-by-Step Thought & Action Trace */}
+            <div className="space-y-2">
+              <h4 className="text-xs font-bold uppercase tracking-wider text-slate-300 flex items-center">
+                <Terminal className="w-3.5 h-3.5 mr-1.5 text-indigo-400" />
+                Live Tool-Calling Trace ({reactResult.steps?.length} Iterative Steps)
+              </h4>
+
+              <div className="space-y-2.5">
+                {reactResult.steps?.map((st, idx) => (
+                  <div
+                    key={idx}
+                    className="bg-slate-900/90 border border-slate-800 rounded-xl p-4 space-y-2 text-xs"
+                  >
+                    <div
+                      onClick={() => toggleStep(idx)}
+                      className="flex items-center justify-between cursor-pointer"
+                    >
+                      <div className="flex items-center space-x-2">
+                        <span className="w-6 h-6 rounded-md bg-indigo-500/20 text-indigo-300 font-mono font-bold flex items-center justify-center text-[11px] border border-indigo-500/30">
+                          {st.step}
+                        </span>
+                        <span className="font-semibold text-slate-200">
+                          Tool: <code className="text-sky-300 bg-sky-950/60 px-1.5 py-0.5 rounded border border-sky-800/50">{st.tool_name}</code>
+                        </span>
+                      </div>
+                      <div className="flex items-center space-x-2 text-slate-400">
+                        <span className="text-[10px] font-mono">
+                          {Object.keys(st.tool_args || {}).length} args
+                        </span>
+                        {expandedSteps[idx] ? <ChevronUp className="w-4 h-4" /> : <ChevronDown className="w-4 h-4" />}
+                      </div>
+                    </div>
+
+                    {/* Agent Thought / Reasoning */}
+                    {st.thought && (
+                      <div className="bg-slate-950/70 p-2.5 rounded-lg border border-slate-800 text-slate-300 text-[11px]">
+                        <span className="text-amber-400 font-bold uppercase text-[9px] block mb-0.5">
+                          💭 Agent Thought & Reasoning:
+                        </span>
+                        {st.thought}
+                      </div>
+                    )}
+
+                    {/* Expandable Action & Observation */}
+                    {expandedSteps[idx] && (
+                      <div className="space-y-2 pt-2 border-t border-slate-800 font-mono text-[11px]">
+                        <div>
+                          <span className="text-sky-400 text-[10px] uppercase font-bold block mb-1">
+                            ⚙️ Invoked Arguments:
+                          </span>
+                          <pre className="bg-slate-950 p-2 rounded border border-slate-800 text-slate-300 overflow-x-auto">
+                            {JSON.stringify(st.tool_args, null, 2)}
+                          </pre>
+                        </div>
+                        <div>
+                          <span className="text-emerald-400 text-[10px] uppercase font-bold block mb-1">
+                            👁️ Deterministic Observation (from Python):
+                          </span>
+                          <pre className="bg-slate-950 p-2 rounded border border-slate-800 text-emerald-300 overflow-x-auto max-h-48">
+                            {JSON.stringify(st.observation, null, 2)}
+                          </pre>
+                        </div>
+                      </div>
+                    )}
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        )}
       </div>
 
       {/* Multi-Agent Swarm Pipeline Flowchart */}
