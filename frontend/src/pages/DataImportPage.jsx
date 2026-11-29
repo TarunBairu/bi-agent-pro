@@ -273,6 +273,22 @@ export const DataImportPage = () => {
               </button>
 
               <button
+                onClick={() => handleLoadSample('milk_large_excel')}
+                disabled={uploading}
+                className="w-full text-left p-3 rounded-lg bg-gradient-to-r from-emerald-50 to-teal-50 border border-emerald-300 hover:border-emerald-500 hover:shadow-xs transition-all group"
+              >
+                <div className="flex items-center justify-between">
+                  <span className="text-xs font-bold text-emerald-900 group-hover:text-emerald-700 flex items-center">
+                    🥛 Large-Scale Dairy & Milk Sales (3,500+ Rows)
+                  </span>
+                  <span className="text-[10px] text-emerald-800 bg-emerald-100 px-2 py-0.5 rounded font-mono font-bold">Excel (.xlsx)</span>
+                </div>
+                <p className="text-[11px] text-slate-600 mt-1">
+                  High-Volume Supply Chain: 3,504 records, 23 metrics (Liters, Fat %, SNF %, Anand/Warangal centers, Cold-Chain temp, ₹ Revenue & Profit).
+                </p>
+              </button>
+
+              <button
                 onClick={() => handleLoadSample('ecommerce')}
                 disabled={uploading}
                 className="w-full text-left p-3 rounded-lg bg-slate-50/80 border border-slate-200 hover:border-amber-300 hover:bg-amber-50/30 transition-all group"
