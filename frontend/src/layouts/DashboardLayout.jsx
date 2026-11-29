@@ -14,6 +14,7 @@ import {
   Database
 } from 'lucide-react';
 import { useDataset } from '../context/DatasetContext';
+import mgmLogo from '../assets/mgm-logo.png';
 
 const navigationItems = [
   { name: 'Overview', path: '/', icon: LayoutDashboard },
@@ -180,6 +181,19 @@ export const DashboardLayout = () => {
                 </>
               )}
             </button>
+
+            {/* Vertical Divider */}
+            <div className="h-8 w-px bg-slate-200"></div>
+
+            {/* MGM Logo at Top Right Corner */}
+            <div className="flex items-center space-x-2 pl-0.5">
+              <img
+                src={mgmLogo}
+                alt="MGM - MygoMinds"
+                className="h-10 w-10 object-contain rounded-full shadow-xs hover:scale-105 transition-transform cursor-pointer border border-slate-200/80 bg-white"
+                title="MGM - MygoMinds (Train Your Brain)"
+              />
+            </div>
           </div>
         </header>
 
